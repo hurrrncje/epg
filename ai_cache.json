@@ -299,12 +299,6 @@
         "raw": "Stanford @ Washington"
       }
     },
-    "052d79051b6df48d52ce571cf267b9b0875ce1df03813dfad46c9696ad6ed001": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:08:41.575381+00:00"
-    },
     "05743992cece6fa9aa4e0d5ecf2f474ebbffdd424936cb3b65871788d930f04d": {
       "created_at": "2026-11-04T05:36:14.786990+00:00",
       "kind": "live-title",
@@ -899,12 +893,6 @@
         "raw": "Ducks @ Avalanche"
       }
     },
-    "0ea316011b3b726bcb7af4fb9a20b3eb823c4dcc1337810202cfc706b4e3e3e7": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:08:40.928824+00:00"
-    },
     "0ec5dcf4707f7845e9445d56ffc2055f02eaa4de97c45381ab3825b4931a4bb1": {
       "created_at": "2026-11-10T16:30:55.547993+00:00",
       "kind": "live-title",
@@ -1475,12 +1463,6 @@
         "raw": "Oklahoma State @ Arizona State"
       }
     },
-    "16dadc38b5a69b8c787bda87ff8ed5522818a109c4b29f374842e7b885215a5f": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:08:40.928824+00:00"
-    },
     "16fb5d864310c9fb837cd3501d4acde2dae5eabd09d1e28a12e669607adc91d5": {
       "created_at": "2026-11-13T05:39:21.524021+00:00",
       "kind": "live-title",
@@ -1507,12 +1489,6 @@
         "description": "Coverage of Miami Round 6 Group Stages.",
         "raw": "Miami - Round 6, Group Stages"
       }
-    },
-    "1767f9e6a8ad9b34f3794bc3bcd9639528e304133adbc7c3e95efc5381ff5f08": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:08:53.704934+00:00"
     },
     "17c6b30fb917cc1247649bcf2dec4876de10a4c347dfee004fc5fd47a7d78eab": {
       "created_at": "2026-11-21T15:25:46.310377+00:00",
@@ -1611,12 +1587,6 @@
         "raw": "ASKO vs. Onze Créateurs"
       }
     },
-    "1a4e0d92203f1ab27ff091c2b94f016a82ceff63eb16dcb8dea0f1587369b92d": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:08:40.928824+00:00"
-    },
     "1a55fdaa95b4b341037dd7708cdffdb19e2fd1389b555d7277fd6a7089f8c53c": {
       "created_at": "2026-11-08T14:22:17.311537+00:00",
       "kind": "live-title",
@@ -1688,12 +1658,6 @@
         "description": "Coverage of AEW Full Gear.",
         "raw": "AEW Full Gear"
       }
-    },
-    "1b7d4b934a4abfa192383eea1a54d32096dc926c8356f53abaa5c5f4a4b5ff24": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:08:53.704934+00:00"
     },
     "1ba9d626c82d3411794c366b4a6cb08ffb44cac33beb020accbe8e4ffad0ae05": {
       "context": "Disney+ Events event scheduled 03/11/2026 02:00 GMT",
@@ -1843,12 +1807,6 @@
       "kind": "event-description",
       "result": "Florida A&M vs. Florida State college baseball game.",
       "title": "Florida A&M vs. Florida State"
-    },
-    "1ded4188760492ad1be38bb146289d98a3ba2c00f4cf718ef9880d65ec0ba16b": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:09:22.572505+00:00"
     },
     "1df1a278dee3615df4ecf742bc5169e65232b84bbefb62439fdc279cf7b013f0": {
       "created_at": "2026-11-17T13:54:02.320905+00:00",
@@ -2579,10 +2537,13 @@
       }
     },
     "26f4dfba610eedc36a0d8d7ce0c61f8c1f045a498312ecfbe68099acc0142d20": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-11-30T02:57:42.625687+00:00",
       "kind": "live-title",
-      "retry_after": "2026-11-29T21:08:53.704934+00:00"
+      "result": {
+        "clean_title": "Raiders @ Browns",
+        "description": "Coverage of Raiders against Browns.",
+        "raw": "Raiders @ Browns"
+      }
     },
     "27072c1f6d0fd63b187e0e4db230c033f5c79dc3d550034511d0d36cb453610a": {
       "created_at": "2026-11-28T21:53:09.745796+00:00",
@@ -2687,12 +2648,6 @@
         "description": "Coverage of Sumqayıt FK against İmişli PFK.",
         "raw": "Sumqayıt FK vs. İmişli PFK"
       }
-    },
-    "27e99ff6b866797363489c4f5b1405939f9937750b55fffccfadc4fe23ae1fdc": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:08:40.928824+00:00"
     },
     "27f4921b14bac3787fda2636ab97781c9438cbcafd165456cacf6bb6c01a4025": {
       "created_at": "2026-11-15T05:33:11.434108+00:00",
@@ -2882,12 +2837,6 @@
       "result": "FC Thun vs. Heart of Midlothian – a UEFA Conference League group‑stage match played at Visana Stadion on 5 Nov 2026.",
       "title": "FC Thun vs Heart of Midlothian"
     },
-    "29e64bb78b81c5bcf33834b899cc1f62df426804dd63037f6db817d88dc1151f": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:08:41.575381+00:00"
-    },
     "29e743183ad0ca94831f33cd6666439cf52cdf4259788de4e22b7d72e027a2b2": {
       "created_at": "2026-11-03T18:24:18.345663+00:00",
       "kind": "live-title",
@@ -2948,12 +2897,6 @@
         "description": "Coverage of The Dirt Track at Charlotte.",
         "raw": "The Dirt Track at Charlotte"
       }
-    },
-    "2a6523a1e3653569c4b52e93339ca3a2f53924c4525d6e1e02414028e441ad43": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:09:22.572505+00:00"
     },
     "2a698b59e156f59ccb171a5c2491b7fad526a0a2a17f8462298127c719c2d945": {
       "created_at": "2026-11-21T16:25:14.230414+00:00",
@@ -3400,12 +3343,6 @@
         "raw": "Póvoa vs. Portimonense"
       }
     },
-    "30cfe93e0af2368006ff0835eeef9547b784d8f1b42d4465a4bd7ba14e39b4a1": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:08:40.928824+00:00"
-    },
     "3106700a519474d1a840863aa13c4c6d03b007a526a7f7d50dc70f18c5c931b7": {
       "created_at": "2026-11-15T13:36:32.414308+00:00",
       "kind": "live-title",
@@ -3710,12 +3647,6 @@
         "description": "Coverage of Hornchurch against Sutton.",
         "raw": "Hornchurch vs. Sutton"
       }
-    },
-    "360614cac3d258fa429b2a7f5851559ab3107a16fb7e64e9401c3bdb5bf939b8": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:09:33.272203+00:00"
     },
     "36103a4fd7eb34e4da71a5ebd1c16778962971110d9b9bc59f0ad57f09de0047": {
       "created_at": "2026-11-25T20:11:14.165412+00:00",
@@ -4315,12 +4246,6 @@
       "result": "Women's college basketball: Mississippi Christian vs. Southern Miss Golden Eagles.",
       "title": "Mississippi Christian vs. Southern Miss"
     },
-    "3eb95de52f5471d47f3c963a96e10c7c227fb98263a497549b472dae05eaa640": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:08:42.324154+00:00"
-    },
     "3ec711a29c1e93c5d79453a8656d03875467378b87d09f4360e779eef1758ed1": {
       "created_at": "2026-11-21T15:25:41.697005+00:00",
       "kind": "live-title",
@@ -4731,18 +4656,6 @@
         "raw": "Michigan @ Oregon"
       }
     },
-    "4409b67d1bcff6b538aed7bce0c447f093b9fa2af6500d163b646102e6dceee2": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:09:22.572505+00:00"
-    },
-    "443ce599a6c612eecf36f45117cdb98a56a813256a348fe7f14f71ec107707aa": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:09:22.572505+00:00"
-    },
     "444f0a328d06497dce5b298dbd17c6d2fc29fd2a9afffafedb0c9ee3f70cb232": {
       "context": "Disney+ Events event scheduled 02/11/2026 00:00 GMT",
       "created_at": "2026-11-02T00:12:44.516370+00:00",
@@ -4901,12 +4814,6 @@
         "description": "Coverage of Washington against Oregon.",
         "raw": "Washington @ Oregon"
       }
-    },
-    "473e45e3b19d8a6eacdaa0c4eb882be53524fa406d35cf233ece6a507df76c11": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:08:42.324154+00:00"
     },
     "47a262dda37bd9934c5fd40699c55c09849e0504a1167092b7675a43b1079e1f": {
       "created_at": "2026-11-28T14:31:03.718912+00:00",
@@ -5113,12 +5020,6 @@
         "description": "Coverage of Skënderbeu Korçë against Apolonia Fier.",
         "raw": "Skënderbeu Korçë vs. Apolonia Fier"
       }
-    },
-    "4aa5c183a648cade7a99d06fb5fba35f0eea99f48ada1ba3fac1abf3d85a722a": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:08:42.324154+00:00"
     },
     "4ab496e79c822b965e1d0a28fce42f8618b6f740d452595e6c69c2ab9b04c048": {
       "context": "Disney+ Events event scheduled 01/11/2026 21:00 GMT",
@@ -5344,12 +5245,6 @@
         "raw": "UFC Fight Night Acosta v Walker - Special Feed"
       }
     },
-    "4ee23f2785a3f80eb5095dc2dfd2eac2794bdb7081e4653fb32700df9a9c2b06": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:08:42.324154+00:00"
-    },
     "4eef478580ecb325758b8dab4f8554ab37fe501915e36c97657df7b5fb1c4049": {
       "context": "MLS fixture scheduled 31/10/2026 17:55 GMT",
       "created_at": "2026-10-31T16:22:16.312222+00:00",
@@ -5365,18 +5260,6 @@
         "description": "Coverage of UCAM Murcia against Zaragoza.",
         "raw": "UCAM Murcia vs. Zaragoza"
       }
-    },
-    "4f046ad64e3e8b2d998f7a1e5196e960a639365646122e643f40e89134a88f6d": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:08:41.575381+00:00"
-    },
-    "4f10224ee26bcd704331394c8869fa7741b5ff4aa95f2d5469ca3de6afc68231": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:08:53.704934+00:00"
     },
     "4f12fd1f4d7fbfd013a4ddc531da7fafc8440a2fd8b8d079ec4dc9452efb349b": {
       "created_at": "2026-11-12T09:36:23.034832+00:00",
@@ -5447,12 +5330,6 @@
       "kind": "event-description",
       "result": "NYC Marathon countdown event featuring a live countdown to the starting line, 3:30 pm GMT.",
       "title": "NYC Marathon: Countdown to the Starting Line"
-    },
-    "4fd8fd0f63720c2acb91a98c0735cc2cb3b28589102de57ea7f6486677d06a04": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:08:42.324154+00:00"
     },
     "4ff4ab7bc2376f863be2729b0542a0ac2b9c7dc41d38bdaf7d8daa943df9ef8e": {
       "created_at": "2026-11-17T15:32:08.558515+00:00",
@@ -5617,12 +5494,6 @@
         "raw": "Medicine Hat, AB - Day 3, Draw 11"
       }
     },
-    "5244281da21a4d5c81c83ab0df38b06bfa456d43efc5f852ee32821ad37a1109": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:08:40.928824+00:00"
-    },
     "5286cde38b8b2b6f79f643e06fefed0fa31f02bee7c72991c1d72b12748320e3": {
       "created_at": "2026-11-18T05:43:28.894750+00:00",
       "kind": "live-title",
@@ -5640,12 +5511,6 @@
         "description": "Coverage of Steelers against Bengals.",
         "raw": "Steelers @ Bengals"
       }
-    },
-    "5291be3c1246b03fb852a7c1ff0731bfcb7678ff0ac57ef3ee82a9a122edc29e": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:08:41.575381+00:00"
     },
     "52aac6a34f00324d0c34490828a96a800a925d17d5affd48f4e6be51e382bfb6": {
       "created_at": "2026-11-15T15:20:47.533739+00:00",
@@ -7680,12 +7545,6 @@
         "raw": "Maple Leafs @ Blackhawks"
       }
     },
-    "719c46775ece7fd5c30558c387f9a58b51eb95eae5b54a8af3bc1d2e2360a27f": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:09:33.272203+00:00"
-    },
     "71a13b01a1893ebf730139dab8f0066fdbe2a9846e2e25ad2d6559ceac693951": {
       "created_at": "2026-11-07T14:24:34.772802+00:00",
       "kind": "live-title",
@@ -7991,12 +7850,6 @@
       "result": "KF Teuta face FK Partizani in the Albanian Superliga at 17:30 GMT on 02/11/2026.",
       "title": "KF Teuta vs. FK Partizani"
     },
-    "7527926ba39bc3719c6a09959fd70edbce32fe402d8719e52e56c39f4f2e1437": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:08:41.575381+00:00"
-    },
     "75545b474e1e59e9f830f3286c7451802ff9e54a6bbec49df44a1e51226d9016": {
       "created_at": "2026-11-03T18:24:18.345694+00:00",
       "kind": "live-title",
@@ -8105,12 +7958,6 @@
         "raw": "Virginia Tech @ Miami"
       }
     },
-    "76ec61b7fa897355e237b71a56a24e8f8300473ba390f0d2f65fc6d582be649f": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:08:53.704934+00:00"
-    },
     "77342b159a431c973a16674caba2b02e62cc3f9a38000e3b3347f02673d23a7c": {
       "created_at": "2026-11-25T10:30:02.497366+00:00",
       "kind": "live-title",
@@ -8137,12 +7984,6 @@
         "description": "Coverage of Kraken against Sharks.",
         "raw": "Kraken @ Sharks"
       }
-    },
-    "780c85666108c9da5e43294e830eeb437e616a066d963215dcb134e5456c7cd5": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:08:41.575381+00:00"
     },
     "782e69bfcd909dfde1d57d71b55ff8142c6a192aaebf5adf09fb663cd626c8d7": {
       "created_at": "2026-11-11T06:38:48.807936+00:00",
@@ -8287,10 +8128,13 @@
       }
     },
     "79eab1e12e6c000520c1f8c6fe9a18b46e7444a620719af33f268110b852b46d": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-11-30T02:57:42.625692+00:00",
       "kind": "live-title",
-      "retry_after": "2026-11-29T21:09:22.572505+00:00"
+      "result": {
+        "clean_title": "The Run Home with Scope and Fletch",
+        "description": "Coverage of The Run Home with Scope and Fletch.",
+        "raw": "The Run Home with Scope and Fletch"
+      }
     },
     "7a126331c690613a4e923cda480464cc9f1bc760e4ad75ad7340deb9086b7c77": {
       "context": "Disney+ Events event scheduled 31/10/2026 21:00 GMT",
@@ -8386,12 +8230,6 @@
         "description": "Coverage of CF Waterside Karori against Auckland United.",
         "raw": "CF Waterside Karori vs. Auckland United"
       }
-    },
-    "7b13f504efc4fd7b818efafb7cc680ece71504d6e58d3b9ca7a079b7167a5966": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:09:33.272203+00:00"
     },
     "7b249c9a384f9a722229a73d45bc8f2057aebe7249d26131f38fe1a76a911943": {
       "created_at": "2026-11-14T06:30:58.331159+00:00",
@@ -8564,12 +8402,6 @@
         "raw": "Sydney, Nova Scotia - Day 5 - Men’s Quarter-Finals"
       }
     },
-    "7d5d326ddbd582a61d0b50a64d795925513c42873a0682c9099d4aae4244ff6f": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:09:22.572505+00:00"
-    },
     "7d6289f58a18e8467c2ff605251c417b49abbb6e0d441ce16d259a1ce84b95a7": {
       "created_at": "2026-11-12T09:36:23.034836+00:00",
       "kind": "live-title",
@@ -8700,12 +8532,6 @@
         "description": "Coverage of USAC National Midgets Plaza Park.",
         "raw": "USAC National Midgets Plaza Park"
       }
-    },
-    "7f70b53a03dff278933c33b8aa2ea33291913abccb2bac415a244eece3a2d573": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:08:40.928824+00:00"
     },
     "7fb0fe817043aef0432c69618c14b0cdb2ace4e13f7857b81fe619c72486e025": {
       "created_at": "2026-11-28T21:53:17.021613+00:00",
@@ -8905,12 +8731,6 @@
       "kind": "event-description",
       "result": "College basketball game between William Jessup and Sacramento State.",
       "title": "William Jessup vs. Sacramento State"
-    },
-    "81d655ba2582c4bfdd14954bee1e47844d81b41e25981aac9b9ba3eb2bb026b5": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:08:40.928824+00:00"
     },
     "8218d7d01b8f46e8c786d1fdead4afdc07bea2580b202d3ebba09d7321213284": {
       "created_at": "2026-11-27T22:56:46.958888+00:00",
@@ -9449,12 +9269,6 @@
         "raw": "Arizona @ UCLA"
       }
     },
-    "894eea7b3bdb1cd736f7ca0b533bc611c2b385fcd5a717ffff186da4ad2d2db4": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:09:33.272203+00:00"
-    },
     "89b26e3e7674daf132fa00e4cff9b688cf547444728b33208bf790f242a1afef": {
       "created_at": "2026-11-04T13:50:50.158570+00:00",
       "kind": "live-title",
@@ -9743,12 +9557,6 @@
         "description": "Coverage of TENN against TAMU, BAY vs. BYU, MISS vs. OU, UW vs. MSU.",
         "raw": "TENN @ TAMU, BAY @ BYU, MISS @ OU, UW @ MSU"
       }
-    },
-    "8f7ebec55c9649b8953d52083282fe60e50f50c28a12248b1b75dd5d6332dae0": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:08:41.575381+00:00"
     },
     "8ff77e6e2b40fbf0c95d0408e458f72fc20f9fb108aeb4b3c479d35b61b81511": {
       "created_at": "2026-11-06T05:37:48.861310+00:00",
@@ -10533,12 +10341,6 @@
         "raw": "Ferrymead Bays vs. Wellington Phoenix Reserves"
       }
     },
-    "9c23664f2bf9b5f872dd94960c74005788c1099126c569b477c769c8b9ca6d40": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:08:53.704934+00:00"
-    },
     "9c23f2bd399882462b2619b0017478763b08d208d432b2b21013ca00f813a46a": {
       "created_at": "2026-11-06T13:50:32.471811+00:00",
       "kind": "live-title",
@@ -10558,10 +10360,13 @@
       }
     },
     "9c4a48ecac6464109d112f583b26dea6d4e9063921bea09e984c499da64756bb": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-11-30T02:57:42.625670+00:00",
       "kind": "live-title",
-      "retry_after": "2026-11-29T21:08:53.704934+00:00"
+      "result": {
+        "clean_title": "Puerto Rico vs. Uruguay",
+        "description": "Coverage of Puerto Rico against Uruguay.",
+        "raw": "Puerto Rico vs. Uruguay"
+      }
     },
     "9c7281cadb9610a48903a96521ecd19f1ef6de0367718d9f4054ad37abaa49a3": {
       "created_at": "2026-11-07T19:26:01.018328+00:00",
@@ -11358,12 +11163,6 @@
       "result": "Oklahoma Sooners women play North Carolina Tar Heels women in NCAA women's basketball on 2 Nov 2026.",
       "title": "#21 Oklahoma vs. #12 North Carolina"
     },
-    "a787d353d439ef207660194d678be59ad26e2c8c69a6e5fd5aafa4a7c1b8f585": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:08:42.324154+00:00"
-    },
     "a7a04452a8bb36b1d7319cd7fc2d2dd4b339ebddfec81f6b3b7f7e694139cde1": {
       "created_at": "2026-11-11T05:37:07.446847+00:00",
       "kind": "live-title",
@@ -11969,12 +11768,6 @@
         "raw": "Central Castries vs. Dennery"
       }
     },
-    "b09552da80f0b2cacc523d5193248e325edb922c0452af8e0aa6130686edc7b5": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:08:42.324154+00:00"
-    },
     "b09c43e2c9b36b27b9d930e36989b6173388c658c5c852c733f05bf204a374b7": {
       "created_at": "2026-11-11T19:41:56.553359+00:00",
       "kind": "live-title",
@@ -12001,12 +11794,6 @@
         "description": "Coverage of Oilers against Lightning.",
         "raw": "Oilers @ Lightning"
       }
-    },
-    "b16af0c97d4b1da26e8b3fa4907a99b24c586f7b2af07eaa71ee3b925a3902ae": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:09:22.572505+00:00"
     },
     "b172734001f22b838c374d9f5ba24ffc0bcd0cc0f02fef7eb3772ee5f88a5fe8": {
       "created_at": "2026-11-14T20:15:15.573711+00:00",
@@ -13081,12 +12868,6 @@
         "raw": "Media Fight Night 2026"
       }
     },
-    "c21277ef102fd193231949a50bb54bb9abb89d500381a4491a94d308e81494e4": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:08:41.575381+00:00"
-    },
     "c22e4ad5985a462d129aeae7833d011f5910adea29c2581bba9d6a56021e93e7": {
       "created_at": "2026-11-14T06:31:37.561340+00:00",
       "kind": "live-title",
@@ -13638,12 +13419,6 @@
         "raw": "Nicaragua U23 vs. Puerto Rico U23"
       }
     },
-    "c98a74856b3977c6a213a34992efc63bf61bebeb0bfe8bb889262b907be926cf": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:08:41.575381+00:00"
-    },
     "c9a9a8cf029a15034dfe3bfd57c394dcb98e5090081fdca4e6e7ab1171dee71b": {
       "created_at": "2026-11-13T15:26:57.908654+00:00",
       "kind": "live-title",
@@ -13663,10 +13438,13 @@
       }
     },
     "c9d6e4db65cc3b0fa573272ed57963cc11dfd1f4802d1279c2406a45b7cb7bbd": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-11-30T02:57:42.625689+00:00",
       "kind": "live-title",
-      "retry_after": "2026-11-29T21:08:53.704934+00:00"
+      "result": {
+        "clean_title": "Raiders @ Browns",
+        "description": "Coverage of Raiders against Browns.",
+        "raw": "Raiders @ Browns (Spanish Broadcast)"
+      }
     },
     "ca34666459259f301edea1a9c2ccc288bf622ac38df9076874285bd7065580d1": {
       "created_at": "2026-11-07T13:33:06.938295+00:00",
@@ -14540,12 +14318,6 @@
         "raw": "Köln vs. Leipzig"
       }
     },
-    "d56de327cbd6afe3002504e4912865301f553fbab227401171fedd1a153f37a5": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:08:42.324154+00:00"
-    },
     "d5ca28a5ef77fbee30178e0c8224b7f5f45aea042cfbbb40b69e898a240e3b44": {
       "created_at": "2026-11-07T14:24:34.772810+00:00",
       "kind": "live-title",
@@ -14712,12 +14484,6 @@
         "description": "Coverage of Inter Moengotapoe against Flora.",
         "raw": "Inter Moengotapoe vs. Flora"
       }
-    },
-    "d83a0a96f7df7dc7a858dfaae9c6846506d69e95dc50bfda43662c6305aabc59": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:09:22.572505+00:00"
     },
     "d8599adac493ed526f0d161c4071ea3f608720ccd9c30e37f2b18dc8f728409d": {
       "created_at": "2026-11-11T05:37:07.446845+00:00",
@@ -14889,12 +14655,6 @@
         "description": "Coverage of Top Level Pro 25 Thanksgiving Throwdown.",
         "raw": "Top Level Pro 25 Thanksgiving Throwdown"
       }
-    },
-    "db533c599832fee7c515ef87573340710738db9e9de27d62206eb50c61e07365": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:08:40.928824+00:00"
     },
     "db74527ddd35378154d2ed4d6624fedc7c9665a44bdbc9aee43864ce88071cd8": {
       "created_at": "2026-11-18T17:38:00.284001+00:00",
@@ -15459,12 +15219,6 @@
         "description": "Coverage of Arkansas against Auburn.",
         "raw": "Arkansas @ Auburn"
       }
-    },
-    "e4179bddac940aef6b9de27656fbee5cb1adde39fc08cd4c3b08e8c02c042a21": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:09:22.572505+00:00"
     },
     "e454e1dcf743df3e5905e9ee9c1fe36143b2679d8e49b2be6568d37dda3c34c0": {
       "created_at": "2026-11-08T06:28:44.003405+00:00",
@@ -16214,12 +15968,6 @@
         "raw": "Wild @ Maple Leafs"
       }
     },
-    "ef7478574f03d4036cd5828a86baf542a634c668d9ac744f9658a5969083dfac": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:08:41.575381+00:00"
-    },
     "efb0748a492fa2a999d6cc501a9c377076d362191de8480edb8894e444c2637f": {
       "created_at": "2026-11-28T14:31:23.786717+00:00",
       "kind": "live-title",
@@ -16380,12 +16128,6 @@
         "raw": "Blues @ Mammoth"
       }
     },
-    "f22d85d69ca24e63b557404fa6c0fb06382ba82168a2c3b396032a9dc05336e8": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:08:42.324154+00:00"
-    },
     "f287b1dc48b114cba32f7ffc97b6522a22303ca63fa5231291269af5a9cfd114": {
       "created_at": "2026-11-27T22:56:52.123825+00:00",
       "kind": "live-title",
@@ -16444,12 +16186,6 @@
         "description": "Coverage of Sharks against Stars.",
         "raw": "Sharks @ Stars"
       }
-    },
-    "f351c1eef47892ef92332303578263025393460d407be002cc6e5f7b074b56e1": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:08:42.324154+00:00"
     },
     "f388b63e06447103b1894d6f74c202fa8e3983a85339f462c948cc7c3805676c": {
       "created_at": "2026-11-20T18:37:11.300360+00:00",
@@ -16591,12 +16327,6 @@
         "raw": "Battle 4 Atlantis: Virginia vs. Marquette"
       }
     },
-    "f506a1f65e5483f96166d8486ede1fdfff3e67f720aff9f3dad5b3f4f3bc44d9": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:08:40.928824+00:00"
-    },
     "f53132fb5f2c5c07a617b5efcce7d95bdf1a6fbd1b062a8582b7a921d8d2c181": {
       "created_at": "2026-11-13T15:27:17.807858+00:00",
       "kind": "live-title",
@@ -16605,12 +16335,6 @@
         "description": "Coverage of Predators against Golden Knights.",
         "raw": "Predators @ Golden Knights"
       }
-    },
-    "f53c8acd86b359ba155adb8c624268bfe832ed2cdb80f64a7d96f3402d067175": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:08:53.704934+00:00"
     },
     "f544bbc77f8b5f92ba5e0c9c17582782219e1e8cabd7624d3949838423ec358f": {
       "created_at": "2026-11-07T22:16:07.678294+00:00",
@@ -16746,12 +16470,6 @@
         "description": "Coverage of Wild at Bruins.",
         "raw": "Wild @ Bruins"
       }
-    },
-    "f6f76c142996c7283a5a3977195ea7176092845f34b8e42a39382cc959347602": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:09:22.572505+00:00"
     },
     "f7262e2194a1e7eea9d4a86529a3a6ff3d49c0030dcb114efd4af56217c0356f": {
       "created_at": "2026-11-14T18:14:59.970959+00:00",
@@ -17087,12 +16805,6 @@
         "raw": "FC Fassell vs. LPRC Oilers"
       }
     },
-    "fd12603e445d20c46e89881a6b700cf54766da42fc93b7c8194b1fc0608646db": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-29T21:09:33.272203+00:00"
-    },
     "fd5b8aa24769fd3c3cbda3f693cc47bd4a98977ecf51915741f5a5949feaa0fe": {
       "created_at": "2026-11-10T16:30:33.325108+00:00",
       "kind": "live-title",
@@ -17171,10 +16883,13 @@
       }
     },
     "fe614c73ddd46cc8b4f9f9484b8253c4c8da9c7462b59c3bca889067e240f5eb": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-11-30T02:57:42.625691+00:00",
       "kind": "live-title",
-      "retry_after": "2026-11-29T21:08:53.704934+00:00"
+      "result": {
+        "clean_title": "Raiders @ Browns",
+        "description": "Coverage of Raiders against Browns.",
+        "raw": "Raiders @ Browns (U.S., French, German, Japanese, Portuguese Game Commentary Available)"
+      }
     },
     "fe6925c4a9213a3856d57d5a9f3904a3dbe645ef50353a1f943ff8656dde74ed": {
       "created_at": "2026-11-07T16:17:32.146914+00:00",
@@ -17275,7 +16990,7 @@
     }
   },
   "provider_cooldowns": {
-    "gemini": "2026-11-30T02:53:35.773744+00:00"
+    "gemini": "2026-11-30T08:57:38.585367+00:00"
   },
   "version": 1
 }
