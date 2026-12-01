@@ -2168,6 +2168,15 @@
         "raw": "Blackhawks @ Jets"
       }
     },
+    "21a6bd7e52781467b23c7929b7bfbb046546df855baa42bd66cf848b33eaee2a": {
+      "created_at": "2026-12-01T05:03:42.459405+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Colombia vs. United States",
+        "description": "Coverage of Colombia against United States.",
+        "raw": "Colombia vs. United States"
+      }
+    },
     "21a95dfce523936413b10b85269e88957f17fe037edc87539efaba794a357f1a": {
       "created_at": "2026-11-08T17:16:11.697708+00:00",
       "kind": "live-title",
@@ -2202,6 +2211,15 @@
         "clean_title": "Hawai'i vs Nevada",
         "description": "Coverage of Hawai'i against Nevada.",
         "raw": "Hawai'i @ Nevada"
+      }
+    },
+    "2202125cac737d08e77939fee4de99ebe45d3e6aaaa3b5f7a3692c4783c43352": {
+      "created_at": "2026-12-01T05:03:42.459385+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "AEW Saturday Tailgate Brawl",
+        "description": "Coverage of AEW Saturday Tailgate Brawl.",
+        "raw": "AEW Saturday Tailgate Brawl"
       }
     },
     "22202d20f43c2a0ceab6bd5b9f2d0487667a8f18d3258dea0ec62736c9b25310": {
@@ -2816,13 +2834,6 @@
         "raw": "Zaragoza vs. Malaga"
       }
     },
-    "296bc4167c5a2b438b3c2acc4601eaec6eed037fc234cade6d97379d11a64689": {
-      "context": "Disney+ Events event scheduled 31/10/2026 21:00 GMT",
-      "created_at": "2026-10-31T21:16:12.334906+00:00",
-      "kind": "event-description",
-      "result": "Princeton men's ice hockey faces Columbia men's ice hockey in an ECAC regular‑season match.",
-      "title": "Princeton vs. Columbia"
-    },
     "2974e0ab8a41409e98e295da093b3e86a5177ee3d88f5c2c412495675dac774d": {
       "created_at": "2026-11-13T16:33:13.684172+00:00",
       "kind": "live-title",
@@ -3257,19 +3268,6 @@
         "raw": "MLTT - Week 5: Portland Paddlers vs. Carolina Gold Rush"
       }
     },
-    "2e1c16dd18e2c76509a98a0d269730f58a635a13893222ea9f6ed556a4302a73": {
-      "context": "MLS fixture scheduled 31/10/2026 16:55 GMT",
-      "created_at": "2026-10-31T16:22:16.312208+00:00",
-      "kind": "event-description",
-      "result": "MLS regular‑season match: Charlotte FC vs Orlando City, Saturday 31 Oct 2026, kickoff 12:00 PM local (16:55 GMT)【1†L12-L13】",
-      "title": "| Charlotte FC vs Orlando City (English)"
-    },
-    "2e40f5db4b7c8583e37ac956287760f5a0cafaabed97bdcdedf024a91086c789": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-30T14:41:38.279093+00:00"
-    },
     "2eb9b4b52ec1d89dc8e29e4fdeff9abba3731deefcea437e6051a0421433792b": {
       "created_at": "2026-11-25T10:30:02.497350+00:00",
       "kind": "live-title",
@@ -3491,13 +3489,6 @@
         "raw": "Syracuse @ Indiana"
       }
     },
-    "3261350bd81f7a3ce4fda99109f9c5d4d67e65389527d6f172f742f64e96241a": {
-      "context": "Disney+ Events event scheduled 31/10/2026 21:00 GMT",
-      "created_at": "2026-10-31T21:16:12.334902+00:00",
-      "kind": "event-description",
-      "result": "College basketball game between Cal State Bakersfield and Cal State Fullerton.",
-      "title": "Cal State Bakersfield vs. Cal State Fullerton"
-    },
     "3269c55fb88b2bc2d7e901894c4599838a8e725d3d43df389a98719b1dba20f8": {
       "created_at": "2026-11-08T16:16:24.705352+00:00",
       "kind": "live-title",
@@ -3542,12 +3533,6 @@
         "description": "Coverage of Steelers against Bengals.",
         "raw": "Steelers @ Bengals (Spanish Broadcast)"
       }
-    },
-    "32fb36f8b9e30a8179d3d08de7be5ee3b2abee45354a285c868134fb5b718c1d": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-30T14:41:38.939966+00:00"
     },
     "33135972befe597dc96b7c5fd7ad0d523b20653149a7937db08e370b204df75f": {
       "created_at": "2026-11-25T10:30:02.497380+00:00",
@@ -3602,13 +3587,6 @@
         "description": "Coverage of Eastern Michigan against Western Michigan.",
         "raw": "Eastern Michigan @ Western Michigan"
       }
-    },
-    "34178c8938652127f2b2d11f300529146449177294227bb237d716c3951fec72": {
-      "context": "Disney+ Events event scheduled 31/10/2026 21:00 GMT",
-      "created_at": "2026-10-31T21:16:12.334909+00:00",
-      "kind": "event-description",
-      "result": "Navy men's ice hockey competes against Bucknell men's ice hockey in an ECAC regular‑season game.",
-      "title": "Navy vs. Bucknell"
     },
     "344f23e334072c8a4c1724521659dc6aa3c35248440249ba385a4aa6b0bad71f": {
       "created_at": "2026-11-06T05:37:48.861289+00:00",
@@ -4045,6 +4023,15 @@
         "raw": "Croatia U21 vs. Germany U21"
       }
     },
+    "3a5c303f1d5574a67218789497f72b9a55c8d6654af063678baee100b32fb493": {
+      "created_at": "2026-12-01T05:03:42.459414+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Panthers vs Buccaneers (Spanish Broadcast)",
+        "description": "Coverage of Panthers against Buccaneers (Spanish Broadcast).",
+        "raw": "Panthers @ Buccaneers (Spanish Broadcast)"
+      }
+    },
     "3a7e32b0f80906d6f324fcda292ef81e7eb420ad7bb2015d6ddddb8dea01fb46": {
       "created_at": "2026-11-04T05:36:14.786996+00:00",
       "kind": "live-title",
@@ -4141,12 +4128,6 @@
         "description": "Coverage of Genoa against Milan.",
         "raw": "Genoa vs. Milan"
       }
-    },
-    "3c1f1310a9ee65e46c5e241c5df9915ddfea02914daaca91d8249b1194b6876d": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-30T14:41:38.939966+00:00"
     },
     "3c552e4e70871dbb0360ab41ca51921a55b82e59a4171fd9013db07c2c75e141": {
       "created_at": "2026-11-06T04:37:05.962177+00:00",
@@ -4270,13 +4251,6 @@
       "result": "Sassuolo play Fiorentina in Serie A at 17:30 GMT on 02/11/2026.",
       "title": "Sassuolo vs Fiorentina"
     },
-    "3dc28e193e149eaa31c366c40595e4e1f13002e4e07630aae6af7f106c75f04c": {
-      "context": "MLS fixture scheduled 31/10/2026 17:55 GMT",
-      "created_at": "2026-10-31T16:22:16.312233+00:00",
-      "kind": "event-description",
-      "result": "MLS regular‑season match: Columbus Crew vs D.C. United, Saturday 31 Oct 2026, kickoff 2:00 PM local (17:55 GMT)【10†L6-L8】",
-      "title": "| Columbus Crew vs D.C. United (English)"
-    },
     "3dce578bde502853840aec41720ff7fd0bc635f6ea1d81b94f6ab3510413fc94": {
       "created_at": "2026-11-19T08:10:30.315674+00:00",
       "kind": "live-title",
@@ -4285,13 +4259,6 @@
         "description": "Coverage of Kansas against Minnesota.",
         "raw": "Kansas @ Minnesota"
       }
-    },
-    "3df2c4a35a92413d7d492ab2faf55c6745258b3aecbbd665c3b8ddc6b783bc3f": {
-      "context": "MLS fixture scheduled 31/10/2026 16:55 GMT",
-      "created_at": "2026-10-31T16:22:16.312227+00:00",
-      "kind": "event-description",
-      "result": "Partido de la temporada regular de MLS: Charlotte FC contra Orlando City, sábado 31 oct 2026, inicio a las 12:00 p.m. local (16:55 GMT)【1†L12-L13】",
-      "title": "| Charlotte FC vs Orlando City (Spanish)"
     },
     "3e0407d92e44656825dd6ef3aaf96f5b0af2551b497a331b6d183a0399f67f6f": {
       "created_at": "2026-11-07T21:15:51.916444+00:00",
@@ -4830,13 +4797,6 @@
       "result": "NC State competes against California in a college basketball match.",
       "title": "NC State vs. California"
     },
-    "44eda551765cf85a0d276a2a86b6888f80f252da39427378fc84d05ea862a06d": {
-      "context": "EFLDoncasterRovers.uk; Next Game: Milton Keynes Dons FC vs Doncaster Rovers FC on 31/10/2026 at 15:00 GMT",
-      "created_at": "2026-10-31T18:12:52.526252+00:00",
-      "kind": "event-description",
-      "result": "English League One fixture: Milton Keynes Dons host Doncaster Rovers at Stadium mk on 31 October 2026, kickoff 15:00 GMT.",
-      "title": "Milton Keynes Dons FC vs Doncaster Rovers FC"
-    },
     "451a5c2578277fcb1295fb72b69544951cfd683569ace45acbbee62a8366b2b2": {
       "created_at": "2026-11-15T17:18:43.376458+00:00",
       "kind": "live-title",
@@ -4864,6 +4824,15 @@
         "raw": "Caledonia Gladiators vs. Leicester Riders"
       }
     },
+    "456eb7f6e3f7873bb9422e56750723b198ab55972da494fb36be6f1f1cd627ec": {
+      "created_at": "2026-12-01T05:03:42.459415+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "River Plate vs La Fama",
+        "description": "Coverage of River Plate against La Fama.",
+        "raw": "River Plate Aruba vs. La Fama"
+      }
+    },
     "45c5ca44b373d6722b1202392062ece731946a4f2334b828cd0884fa99683180": {
       "created_at": "2026-11-09T09:41:25.797842+00:00",
       "kind": "live-title",
@@ -4881,12 +4850,6 @@
         "description": "Coverage of Islanders against Kings.",
         "raw": "Islanders @ Kings"
       }
-    },
-    "45d96b11de625d893a87eda4febda18eb9fbb460ccbc38444097ffdea3044a20": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-30T14:41:38.279093+00:00"
     },
     "45eaf44dd464806b823c8c0e74948509c0a0aca8a060f3ad59fdc637f4283f95": {
       "created_at": "2026-11-08T14:21:22.621305+00:00",
@@ -5205,12 +5168,6 @@
         "raw": "2026 Champions Classic: Kansas vs. Kentucky"
       }
     },
-    "4b348faf389f17b75371234dd8af51bea33943b19993c4769aab8d7bdfa93a23": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-30T14:41:38.939966+00:00"
-    },
     "4b5fc3c362a18c4b153db3c6a8c5deaace29df441fd7ce47530fc9ad1aa5bbdf": {
       "created_at": "2026-11-07T22:16:07.678304+00:00",
       "kind": "live-title",
@@ -5382,13 +5339,6 @@
         "description": "Coverage of UFC Fight Night – Acosta against Walker.",
         "raw": "UFC Fight Night Acosta v Walker - Special Feed"
       }
-    },
-    "4eef478580ecb325758b8dab4f8554ab37fe501915e36c97657df7b5fb1c4049": {
-      "context": "MLS fixture scheduled 31/10/2026 17:55 GMT",
-      "created_at": "2026-10-31T16:22:16.312222+00:00",
-      "kind": "event-description",
-      "result": "MLS regular‑season match: FC Cincinnati vs Philadelphia Union, Saturday 31 Oct 2026, kickoff 2:00 PM local (17:55 GMT)【13†L22-L27】",
-      "title": "| FC Cincinnati vs Philadelphia Union (English)"
     },
     "4f046a4be1c63ac3716afc3603d7ddf3f7f6e8a43258560d0da530432d76b543": {
       "created_at": "2026-11-21T15:25:41.697016+00:00",
@@ -6002,6 +5952,15 @@
       "result": "The Rich Eisen Show episode, 3 Nov 2026, 17:00 GMT.",
       "title": "Tue, 11/3 - The Rich Eisen Show"
     },
+    "57686ab10e6a9a6c86d8bda18012f239f684da9d274d96b138bca314e02f48d2": {
+      "created_at": "2026-12-01T05:03:42.459407+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Panthers vs Buccaneers",
+        "description": "Coverage of Panthers against Buccaneers.",
+        "raw": "Field Pass with The Pat McAfee Show: Panthers @ Buccaneers"
+      }
+    },
     "578b9ad627da7095ae8d19ba62a36bef78ad8adc84b58ff5500b92ff24e1a944": {
       "created_at": "2026-11-14T13:34:13.414019+00:00",
       "kind": "live-title",
@@ -6116,13 +6075,6 @@
         "description": "Coverage of Sint-Truiden against Zulte Waregem.",
         "raw": "Sint-Truiden vs. Zulte Waregem"
       }
-    },
-    "58be4ffa91b48a8b412ee122603ab45c299f78272077d72bd741f9fd5a7e4529": {
-      "context": "Disney+ Events event scheduled 31/10/2026 21:00 GMT",
-      "created_at": "2026-10-31T21:16:12.334921+00:00",
-      "kind": "event-description",
-      "result": "RPI men's ice hockey meets Union men's ice hockey in an ECAC regular‑season game.",
-      "title": "RPI vs. Union"
     },
     "58cfa29ad46255eab7db9e4fb52573b288812dbff13340d40f50e0a52cbc491c": {
       "created_at": "2026-11-07T21:15:51.916430+00:00",
@@ -6963,12 +6915,6 @@
         "raw": "Cuba U23 v Japan U23"
       }
     },
-    "65d13f9983b2e3047e2bc51cd7ad44ab2bc50413014a383273a0fed92f1de470": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-30T14:41:38.279093+00:00"
-    },
     "65ee3e1c3275f5aae6e8917c06f5734a0b751fa55a213965bd6b6801b51b55a5": {
       "created_at": "2026-11-29T12:34:08.806874+00:00",
       "kind": "live-title",
@@ -7296,13 +7242,6 @@
         "raw": "Jets @ Canadiens"
       }
     },
-    "6ca4669c5186e02bf70ba41172929cd3d4f94db87d15ddb3ff0dfa368e0f3ad3": {
-      "context": "DAZN UK event scheduled 31/10/2026 21:00 GMT",
-      "created_at": "2026-10-31T21:16:12.334893+00:00",
-      "kind": "event-description",
-      "result": "Football match between Esgueira and CA Queluz.",
-      "title": "Esgueira vs. CA Queluz"
-    },
     "6cc2d93e86ddec299cb2a7d509fbb46822daef902bea16f741c702328a7d9c71": {
       "created_at": "2026-11-29T20:53:40.197752+00:00",
       "kind": "live-title",
@@ -7431,12 +7370,6 @@
         "description": "Coverage of Alabama against LSU.",
         "raw": "Alabama @ LSU"
       }
-    },
-    "6e6ea4ebf9c32d8708ed354448c600c5ffa0fe4159e79e713435f319714b685d": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-30T14:41:38.939966+00:00"
     },
     "6e744a4b4ed55069303106cc90ed95aa9e02df4e58a79b31adc0b4647d344463": {
       "created_at": "2026-11-28T21:53:17.021599+00:00",
@@ -7808,6 +7741,12 @@
       "result": "Oral Roberts vs. Central Arkansas college baseball game.",
       "title": "Oral Roberts vs. Central Arkansas"
     },
+    "7275e1502a008217f8ec04afe3edb2613a9504cfec9e0103f6be293011182ba3": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-01T05:03:53.584419+00:00"
+    },
     "728c8c18df96d85af85967b9c43c38f395b1136a1c9effbded9155366edab76c": {
       "created_at": "2026-11-17T15:32:08.558523+00:00",
       "kind": "live-title",
@@ -7825,12 +7764,6 @@
         "description": "Coverage of Golden Dream FC against LPRC Oilers.",
         "raw": "Golden Dream FC vs. LPRC Oilers"
       }
-    },
-    "72a69320bff178c09b1d62fe0c97af2ee0d9dc15abb7408bd71c45ee2d4a5cbd": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-30T14:41:38.279093+00:00"
     },
     "72b2aea14bf66d890b1aac448ca5111c1a981e60701ac333fe8f7bb6f15cf5f8": {
       "created_at": "2026-11-11T13:53:16.395621+00:00",
@@ -7901,13 +7834,6 @@
         "description": "Coverage of Sutton against Solihull Moors.",
         "raw": "Sutton vs. Solihull Moors"
       }
-    },
-    "7357b942732d4c65580d46186efa4dbc118e1fc1db6665f3a7dc62a98965372c": {
-      "context": "DAZN UK event scheduled 31/10/2026 21:00 GMT",
-      "created_at": "2026-10-31T21:16:12.334898+00:00",
-      "kind": "event-description",
-      "result": "MLTT Week 4 match: Atlanta Blazers versus Chicago Wind.",
-      "title": "MLTT - Week 4: Atlanta Blazers vs. Chicago Wind"
     },
     "7384eb119d8b19ecac6e29fd6b260d6cf39574ae7a118c8faeb4469d5848cd9c": {
       "created_at": "2026-11-08T05:29:51.590097+00:00",
@@ -8069,12 +7995,6 @@
         "raw": "Panthers @ Capitals"
       }
     },
-    "759f607e82e5104914940b3ec26d07e8cf5166aac26e67fd3d2d79baaed460af": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-30T14:41:38.939966+00:00"
-    },
     "75b120a70f0d8ce8299fc329437b19f6021459f3162fedbe7ac7f0ac7744ae35": {
       "created_at": "2026-11-21T15:25:41.697009+00:00",
       "kind": "live-title",
@@ -8192,13 +8112,6 @@
         "raw": "Sydney, Nova Scotia - Day 5 - Men’s & Women’s Semi-Finals"
       }
     },
-    "783c85e8e46d29d6e139a1120ca0397036b8a17cee730b5a9f0757cfa4a92c2d": {
-      "context": "Disney+ Events event scheduled 31/10/2026 21:00 GMT",
-      "created_at": "2026-10-31T21:16:12.334917+00:00",
-      "kind": "event-description",
-      "result": "Pacific men's ice hockey takes on Denver men's ice hockey in an NCAA Division I regular‑season match.",
-      "title": "Pacific vs. Denver"
-    },
     "784d0fd888134bfa28dde0645df55df59ab005a2b01678517f0f65aafe7a08c8": {
       "created_at": "2026-11-06T05:37:48.861306+00:00",
       "kind": "live-title",
@@ -8315,13 +8228,6 @@
         "description": "Coverage of The Run Home with Scope and Fletch.",
         "raw": "The Run Home with Scope and Fletch"
       }
-    },
-    "7a126331c690613a4e923cda480464cc9f1bc760e4ad75ad7340deb9086b7c77": {
-      "context": "Disney+ Events event scheduled 31/10/2026 21:00 GMT",
-      "created_at": "2026-10-31T21:16:12.334914+00:00",
-      "kind": "event-description",
-      "result": "Yale men's ice hockey plays Harvard men's ice hockey in an ECAC regular‑season contest.",
-      "title": "Yale vs. Harvard"
     },
     "7a128b645fe45e8b668a0bfd7b7772ee4307e9e490ecbb0f692ecc46ce8cab96": {
       "created_at": "2026-11-10T16:30:55.547995+00:00",
@@ -8492,12 +8398,6 @@
         "raw": "Cercle de Joachim vs. Vacoas-Phoenix"
       }
     },
-    "7c3d617f4a8948021996863ba17aad538f3c4c3760dc61adf8c7162e9762352c": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-30T14:41:38.279093+00:00"
-    },
     "7c4e58f58af5377b8a462c762d0a440922d1a5456cb61d9ebf17347c97298333": {
       "created_at": "2026-11-28T21:53:17.021611+00:00",
       "kind": "live-title",
@@ -8578,12 +8478,6 @@
         "description": "Coverage of Yeovil against Forest Green.",
         "raw": "Yeovil vs. Forest Green"
       }
-    },
-    "7d106bca51b62af8395d5044e89cd182ed301dab2a73041fce5cfb6a02cc289d": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-30T14:41:38.279093+00:00"
     },
     "7d12a3376e37c9d1058999b0779eff43155b49973195ad5bc200f3d969065608": {
       "created_at": "2026-11-06T13:50:32.471784+00:00",
@@ -8697,12 +8591,6 @@
       "kind": "event-description",
       "result": "CBS Sports HQ live scoreboard and highlights feed.",
       "title": "cbssportshq: Scoreboard & Highlights"
-    },
-    "7ec18b468f7b31cd868ef0dfb17cf44a5291c2c9a74a075ec82ed8b514658265": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-30T14:41:38.939966+00:00"
     },
     "7ecb92514f68c695108d796e2e1842729844b2f62f7006306ffc9cfd99d30583": {
       "created_at": "2026-11-22T01:52:08.694338+00:00",
@@ -8843,13 +8731,6 @@
         "description": "Coverage of Ngozi City against Olympic Star.",
         "raw": "Ngozi City vs. Olympic Star"
       }
-    },
-    "815003016c15ff9bb60a56af95cf0aefac2f75d7b793907ed151fac3ef38a6a5": {
-      "context": "Disney+ Events event scheduled 31/10/2026 21:15 GMT",
-      "created_at": "2026-10-31T21:16:12.334881+00:00",
-      "kind": "event-description",
-      "result": "Halftime band performances during the Oklahoma football game.",
-      "title": "SEC Halftime Band Performances at Oklahoma"
     },
     "815460267c5e4d3c860835daabea1320ae8f81f4438284d6fde4479c0d6221fb": {
       "created_at": "2026-11-14T13:34:07.126876+00:00",
@@ -9614,12 +9495,6 @@
       "result": "Men’s group stage match between Senegal and Argentina in the Dakar 2026 tournament at 17:25 GMT on 02/11/2026.",
       "title": "Men | Group Stage | Dakar 2026: Senegal - Argentina"
     },
-    "8b86b00906c4858520c677f5fd24f16e9fa4d27c23fbfe765807550bfef4b39e": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-30T14:41:38.939966+00:00"
-    },
     "8b8925499c088aad7710287fbd3d1dbe534f314d3cf69755fd3b694285ceb233": {
       "created_at": "2026-11-10T16:30:33.325107+00:00",
       "kind": "live-title",
@@ -9637,12 +9512,6 @@
         "description": "Coverage of Auckland United against West Coast Rangers.",
         "raw": "Auckland United vs. West Coast Rangers"
       }
-    },
-    "8badb38818962b8054f8962d5418b5a3b33795962ffdb4c36e7f33d66c495f4b": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-30T14:41:38.279093+00:00"
     },
     "8bd84baf85da3ffee6150be5d4b9040c33e6a90afb5ff0325b572805a88bc47b": {
       "created_at": "2026-11-28T04:57:35.416775+00:00",
@@ -10202,12 +10071,6 @@
         "raw": "Alabama @ Vanderbilt"
       }
     },
-    "953dda9b39a65583ceaee3fa609bb32c3baad0f52d94da559f82d92a80ab6dc7": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-30T14:41:38.279093+00:00"
-    },
     "954291e8f31f21fdf43ef96a2f4faaee5340068263ca26c380afbfed289aa26d": {
       "created_at": "2026-11-25T20:11:17.849956+00:00",
       "kind": "live-title",
@@ -10447,13 +10310,6 @@
         "description": "Coverage of Medicine Hat, AB – Day 5 – Men’s & Women’s Semi-Finals.",
         "raw": "Medicine Hat, AB - Day 5 - Men’s & Women’s Semi-Finals"
       }
-    },
-    "992b130f1e8e33e070a72507ed786ed424f7ab07900fce0c5b7e8d3948d75ad9": {
-      "context": "MLS fixture scheduled 31/10/2026 17:55 GMT",
-      "created_at": "2026-10-31T16:22:16.312231+00:00",
-      "kind": "event-description",
-      "result": "Partido de la temporada regular de MLS: FC Cincinnati contra Philadelphia Union, sábado 31 oct 2026, inicio a las 2:00 p.m. local (17:55 GMT)【13†L22-L27】",
-      "title": "| FC Cincinnati vs Philadelphia Union (Spanish)"
     },
     "99338c77dfab3ae212109609aa532332f98ee2e149e3304cb750fb7b54edb179": {
       "created_at": "2026-11-05T05:40:32.979976+00:00",
@@ -11566,13 +11422,6 @@
         "raw": "Georgia @ South Carolina"
       }
     },
-    "a9cdd7eb1d48ed335adbc24e9cf1e973ec59311503b55a86189e757a3ccd7174": {
-      "context": "MLS fixture scheduled 31/10/2026 16:55 GMT",
-      "created_at": "2026-10-31T16:22:16.312208+00:00",
-      "kind": "event-description",
-      "result": "MLS regular‑season match: Charlotte FC vs Orlando City, Saturday 31 Oct 2026, kickoff 12:00 PM local (16:55 GMT)【1†L12-L13】",
-      "title": "| Charlotte FC vs Orlando City (English)"
-    },
     "a9d09396806163be741e12bceaf3487230bb222a5cec7eb38269aa4392a1b915": {
       "created_at": "2026-11-10T05:32:41.514477+00:00",
       "kind": "live-title",
@@ -11898,6 +11747,15 @@
         "raw": "Baylor @ Houston"
       }
     },
+    "af4c26e54172d42ddd580cc0e5ad4112762360fabfef34c24b0230ca7fd56e68": {
+      "created_at": "2026-12-01T05:03:42.459400+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Blackhawks vs Jets",
+        "description": "Coverage of Blackhawks against Jets.",
+        "raw": "Blackhawks @ Jets"
+      }
+    },
     "af651217bf2aaa6a31b5802835caa4a8d5dc79efd1b5effe684427dd7e8b4ff4": {
       "context": "Disney+ Events event scheduled 03/11/2026 17:00 GMT",
       "created_at": "2026-11-03T16:30:41.541203+00:00",
@@ -11949,13 +11807,6 @@
         "description": "Coverage of Bnei Penlink Herzliya against Telekom Baskets Bonn.",
         "raw": "Bnei Penlink Herzliya vs. Telekom Baskets Bonn"
       }
-    },
-    "b021a15c32258620119c03d04df5b527cceaf477094af4a42d5d65f0860e85fa": {
-      "context": "Disney+ Events event scheduled 31/10/2026 21:30 GMT",
-      "created_at": "2026-10-31T21:16:12.334888+00:00",
-      "kind": "event-description",
-      "result": "College basketball game between Gardner‑Webb and South Carolina Upstate.",
-      "title": "Gardner-Webb vs. South Carolina Upstate"
     },
     "b02e194dd27d5896e97328c6263d5a72c35ffdcb8295c65cfd172bc0d56e63f0": {
       "created_at": "2026-11-20T12:38:45.034173+00:00",
@@ -12482,12 +12333,6 @@
         "raw": "Islanders @ Kings"
       }
     },
-    "b7b788dece07cd6026684886bd3409ebc9a1b639136954fb7658b5f6d797db91": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-30T14:41:38.279093+00:00"
-    },
     "b7b9f3a586d19b3370e04e83e1bf3756304efee691c3175ab481d79e0d316f9c": {
       "created_at": "2026-11-08T15:17:34.680498+00:00",
       "kind": "live-title",
@@ -12898,12 +12743,6 @@
         "raw": "Sint-Truiden vs. Genk"
       }
     },
-    "bdd9de382c02163013fc1e7248f03eec6522bd287eccfc4bb3ef244eec0ce9f1": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-30T14:41:38.939966+00:00"
-    },
     "bdefd0e227ecc0b6c2fe88d1c4cc6899e84e6e48cafcf7a726ed37ae996c662f": {
       "created_at": "2026-11-14T06:31:37.561338+00:00",
       "kind": "live-title",
@@ -13070,12 +12909,6 @@
         "description": "Coverage of EFC 139: Mkhwanazi against Hinda.",
         "raw": "EFC 139: Mkhwanazi vs. Hinda"
       }
-    },
-    "c0f4a728b8f2d02101a785faf5d172114ad5a2454492e49c64fd3c8e6620dbee": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-30T14:41:38.939966+00:00"
     },
     "c0f888d85723428f78ef3c9954aec7e6b681b3aa659f7fe755042895d75d89c9": {
       "created_at": "2026-11-21T16:25:10.199504+00:00",
@@ -13535,13 +13368,6 @@
         "raw": "Limoges vs. Paris"
       }
     },
-    "c82194d0355b709c4af5aed70f56b767e45eafe9387ba8415b6b76343e2acbf9": {
-      "context": "MLS fixture scheduled 31/10/2026 17:55 GMT",
-      "created_at": "2026-10-31T16:22:16.312222+00:00",
-      "kind": "event-description",
-      "result": "MLS regular‑season match: FC Cincinnati vs Philadelphia Union, Saturday 31 Oct 2026, kickoff 2:00 PM local (17:55 GMT)【13†L22-L27】",
-      "title": "| FC Cincinnati vs Philadelphia Union (English)"
-    },
     "c82ba0ba371dd52f49803c8692b920abc238df7e41cd707b19f10cf09a66f117": {
       "created_at": "2026-11-21T14:17:38.344491+00:00",
       "kind": "live-title",
@@ -13549,6 +13375,15 @@
         "clean_title": "Ohio State vs Nebraska, BYU vs Kansas, Wake Forest vs Georgia Tech, Vanderbilt vs Florida",
         "description": "Coverage of Ohio State against Nebraska, BYU vs Kansas, Wake Forest vs Georgia Tech, Vanderbilt vs Florida.",
         "raw": "OSU @ NEB, BYU @ KU, WAKE @ GT, VAN @ UF"
+      }
+    },
+    "c8335087f0903b2c52a83e6e1397b7cdbca48c11bb1850d92148c82d154823f8": {
+      "created_at": "2026-12-01T05:03:42.459410+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Hurricanes vs Rangers",
+        "description": "Coverage of Hurricanes against Rangers.",
+        "raw": "Hurricanes @ Rangers"
       }
     },
     "c84d09c6ea80c1d393e258090a39c8d22240054c9518594862d7eaf031e315db": {
@@ -14394,12 +14229,6 @@
         "raw": "Blackhawks @ Kraken"
       }
     },
-    "d1f27299092a1412deb88fe9b59dcbc5ee021318fafb7ae5237ea2a59c7e9747": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-30T14:41:38.939966+00:00"
-    },
     "d22c5e3ebf0d5485d7f959530bccb08b9e57187837fa152371804d0f37045627": {
       "created_at": "2026-11-21T05:35:11.812293+00:00",
       "kind": "live-title",
@@ -15004,6 +14833,15 @@
         "raw": "Memphis Wrestling Thanksgiving Little Boogeyman"
       }
     },
+    "dc7dd7ef9cb2963e984cfa6ab7d375398c599067cbc3c6a054630c4118e67f8f": {
+      "created_at": "2026-12-01T05:03:42.459412+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Panthers vs Buccaneers",
+        "description": "Coverage of Panthers against Buccaneers.",
+        "raw": "Panthers @ Buccaneers"
+      }
+    },
     "dca93ba843bcb034c224506ca1402dbd4ba95e998e166dd53666e350d6d900a7": {
       "context": "MAX UK event scheduled 03/11/2026 15:25 GMT",
       "created_at": "2026-11-03T15:25:28.327524+00:00",
@@ -15473,13 +15311,6 @@
       "result": "Stanford Cardinal compete against No. 10 North Carolina Tar Heels in the NCAA men’s basketball quarterfinals.",
       "title": "Stanford vs. #10 North Carolina (Quarterfinals)"
     },
-    "e3c18cef8d511bd978de57b7e9a5c66b5299c0d470b65d9b5af9d7f6fafb16ae": {
-      "context": "MLS fixture scheduled 31/10/2026 17:55 GMT",
-      "created_at": "2026-10-31T16:22:16.312233+00:00",
-      "kind": "event-description",
-      "result": "MLS regular‑season match: Columbus Crew vs D.C. United, Saturday 31 Oct 2026, kickoff 2:00 PM local (17:55 GMT)【10†L6-L8】",
-      "title": "| Columbus Crew vs D.C. United (English)"
-    },
     "e3cf558ebadfedccfbb1741cb2811fa2159ffa6731c1dcff0112894c7286f9b1": {
       "context": "Disney+ Events event scheduled 01/11/2026 03:55 GMT",
       "created_at": "2026-11-01T06:23:52.067205+00:00",
@@ -15946,13 +15777,6 @@
         "raw": "Blue Jackets @ Blackhawks"
       }
     },
-    "e98ced1e4d10275fdcb0778226f3981284d438f3aecdea271e4c65e730087e1f": {
-      "context": "EFLDoncasterRovers.uk; Next Game: Milton Keynes Dons FC vs Doncaster Rovers FC on 31/10/2026 at 15:00 GMT",
-      "created_at": "2026-10-31T18:12:52.526252+00:00",
-      "kind": "event-description",
-      "result": "English League One fixture: Milton Keynes Dons host Doncaster Rovers at Stadium mk on 31 October 2026, kickoff 15:00 GMT.",
-      "title": "Milton Keynes Dons FC vs Doncaster Rovers FC"
-    },
     "e99c661cd04d547ee576cf3f911da2fc48b3094a4fd64e15fd1db97a246ad0ae": {
       "created_at": "2026-11-30T14:26:37.773175+00:00",
       "kind": "live-title",
@@ -16012,6 +15836,15 @@
         "clean_title": "Anaheim Ducks vs. Calgary Flames",
         "description": "Coverage of Anaheim Ducks against Calgary Flames.",
         "raw": "Ducks @ Flames"
+      }
+    },
+    "eb61d820cbae3601805eff210be48c47e4a7eb4d86e883406122a3a7ed8197ba": {
+      "created_at": "2026-12-01T05:03:42.459403+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Canadiens vs Mammoth",
+        "description": "Coverage of Canadiens against Mammoth.",
+        "raw": "Canadiens @ Mammoth"
       }
     },
     "eb62bab387fef24bf181bc7a5cabdb0ec00e30cc7bbceb84363129da62fadecc": {
@@ -16093,6 +15926,15 @@
         "clean_title": "Predators vs Ducks",
         "description": "Coverage of Predators against Ducks.",
         "raw": "Predators @ Ducks"
+      }
+    },
+    "ec700b94934bc44a2e79d13bf3c36f5d4e28a946e9d6221b3c0a9aede9e910e0": {
+      "created_at": "2026-12-01T05:03:42.459409+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Flyers vs Maple Leafs",
+        "description": "Coverage of Flyers against Maple Leafs.",
+        "raw": "Flyers @ Maple Leafs"
       }
     },
     "ec9c59c63414e55b898a8f38d831c2fdc5e25dc6f949b6b1aece2949f30662a7": {
@@ -17308,16 +17150,11 @@
         "description": "Coverage of Florida against Kentucky.",
         "raw": "Florida @ Kentucky"
       }
-    },
-    "ffc1dcfa2d72f063023595cc055564bc39c8be8fd5373a3703d4b2e6a1fc9c96": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-11-30T14:41:38.279093+00:00"
     }
   },
   "provider_cooldowns": {
-    "gemini": "2026-11-30T20:26:33.982761+00:00"
+    "gemini": "2026-12-01T11:03:33.613924+00:00",
+    "groq": "2026-12-01T05:03:53.584419+00:00"
   },
   "version": 1
 }
