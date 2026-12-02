@@ -127,13 +127,6 @@
         "raw": "Colombia U17 vs. Serbia U17"
       }
     },
-    "024a8f384ce131a4fe8c49223ef8964848ac58e4b57f8a53a6730668d0a777e8": {
-      "context": "MAX UK event scheduled 01/11/2026 15:25 GMT",
-      "created_at": "2026-11-01T15:17:06.400733+00:00",
-      "kind": "event-description",
-      "result": "Women’s Group Stage match between Colombia and Ukraine in the Dakar 2026 Youth Olympic Futsal Tournament.",
-      "title": "Women | Group Stage | Dakar 2026: Colombia - Ukraine"
-    },
     "0258a537ef4ca68baf17727436b9579958794d7148f3c0730e7e03a880b6bed2": {
       "created_at": "2026-11-26T13:08:47.773212+00:00",
       "kind": "live-title",
@@ -239,13 +232,6 @@
         "description": "Coverage of Mammoth against Maple Leafs.",
         "raw": "Mammoth @ Maple Leafs"
       }
-    },
-    "0413aabb229fadc9ef56ea4d8bcc2f46d36a4b32173090dc2ce6259fda2098be": {
-      "context": "Disney+ Events event scheduled 01/11/2026 18:25 GMT",
-      "created_at": "2026-11-01T18:15:10.922558+00:00",
-      "kind": "event-description",
-      "result": "A placement match for 9th place in the Messi Cup 2026.",
-      "title": "Messi Cup 2026 (9th Place Match)"
     },
     "04371164fb471e337902bbd19233c0c7118b53ab398ae62944d471654f09ba04": {
       "created_at": "2026-11-20T18:37:11.300358+00:00",
@@ -488,13 +474,6 @@
         "raw": "Georgia @ North Carolina"
       }
     },
-    "07e83b2e2ddbdff0f0c0b79bd2d0b09b98a65d4706cc1159e6b5c6ad8cfeae50": {
-      "context": "ESPN+ event scheduled 01/11/2026 02:00 GMT",
-      "created_at": "2026-11-01T09:25:26.843938+00:00",
-      "kind": "event-description",
-      "result": "Idaho Vandals face Portland State Vikings in a men's college basketball match.",
-      "title": "Idaho vs. Portland State"
-    },
     "07efb5926cbf3232f01d6744268ee2d3e5e177b0624128860f68127fa62ac24a": {
       "created_at": "2026-11-21T14:16:27.554617+00:00",
       "kind": "live-title",
@@ -548,13 +527,6 @@
         "description": "Coverage of Duke against Miami, Wisconsin vs. Maryland, Syracuse vs. North Carolina State, Alabama vs. Vanderbilt.",
         "raw": "DUKE @ MIM, WIS @ MD, SYR @ NCSU, ALA @ VAM"
       }
-    },
-    "08ab0d32bedc92ca1a8f891dffbf0953de3118644f615fa6c0018f084ab752ed": {
-      "context": "DAZN UK event scheduled 01/11/2026 18:00 GMT",
-      "created_at": "2026-11-01T18:15:10.922570+00:00",
-      "kind": "event-description",
-      "result": "NFL games: Minnesota Vikings vs. Detroit Lions, Cleveland Browns vs. Pittsburgh Steelers, Atlanta Falcons vs. Tampa Bay Buccaneers, plus RedZone.",
-      "title": "MIN @ DET, CLE @ PIT, ATL @ TB, RedZone"
     },
     "094f20ad3e6456efbd7b64cb758de4b6b3867bf19c8ebadb89c58877b9fb5b1e": {
       "created_at": "2026-11-24T16:23:55.945448+00:00",
@@ -670,13 +642,6 @@
       "kind": "event-description",
       "result": "NHL game: Calgary Flames vs San Jose Sharks.",
       "title": "Flames @ Sharks"
-    },
-    "0b01faf040a8363faedd5e32be88eb81c1875095b0b1968538be56dee8412f0c": {
-      "context": "Disney+ Events event scheduled 01/11/2026 12:00 GMT",
-      "created_at": "2026-11-01T12:11:17.877036+00:00",
-      "kind": "event-description",
-      "result": "Eyewitness News Marathon Sunday coverage.",
-      "title": "Eyewitness News: Marathon Sunday"
     },
     "0b18888fa39149c25a9d3a66e340a21b33fffc5eecbaec43db4b8f13ff459c34": {
       "created_at": "2026-11-06T16:30:24.696010+00:00",
@@ -867,6 +832,12 @@
         "description": "Coverage of FC 334 Gane against Hokit.",
         "raw": "FC 334 Gane v Hokit - Special Feed"
       }
+    },
+    "0e06c8611ed59d353e7de5926392fe16b16ad697c956d4bf2837248154c15f8d": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-02T00:36:08.922207+00:00"
     },
     "0e08e6deebebcf258077d97f41bb666c14199bf4c25d5771853a9c0258831693": {
       "created_at": "2026-11-20T10:37:33.605021+00:00",
@@ -2052,13 +2023,6 @@
         "raw": "Croatia vs. Netherlands"
       }
     },
-    "2030ad3fbcef9ed9d592d2eeee0a629bdc0203976791663169594a175328eab1": {
-      "context": "Disney+ Events event scheduled 02/11/2026 00:00 GMT",
-      "created_at": "2026-11-02T00:12:44.516358+00:00",
-      "kind": "event-description",
-      "result": "College basketball game: Florida International University vs. Temple University.",
-      "title": "Florida International vs. Temple"
-    },
     "2047a0e4fe9a3118d911e628f52deb43132eaa5f062a35b0250d0d211b238f56": {
       "context": "DAZN UK event scheduled 03/11/2026 13:45 GMT",
       "created_at": "2026-11-03T12:31:31.234436+00:00",
@@ -2092,13 +2056,6 @@
         "description": "Coverage of Baylor against USC.",
         "raw": "Baylor @ USC"
       }
-    },
-    "20a8f5d15430981dafce7b4579a11bcb7bebb1d27d82a78bc4a5d723b4b1f3ab": {
-      "context": "DAZN UK event scheduled 01/11/2026 15:30 GMT",
-      "created_at": "2026-11-01T15:17:06.400745+00:00",
-      "kind": "event-description",
-      "result": "Domestic basketball game between Saint Quentin and ASVEL scheduled for 1 Nov 2026 at 15:30 GMT.",
-      "title": "Saint Quentin vs. ASVEL"
     },
     "20aefbe5d281507c5318523c7f17987fa543d58d9c7ce1660bfe81193bce210b": {
       "context": "Disney+ Events event scheduled 03/11/2026 03:00 GMT",
@@ -2398,13 +2355,6 @@
         "raw": "Bruins @ Penguins"
       }
     },
-    "24ebd9192f9f8fb597e1fa64b9d5987870724af0dbda302b194851312b167dce": {
-      "context": "MAX UK event scheduled 01/11/2026 22:00 GMT",
-      "created_at": "2026-11-01T21:19:10.371171+00:00",
-      "kind": "event-description",
-      "result": "North Carolina Courage play Denver Summit in the National Women’s Soccer League on 01/11/2026 at 22:00 GMT.",
-      "title": "NWSL: North Carolina Courage - Denver Summit"
-    },
     "251709f0aec90a1ea53840a9e4dc8e19b36101d11944adcb5881fe3c749d9f63": {
       "created_at": "2026-11-14T05:29:37.608182+00:00",
       "kind": "live-title",
@@ -2422,13 +2372,6 @@
         "description": "Coverage of Red Wings against Lightning.",
         "raw": "Red Wings @ Lightning"
       }
-    },
-    "253642a0155a1d1a5ce417c30a73330271972de3d9ea5e526826b3add6cb2f98": {
-      "context": "Disney+ Events event scheduled 01/11/2026 21:30 GMT",
-      "created_at": "2026-11-01T21:19:10.371123+00:00",
-      "kind": "event-description",
-      "result": "Gotham FC play Utah Royals FC in a women’s soccer match on the Disney+ Events platform.",
-      "title": "Gotham FC vs. Utah Royals FC"
     },
     "2552394a0266e38e9a08ef0add89cb270df03217850b9fe82cee7b8231e5b266": {
       "created_at": "2026-11-21T14:17:17.573057+00:00",
@@ -2555,13 +2498,6 @@
         "description": "Coverage of ND against SYR, NCSU @ UNC, LOU @ UK, CONN @ WYO.",
         "raw": "ND @ SYR, NCSU @ UNC, LOU @ UK, CONN @ WYO"
       }
-    },
-    "26624a2a499c000baaa17b6c03d9e4e0dba0a6dc88e1b46d025fd18506122b05": {
-      "context": "Disney+ Events event scheduled 01/11/2026 22:00 GMT",
-      "created_at": "2026-11-01T21:19:10.371177+00:00",
-      "kind": "event-description",
-      "result": "The En Español‑NWSL on ESPN Presented by Ally broadcast features NWSL games in Spanish on 01/11/2026 at 22:00 GMT.",
-      "title": "En Español-NWSL on ESPN Presented by Ally"
     },
     "2686907d9c58da4b48c82456d51e5fd67f3e87d99af473074ca3f2c1cde15368": {
       "created_at": "2026-11-25T01:05:11.489083+00:00",
@@ -2757,13 +2693,6 @@
         "raw": "Sydney, Nova Scotia - Day 1, Draw 2"
       }
     },
-    "28bbe56368e4141ce3b4e2e78cc3a10d67772fabaf9ba2085b4379e6cdaadd0b": {
-      "context": "Disney+ Events event scheduled 01/11/2026 21:00 GMT",
-      "created_at": "2026-11-01T21:19:10.371141+00:00",
-      "kind": "event-description",
-      "result": "Loyola Marymount competes against Portland in a college basketball match.",
-      "title": "Loyola Marymount vs. Portland"
-    },
     "28bdd569970325ba72ae87640b24e311fa1097db64b55bb7861a303e0c314f01": {
       "created_at": "2026-11-15T06:33:59.821297+00:00",
       "kind": "live-title",
@@ -2790,13 +2719,6 @@
         "description": "Coverage of Tennis against Vanderbilt, Purdue vs Idaho, Auburn vs Alabama, Pittsburgh vs California.",
         "raw": "TENN @ VAN, PUR @ IDN, AUB @ ALA, PITT @ CAL"
       }
-    },
-    "2925f743caec3f17a17714fd3597701b296c5629b69264d4908dccc6d55d79e4": {
-      "context": "DAZN UK event scheduled 01/11/2026 15:15 GMT",
-      "created_at": "2026-11-01T15:17:06.400725+00:00",
-      "kind": "event-description",
-      "result": "Domestic league match between Liberte FC and JS Tahoua scheduled for 1 Nov 2026 at 15:15 GMT.",
-      "title": "Liberté FC vs. JS Tahoua"
     },
     "292b887258599183a3fe3d3ca3224ec449188b04c4cfe171a8f79b21b8d13ccb": {
       "created_at": "2026-11-18T05:43:28.894754+00:00",
@@ -2851,13 +2773,6 @@
         "description": "Coverage of Canadiens against Hurricanes.",
         "raw": "Canadiens @ Hurricanes"
       }
-    },
-    "29950b1bfc0a56d465ac7bb46d768a3c89e697e4358b1aaa39c20d73c6202fdb": {
-      "context": "Disney+ Events event scheduled 01/11/2026 01:30 GMT",
-      "created_at": "2026-11-01T09:25:26.843945+00:00",
-      "kind": "event-description",
-      "result": "Calgary Flames host Colorado Avalanche in an NHL regular‑season game.",
-      "title": "Calgary Flames vs. Colorado Avalanche"
     },
     "2997384c320dea216ddc289ff13b776a3dfd71dcc882c633056842e0691c221a": {
       "created_at": "2026-11-10T16:30:55.547996+00:00",
@@ -3171,6 +3086,21 @@
         "raw": "Pacheco vs. Fulghum"
       }
     },
+    "2cdea6fc4b6e95e8d04c36fd29c1b18a7baab982fdb91047c1896e2702f04d16": {
+      "created_at": "2026-12-02T00:21:08.305709+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Rutgers Scarlet Knights vs Indiana Hoosiers",
+        "description": "Coverage of Rutgers Scarlet Knights against Indiana Hoosiers.",
+        "raw": "Rutgers @ Indiana"
+      }
+    },
+    "2d104988365c61795daa2730275c3951eb397ec00dbcc755fc023b6cd8196e47": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-02T00:36:02.829927+00:00"
+    },
     "2d22dd28cceaa44e63fd0f42e63e45c9815de9ea991433f16e449411530e8d95": {
       "created_at": "2026-11-18T17:38:00.284013+00:00",
       "kind": "live-title",
@@ -3224,6 +3154,12 @@
         "description": "Coverage of Flames against Kraken.",
         "raw": "Flames @ Kraken"
       }
+    },
+    "2d859d51b8fe570d431978b65416e72bca38a1aca89f26b06d317a0718d50ed6": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-02T00:36:02.829927+00:00"
     },
     "2d975a7d3f5ed0d826b859e8c5165d0de7eac8c96ac552dc5080cea39419543b": {
       "created_at": "2026-11-20T05:40:59.837939+00:00",
@@ -3427,13 +3363,6 @@
         "description": "Coverage of Barcelona against Obradoiro.",
         "raw": "Barcelona vs. Obradoiro"
       }
-    },
-    "310e3a693c48be79873f6bf902ec18c5aa920c18bbe584492ec56f47dbe3b8eb": {
-      "context": "Disney+ Events event scheduled 02/11/2026 00:00 GMT",
-      "created_at": "2026-11-02T00:12:44.516362+00:00",
-      "kind": "event-description",
-      "result": "College basketball game: Memphis Tigers vs. Tulsa Golden Hurricane.",
-      "title": "Memphis vs. Tulsa"
     },
     "311097e48e88b09331eeda8d8970202c5cd94fa15afa447525c5a16115136caf": {
       "created_at": "2026-11-17T13:54:02.320913+00:00",
@@ -4429,13 +4358,6 @@
         "raw": "MLTT - Week 6: New York Slice vs. Los Angeles Spinners"
       }
     },
-    "3ff295c893ee7d0c989f7db3aab8d190e06d30d7a80c2b40caba10137274261c": {
-      "context": "MAX UK event scheduled 01/11/2026 02:00 GMT",
-      "created_at": "2026-11-01T09:25:26.843941+00:00",
-      "kind": "event-description",
-      "result": "Essendon Bombers compete against Collingwood Magpies in AFLW Round 12.",
-      "title": "AFLW | Round 12: Essendon - Collingwood"
-    },
     "3ffddc65056d5c991663fa85340c3340e8db30432146255115dd3ece37258c7e": {
       "created_at": "2026-11-21T07:52:04.205412+00:00",
       "kind": "live-title",
@@ -4749,13 +4671,6 @@
         "raw": "Michigan @ Oregon"
       }
     },
-    "444f0a328d06497dce5b298dbd17c6d2fc29fd2a9afffafedb0c9ee3f70cb232": {
-      "context": "Disney+ Events event scheduled 02/11/2026 00:00 GMT",
-      "created_at": "2026-11-02T00:12:44.516370+00:00",
-      "kind": "event-description",
-      "result": "USL Championship quarterfinal: Charlotte Independence vs. FC Naples.",
-      "title": "Charlotte Independence vs. FC Naples (Quarterfinal)"
-    },
     "446a1f831d51d95660fc3f34abe16bbd035ae1f370eac4470153c6426dfd9c8c": {
       "created_at": "2026-11-12T09:36:23.034840+00:00",
       "kind": "live-title",
@@ -4789,13 +4704,6 @@
         "description": "Coverage of NARA Nationals at Southern Illinois Center.",
         "raw": "NARA Nationals Southern Illinois"
       }
-    },
-    "44c9cf203728cadbb0a6a68c9267443898a81044fb0a5642674cecd5e8dc31b4": {
-      "context": "Disney+ Events event scheduled 01/11/2026 21:00 GMT",
-      "created_at": "2026-11-01T21:19:10.371150+00:00",
-      "kind": "event-description",
-      "result": "NC State competes against California in a college basketball match.",
-      "title": "NC State vs. California"
     },
     "451a5c2578277fcb1295fb72b69544951cfd683569ace45acbbee62a8366b2b2": {
       "created_at": "2026-11-15T17:18:43.376458+00:00",
@@ -4894,13 +4802,6 @@
         "raw": "Venezuela U23 vs. Republic of Korea U23"
       }
     },
-    "46824aba36dc3b2ffde6ca463a679d6a58b9de14b2eeae362ae83c8337ef4999": {
-      "context": "Disney+ Events event scheduled 01/11/2026 21:55 GMT",
-      "created_at": "2026-11-01T21:19:10.371168+00:00",
-      "kind": "event-description",
-      "result": "The Messi Cup 2026 final, a club football match featuring Lionel Messi’s team against the tournament’s runner‑up, is scheduled for 21:55 GMT on 01/11/2026.",
-      "title": "Messi Cup 2026 (Final)"
-    },
     "46f814787e3982de9aec81a988996e7ebcf3d6414fcd58eac5dbf7618ec6ff16": {
       "created_at": "2026-11-29T12:34:12.637833+00:00",
       "kind": "live-title",
@@ -4962,13 +4863,6 @@
         "raw": "NO @ CIN, BAL @ HOU, NYJ @ MIA, RedZone"
       }
     },
-    "48c3cba40aa32d6fc175fdf8cd45ed8958fd7e0d990a77a6a6b51bf72d85f811": {
-      "context": "Disney+ Events event scheduled 01/11/2026 18:25 GMT",
-      "created_at": "2026-11-01T18:15:10.922550+00:00",
-      "kind": "event-description",
-      "result": "Flamengo vs. Boca Juniors compete for 5th place in the Messi Cup 2026.",
-      "title": "Messi Cup 2026 (5th Place Match)"
-    },
     "48cd6c1e97d84038457c091c5431e1c8ff3919c109c376fc7ce9d8579589e13e": {
       "created_at": "2026-11-20T06:37:15.185507+00:00",
       "kind": "live-title",
@@ -4986,13 +4880,6 @@
         "description": "Coverage of Morocco U17 against China U17.",
         "raw": "Morocco U17 vs. China PR U17"
       }
-    },
-    "48dc300de7dbc052bffb9026d258fa874acd03b8b2aa11ae9126def0e262dd26": {
-      "context": "Disney+ Events event scheduled 01/11/2026 21:00 GMT",
-      "created_at": "2026-11-01T21:19:10.371144+00:00",
-      "kind": "event-description",
-      "result": "Army plays Colgate in a college basketball contest.",
-      "title": "Army vs. Colgate"
     },
     "4920db5583da1aff0a53cfa468136768ec49ca2a68e90b143525e60910a7c015": {
       "created_at": "2026-11-28T21:53:41.113208+00:00",
@@ -5116,13 +5003,6 @@
         "raw": "Skënderbeu Korçë vs. Apolonia Fier"
       }
     },
-    "4ab496e79c822b965e1d0a28fce42f8618b6f740d452595e6c69c2ab9b04c048": {
-      "context": "Disney+ Events event scheduled 01/11/2026 21:00 GMT",
-      "created_at": "2026-11-01T21:19:10.371147+00:00",
-      "kind": "event-description",
-      "result": "#22 Florida State takes on Miami in a college basketball game.",
-      "title": "#22 Florida State vs. Miami"
-    },
     "4ada87d2a63a46afda8349fc01c1137bcdb502782b9af81a41e30611105ea112": {
       "created_at": "2026-11-29T20:53:45.008711+00:00",
       "kind": "live-title",
@@ -5238,13 +5118,6 @@
         "raw": "Saudi Arabia vs. Korea Republic"
       }
     },
-    "4cd32d771817f84b35a6506c75bf41a54100ba895e455bc7e3573d2681ee79f6": {
-      "context": "Disney+ Events event scheduled 01/11/2026 02:00 GMT",
-      "created_at": "2026-11-01T09:25:26.843916+00:00",
-      "kind": "event-description",
-      "result": "Utah Valley Wolverines host Cal State Bakersfield Roadrunners in a women's college basketball game.",
-      "title": "Utah Valley vs. Cal State Bakersfield"
-    },
     "4cef3c6274b5da17912cb280f5d31845597f84515545a132f503041d633e9721": {
       "created_at": "2026-11-25T20:11:14.165417+00:00",
       "kind": "live-title",
@@ -5269,13 +5142,6 @@
       "kind": "event-description",
       "result": "Rivier Raiders play the UMass Lowell River Hawks in a men’s college basketball game.",
       "title": "Rivier vs. UMass Lowell"
-    },
-    "4daeb72d965bc498a492590c7f553d4140dbc0c368991323070673d5169e5902": {
-      "context": "Disney+ Events event scheduled 01/11/2026 02:00 GMT",
-      "created_at": "2026-11-01T06:23:52.067240+00:00",
-      "kind": "event-description",
-      "result": "NCAA Division I men’s soccer match: San Diego vs. Seattle U at Championship Field",
-      "title": "San Diego vs. Seattle U"
     },
     "4dbc57174b562b800370f7618fff239043da0a8c17fae66f4667bce8755d8f24": {
       "created_at": "2026-11-27T04:32:35.915434+00:00",
@@ -5412,13 +5278,6 @@
         "raw": "Jaguars @ Ravens (US., French, German, Japanese, Portuguese Game Commentary Available)"
       }
     },
-    "4fd7a0684ab2cedf460919c7b33ae3577206867f85275e40842378fd1f7efdf8": {
-      "context": "Disney+ Events event scheduled 01/11/2026 03:30 GMT",
-      "created_at": "2026-11-01T06:23:52.067220+00:00",
-      "kind": "event-description",
-      "result": "NYC Marathon countdown event featuring a live countdown to the starting line, 3:30 pm GMT.",
-      "title": "NYC Marathon: Countdown to the Starting Line"
-    },
     "4ff4ab7bc2376f863be2729b0542a0ac2b9c7dc41d38bdaf7d8daa943df9ef8e": {
       "created_at": "2026-11-17T15:32:08.558515+00:00",
       "kind": "live-title",
@@ -5495,13 +5354,6 @@
         "description": "Coverage of PPL MGM Las Vegas - Day 3 - Session 2.",
         "raw": "PPL MGM Las Vegas - Day 3 - Session 2"
       }
-    },
-    "511b3690f2b7f3cf1935e4c2c73cac83cb4e8a224e37940e77a970891ee11649": {
-      "context": "Disney+ Events event scheduled 01/11/2026 21:00 GMT",
-      "created_at": "2026-11-01T21:19:10.371165+00:00",
-      "kind": "event-description",
-      "result": "Notre Dame women's soccer faces Stanford women's soccer at Edwards Stadium in Berkeley, CA on Sunday, November 1 2026.",
-      "title": "#9 Notre Dame vs. #13 Stanford"
     },
     "5138c62dbbaba78753223880848da38ff883c67866404810aedfda0aaf22bb03": {
       "created_at": "2026-11-07T05:28:43.411748+00:00",
@@ -5758,13 +5610,6 @@
       "result": "Chicago Bears host Seattle Seahawks in Week 8 of the 2026 NFL season at Lumen Field.",
       "title": "Bears @ Seahawks"
     },
-    "546ad59c97359ccc424bcde17f05527f1032d948907c24fc038699f0cb4077a4": {
-      "context": "Disney+ Events event scheduled 01/11/2026 21:00 GMT",
-      "created_at": "2026-11-01T21:19:10.371137+00:00",
-      "kind": "event-description",
-      "result": "Western Illinois faces Southern Indiana in a college basketball game.",
-      "title": "Western Illinois vs. Southern Indiana"
-    },
     "54bd17f23fbfadb3f80cbf9168e1125892769d4f94b1d047f5bd8cc76431f240": {
       "created_at": "2026-11-14T13:34:29.850269+00:00",
       "kind": "live-title",
@@ -5898,6 +5743,15 @@
         "clean_title": "Machokha FC vs Bantu FC",
         "description": "Coverage of Machokha FC against Bantu FC.",
         "raw": "Machokha FC vs. Bantu FC"
+      }
+    },
+    "56851143516fbfaf113cd05e5182d5d45c9a2fd73e779c0a9bf508c5ae787ddc": {
+      "created_at": "2026-12-02T00:21:08.305715+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Dallas Stars vs Seattle Kraken",
+        "description": "Coverage of Dallas Stars against Seattle Kraken.",
+        "raw": "Stars @ Kraken"
       }
     },
     "56891313134fb3bfb86ed3cda789339060581faa9ef86a86e6c023aa8c0eddf5": {
@@ -6120,13 +5974,6 @@
         "description": "Coverage of Stanford against California.",
         "raw": "Stanford @ California"
       }
-    },
-    "59706ef2f429eb9f26d1d6c0c96a4307715101d329c52f691e0fff66fe3cdb9a": {
-      "context": "DAZN UK event scheduled 01/11/2026 12:00 GMT",
-      "created_at": "2026-11-01T12:11:17.877030+00:00",
-      "kind": "event-description",
-      "result": "Araz‑Naxçıvan PFK vs Neftçi PFK in the Azerbaijan Premier League.",
-      "title": "Araz-Naxçıvan PFK vs. Neftçi PFK"
     },
     "597e3dd69ceaa6297361018f0efb5954cab775b69edaa17f161f1b572f6a8084": {
       "created_at": "2026-11-11T13:53:16.395614+00:00",
@@ -6967,13 +6814,6 @@
         "raw": "Players Era 16 - Championship Game #2: Creighton vs. Gonzaga"
       }
     },
-    "675e0ebe01566e0fc4340964197be0822a5976b61e6f89d35d23b4940396a331": {
-      "context": "Disney+ Events event scheduled 01/11/2026 21:30 GMT",
-      "created_at": "2026-11-01T21:19:10.371127+00:00",
-      "kind": "event-description",
-      "result": "Lamar University competes against Houston Christian University in a college football game streamed on Disney+ Events.",
-      "title": "Lamar vs. Houston Christian"
-    },
     "676914253cf0a2e2274ee38c8a3f0837c7aa13377636c03e56465cbc6455bb63": {
       "created_at": "2026-11-14T13:34:16.187650+00:00",
       "kind": "live-title",
@@ -7319,6 +7159,15 @@
         "raw": "LSU @ TENN, IDN @ UW, ARK @ TEX, NCSU @ FSU"
       }
     },
+    "6dd7c501c4d4c0b4227c2f4cda9af0aca5c2287a8a5ed91db7a589bb45de80e5": {
+      "created_at": "2026-12-02T00:21:08.305707+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Pittsburgh Panthers vs Missouri Tigers",
+        "description": "Coverage of Pittsburgh Panthers against Missouri Tigers.",
+        "raw": "Pittsburgh @ Missouri"
+      }
+    },
     "6de6fc147a39c85755559d0d7791497e692d407d14b50fd570fa2b2347102bb9": {
       "created_at": "2026-11-08T05:29:51.590152+00:00",
       "kind": "live-title",
@@ -7603,13 +7452,6 @@
         "raw": "World Final Championship 2026 - Day 3"
       }
     },
-    "70c9627580c4234da153280f6ef6f730ff08cb2563d39ec23d1b996ec6fb0925": {
-      "context": "DAZN UK event scheduled 01/11/2026 12:15 GMT",
-      "created_at": "2026-11-01T12:11:17.877020+00:00",
-      "kind": "event-description",
-      "result": "Al Mabarrah vs Al Riyadi Al Abbasiyah in the Lebanese Premier League.",
-      "title": "Al Mabarra vs. Riyadi Abbasiyah"
-    },
     "71020514b4d43a25ff5ce41281d0d634880292fc8bc76b7eb96e62eabd313388": {
       "created_at": "2026-11-17T15:32:08.558509+00:00",
       "kind": "live-title",
@@ -7742,10 +7584,13 @@
       "title": "Oral Roberts vs. Central Arkansas"
     },
     "7275e1502a008217f8ec04afe3edb2613a9504cfec9e0103f6be293011182ba3": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-02T00:21:08.305719+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-01T05:03:53.584419+00:00"
+      "result": {
+        "clean_title": "UFC Fight Night - Special Feed",
+        "description": "Coverage of UFC Fight Night - Special Feed.",
+        "raw": "UFC Fight Nigh - Special Feed"
+      }
     },
     "728c8c18df96d85af85967b9c43c38f395b1136a1c9effbded9155366edab76c": {
       "created_at": "2026-11-17T15:32:08.558523+00:00",
@@ -7949,6 +7794,15 @@
       "kind": "event-description",
       "result": "KF Teuta face FK Partizani in the Albanian Superliga at 17:30 GMT on 02/11/2026.",
       "title": "KF Teuta vs. FK Partizani"
+    },
+    "75310920f1aa70b179f16a9dd263efeaf1392b8942e1380cc55d900900b04368": {
+      "created_at": "2026-12-02T00:21:08.305713+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "San Jose Sharks vs New Jersey Devils",
+        "description": "Coverage of San Jose Sharks against New Jersey Devils.",
+        "raw": "Sharks @ Devils"
+      }
     },
     "75545b474e1e59e9f830f3286c7451802ff9e54a6bbec49df44a1e51226d9016": {
       "created_at": "2026-11-03T18:24:18.345694+00:00",
@@ -8542,13 +8396,6 @@
         "raw": "USAC WS Midgets Ventura"
       }
     },
-    "7e05a11d1623a3ca228de7b81e007f33f4ca079f3a2ca9d530c1bb9e4bb64a85": {
-      "context": "Disney+ Events event scheduled 01/11/2026 21:00 GMT",
-      "created_at": "2026-11-01T21:19:10.371134+00:00",
-      "kind": "event-description",
-      "result": "Eastern Washington University faces Portland State University in a college football contest on Disney+ Events.",
-      "title": "Eastern Washington vs. Portland State"
-    },
     "7e14ecde724844848506ce03e619a7666d96f3ff22adef41624fef6be8fd703e": {
       "created_at": "2026-11-15T15:20:47.533742+00:00",
       "kind": "live-title",
@@ -8978,13 +8825,6 @@
         "raw": "Miami (OH) @ Western Michigan"
       }
     },
-    "83a9eee92cf0a0382d454fc6fe854fa8bc417ed15c3086986b3d8fe77fe1a397": {
-      "context": "DAZN UK event scheduled 01/11/2026 18:00 GMT",
-      "created_at": "2026-11-01T18:15:10.922575+00:00",
-      "kind": "event-description",
-      "result": "NFL game: Minnesota Vikings vs. Detroit Lions.",
-      "title": "Vikings @ Lions"
-    },
     "83e21c0b7c4f57bb25e6ee14d02e1600884e4e20b2da4c7ded1a240479cb19d7": {
       "created_at": "2026-11-15T13:36:37.422866+00:00",
       "kind": "live-title",
@@ -9117,13 +8957,6 @@
         "description": "Coverage of Uganda U17 against New Caledonia U17.",
         "raw": "Uganda U17 vs. New Caledonia U17"
       }
-    },
-    "8542753b7db80df4a9e070acbb107a184b81503ae0df0192d1752f7e42edef2d": {
-      "context": "MAX UK event scheduled 01/11/2026 15:30 GMT",
-      "created_at": "2026-11-01T15:17:06.400738+00:00",
-      "kind": "event-description",
-      "result": "2026 TCS New York City Marathon, a full‑distance road race held on 1 Nov 2026.",
-      "title": "2026: New York City Marathon"
     },
     "85893aa95093e80b288bd4f332b8d7d47cbbbafc8b6a965bc6274a4a5eb049df": {
       "created_at": "2026-11-20T07:55:39.924329+00:00",
@@ -9366,13 +9199,6 @@
         "raw": "Medicine Hat, AB - Day 2, Draw 6"
       }
     },
-    "89e8e0a5828bd4847b53c6b5639b8764be7ebf78652bf66702e70cd6e8415cc1": {
-      "context": "MAX UK event scheduled 01/11/2026 03:00 GMT",
-      "created_at": "2026-11-01T06:23:52.067230+00:00",
-      "kind": "event-description",
-      "result": "Petronas Grand Prix of Malaysia Moto3 race at Sepang International Circuit",
-      "title": "Race: Moto3 | Round 19 | Malaysia"
-    },
     "8a52a7f08e9baf658b4f5dbd9d5064356d2bca142fb4896552daa8b23ee09c37": {
       "created_at": "2026-11-09T09:41:25.797838+00:00",
       "kind": "live-title",
@@ -9558,6 +9384,15 @@
         "raw": "Venezuela U23 vs. Chinese Taipei U23"
       }
     },
+    "8cca63a25424703ef8228f5390e3eedd9d0517efe667e71c98e53d8e4287fa53": {
+      "created_at": "2026-12-02T00:21:08.305716+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Texas Longhorns vs Louisville Cardinals",
+        "description": "Coverage of Texas Longhorns against Louisville Cardinals.",
+        "raw": "Texas @ Louisville"
+      }
+    },
     "8d17762ebcddb997917c13794ce84bfd40736fe498be7b1e949b8a65a0c22254": {
       "created_at": "2026-11-24T16:23:58.593227+00:00",
       "kind": "live-title",
@@ -9611,13 +9446,6 @@
         "description": "Coverage of Saint Louis against Missouri.",
         "raw": "Saint Louis vs. Missouri"
       }
-    },
-    "8e37074aabcf02094bc665de072a6b1e6d7bf124e51f3717cf13f48e8aa93195": {
-      "context": "Disney+ Events event scheduled 01/11/2026 02:00 GMT",
-      "created_at": "2026-11-01T09:25:26.843934+00:00",
-      "kind": "event-description",
-      "result": "UC Riverside Highlanders play Cal Poly Mustangs in a men's college basketball game.",
-      "title": "UC Riverside vs. Cal Poly"
     },
     "8e6ae5e88912d84c83d08505a7137d7aeebca17e1cb2a2bc4158e047805da9fd": {
       "created_at": "2026-11-13T05:39:27.557273+00:00",
@@ -9724,13 +9552,6 @@
         "description": "Coverage of Sharks against Ducks.",
         "raw": "Sharks @ Ducks"
       }
-    },
-    "90b4da78d70f6f059a149f4101c7ac904629686ff06d9cad0df3e97fb5d46c3a": {
-      "context": "DAZN UK event scheduled 01/11/2026 02:00 GMT",
-      "created_at": "2026-11-01T06:23:52.067236+00:00",
-      "kind": "event-description",
-      "result": "NHL regular‑season game: Calgary Flames vs. Colorado Avalanche at Ball Arena",
-      "title": "Flames @ Avalanche"
     },
     "90c5f4abb31193ffe9f869b983b3f6f7bc04a28ee319a3911603677dc58be3d9": {
       "context": "Disney+ Events event scheduled 03/11/2026 01:00 GMT",
@@ -10038,13 +9859,6 @@
         "description": "Coverage of Ducks against Blues.",
         "raw": "Ducks @ Blues"
       }
-    },
-    "94d490b06e6d673d68f71710d545085861af52af9fbf19f499cbf66fddfe6824": {
-      "context": "DAZN UK event scheduled 01/11/2026 21:05 GMT",
-      "created_at": "2026-11-01T21:19:10.371131+00:00",
-      "kind": "event-description",
-      "result": "Los Angeles Chargers visit Los Angeles Rams for an NFL regular‑season matchup at SoFi Stadium.",
-      "title": "Chargers @ Rams"
     },
     "94dcdb32454275f224c42ad7265faabc1bbfb81da69ab4ad02e22bc6af39c069": {
       "created_at": "2026-11-13T15:26:51.536022+00:00",
@@ -10356,13 +10170,6 @@
         "raw": "FK Žalgiris vs. MFA Žalgiris"
       }
     },
-    "99b3f883c4801cb34d93c773b0df0f220d12a2bb3aab62e90b0ef462873fc3f9": {
-      "context": "Disney+ Events event scheduled 01/11/2026 03:55 GMT",
-      "created_at": "2026-11-01T06:23:52.067213+00:00",
-      "kind": "event-description",
-      "result": "A-League Women match between Canberra United and Western Sydney Wanderers at Campbelltown Stadium, 3:00 pm AEDT.",
-      "title": "Canberra United vs. Western Sydney Wanderers FC"
-    },
     "99cb0c046181464d2770d46598aae1b7aa2e0ce38ce42f6811df2f72ba4cc7c3": {
       "created_at": "2026-11-29T12:34:12.637824+00:00",
       "kind": "live-title",
@@ -10548,13 +10355,6 @@
         "raw": "UFC Fight Night Acosta v Walker - Special Feed"
       }
     },
-    "9d9b5bba101b76f9143ffdcd2afa5e7762bdfa5e1b4906697731b74c2227105d": {
-      "context": "DAZN UK event scheduled 01/11/2026 18:00 GMT",
-      "created_at": "2026-11-01T18:15:10.922564+00:00",
-      "kind": "event-description",
-      "result": "NFL RedZone Week 8 delivers live coverage of all Sunday afternoon games.",
-      "title": "RedZone - Week 8"
-    },
     "9dca9a91a97c6940145f7c17862c25dec81e2aebe8d820db020e3d1c0548392e": {
       "created_at": "2026-11-24T16:23:55.945445+00:00",
       "kind": "live-title",
@@ -10735,13 +10535,6 @@
         "raw": "Montmelo - Race 3"
       }
     },
-    "9fe1ab77335deb1c461b825fdf33457fd766c4d48da97d51cea127b6c0ba472a": {
-      "context": "Paramount+ event scheduled 01/11/2026 12:00 GMT",
-      "created_at": "2026-11-01T12:11:17.877033+00:00",
-      "kind": "event-description",
-      "result": "CBS Sports HQ scoreboard final for the day's games.",
-      "title": "cbssportshq: Scoreboard Final"
-    },
     "a021abafa5eca96e6714b8d445489f2e6fb463b2f2d0f9b2fa008ae9ac9136be": {
       "created_at": "2026-11-07T05:28:43.411745+00:00",
       "kind": "live-title",
@@ -10813,6 +10606,12 @@
         "description": "Coverage of Predators against Avalanche.",
         "raw": "Predators @ Avalanche"
       }
+    },
+    "a15d46a400b361e5f8b6df4b6e001dc1ccf7a1b785166cf1c9055c9f3be3c710": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-02T00:36:02.829927+00:00"
     },
     "a15ef6b16fbd03de171969f201cfd3dcb4b149d279327c3ddd53f1d2da3fc836": {
       "created_at": "2026-11-19T16:43:26.683150+00:00",
@@ -11334,12 +11133,11 @@
         "raw": "Riley vs. Coupe"
       }
     },
-    "a8fb53a1a3ea34ef88f5125db1f14556d3ac891c47033fd9e7a60a36cabae93d": {
-      "context": "Disney+ Events event scheduled 01/11/2026 01:30 GMT",
-      "created_at": "2026-11-01T09:25:26.843948+00:00",
-      "kind": "event-description",
-      "result": "Calgary Flames play Colorado Avalanche in the same NHL game, broadcast on Avalanche’s channel.",
-      "title": "Calgary Flames vs. Colorado Avalanche (Avalanche Broadcast)"
+    "a8fb0b1f62e15c49b7d9181807fbfbb2598465902ca4bd13f4b332a82005aac4": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-02T00:36:02.829927+00:00"
     },
     "a90654885ff78d5ec2b2c872a7440bc6cc9a6be7a45fbf4b0f64c88c36f3b2f1": {
       "created_at": "2026-11-28T14:31:13.589093+00:00",
@@ -11622,6 +11420,12 @@
         "description": "Coverage of Flames against Kraken.",
         "raw": "Flames @ Kraken"
       }
+    },
+    "ad22c374b4d202dae9f6121f63ecffc1594d338a88fa1b0e9facf23280f40a81": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-02T00:36:02.829927+00:00"
     },
     "ad27f86e214ca7dc09e8d71251477c599c76ceb50aacbb708cb9e54d09ecabf7": {
       "created_at": "2026-11-10T16:30:33.325102+00:00",
@@ -12263,13 +12067,6 @@
         "raw": "Stanford @ Virginia Tech"
       }
     },
-    "b635bb2639a0ff95efcda92aee2ba9645dee490e2cd3342c8599d4bc3fa0fe65": {
-      "context": "Disney+ Events event scheduled 01/11/2026 02:00 GMT",
-      "created_at": "2026-11-01T09:25:26.843922+00:00",
-      "kind": "event-description",
-      "result": "Texas State Bobcats play No. 20 Boise State Broncos in an NCAA college football matchup.",
-      "title": "Texas State vs. #20 Boise State"
-    },
     "b6a8a0c372dc3c458022ab43d73e51c5c28a026bdc92ba5bd3300ee2af32887a": {
       "created_at": "2026-11-07T06:27:19.927230+00:00",
       "kind": "live-title",
@@ -12376,6 +12173,15 @@
         "clean_title": "Wild vs Flyers",
         "description": "Coverage of Wild against Flyers.",
         "raw": "Wild @ Flyers"
+      }
+    },
+    "b847bd3ca1ec9b9aa3173620650b54df6796d16eee96a6c481e475d2a70436f0": {
+      "created_at": "2026-12-02T00:21:08.305688+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Oregon vs UCLA",
+        "description": "Coverage of Oregon against UCLA.",
+        "raw": "Oregon @ UCLA"
       }
     },
     "b8c1b4dcdeb293f2e3e1a9b3097a511bbb72b3f0b7416adb2eead8aeb46e75f9": {
@@ -12726,13 +12532,6 @@
         "description": "Coverage of Algeria U17 against Dominican Republic U17.",
         "raw": "Algeria U17 vs. Dominican Republic U17"
       }
-    },
-    "bdb64942ea24ed0cf2e5ea8c3aec67792d1c38315810ec6324384a244d804122": {
-      "context": "Disney+ Events event scheduled 01/11/2026 02:00 GMT",
-      "created_at": "2026-11-01T09:25:26.843932+00:00",
-      "kind": "event-description",
-      "result": "Denver Pioneers compete against Santa Clara Broncos in a men's college soccer match.",
-      "title": "Denver vs. Santa Clara"
     },
     "bdcc0bbd45c5093bfcbffe71f28e8dda80d05049baed8329e5dbf462961452a4": {
       "created_at": "2026-11-29T20:54:13.703637+00:00",
@@ -13228,6 +13027,12 @@
         "raw": "Capitals @ Bruins"
       }
     },
+    "c5c4b12f6385fb5127d8eac692d458664b7ff4849057c4833ab51f18a955870a": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-02T00:36:08.922207+00:00"
+    },
     "c5edd070c5c0ac80432641c9d81fc3582f0d32ed219af35b8293668917ba3e41": {
       "created_at": "2026-11-24T16:23:58.593214+00:00",
       "kind": "live-title",
@@ -13264,13 +13069,6 @@
         "raw": "Oregon @ Michigan State"
       }
     },
-    "c6deb704865a67fc31361c6652db5c4dd4bd1cbccb169e374cc2c570bd4adf18": {
-      "context": "DAZN UK event scheduled 01/11/2026 21:25 GMT",
-      "created_at": "2026-11-01T21:19:10.371116+00:00",
-      "kind": "event-description",
-      "result": "Kansas City Chiefs host Denver Broncos in an NFL regular‑season game at Empower Field at Mile High.",
-      "title": "Chiefs @ Broncos"
-    },
     "c6f2e0f059185878013621912aa802fbb3f2c77bb22b3250d43ab6a4ffe74786": {
       "created_at": "2026-11-06T13:50:32.471807+00:00",
       "kind": "live-title",
@@ -13296,6 +13094,15 @@
         "clean_title": "Colts @ Texans",
         "description": "Coverage of Colts against Texans.",
         "raw": "Colts @ Texans (US., French, German, Japanese, Portuguese Game Commentary Available)"
+      }
+    },
+    "c74fc5d9f6615f71c1915c4c2b69ea188cb381a4d274c769376be88547d2ac4b": {
+      "created_at": "2026-12-02T00:21:08.305712+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "SOREHEADS II",
+        "description": "Coverage of SOREHEADS II.",
+        "raw": "SOREHEADS II"
       }
     },
     "c7641e3679612aba1bb95ea6db3cb74ac16c31b4bdef24c61e82c043f858157a": {
@@ -13752,13 +13559,6 @@
       "result": "Sports talk show featuring interviews, analysis, and comedy.",
       "title": "The Pat McAfee Show"
     },
-    "cc00d3477ea269d2eaa58ee4d706450415f1d379cd5f3605edc0845b63960bf0": {
-      "context": "Disney+ Events event scheduled 01/11/2026 03:00 GMT",
-      "created_at": "2026-11-01T06:23:52.067227+00:00",
-      "kind": "event-description",
-      "result": "Tauihi Basketball Aotearoa Round 6: Southern Hoiho vs. Tokomanawa Queens",
-      "title": "Southern Hoiho vs. Tokomanawa Queens (Round 6)"
-    },
     "cc0b65635d44565cde4d2bbeac0f54e9977be4111d39cff17dad94a8675b4ea9": {
       "created_at": "2026-11-24T16:23:55.945453+00:00",
       "kind": "live-title",
@@ -13900,13 +13700,6 @@
         "description": "Coverage of Vitesse FC against CFFEB.",
         "raw": "Vitesse FC vs. CFFEB"
       }
-    },
-    "ce94b0bcce33854ad3970a356a4ca455a8a713c2455a99cb4f25429a850483d3": {
-      "context": "MAX UK event scheduled 01/11/2026 02:30 GMT",
-      "created_at": "2026-11-01T06:23:52.067233+00:00",
-      "kind": "event-description",
-      "result": "Petronas Grand Prix of Malaysia MotoGP warm‑up session at Sepang International Circuit",
-      "title": "Warm Up: MotoGP | Round 19 | Malaysia"
     },
     "cea9e55cfc702e84a7fa756ce361764b1cffebd90244d5d34f361971b0d916fd": {
       "created_at": "2026-11-07T05:28:43.411741+00:00",
@@ -14178,20 +13971,6 @@
         "description": "Coverage of Colts against Texans.",
         "raw": "Colts @ Texans"
       }
-    },
-    "d17e66cbb01141ac04129de50d38006b2904117ebcd5d26afb6d275e36c07a75": {
-      "context": "MAX UK event scheduled 01/11/2026 03:45 GMT",
-      "created_at": "2026-11-01T06:23:52.067217+00:00",
-      "kind": "event-description",
-      "result": "A-League Men match between Melbourne Victory and Central Coast Mariners at AAMI Park, 3:00 pm AEDT.",
-      "title": "A-League: Melbourne Victory - Central Coast Mariners"
-    },
-    "d186b41779fb631e9b312b8703d6b321d7ebc3976bf2df25a36c0b09f6feee53": {
-      "context": "Disney+ Events event scheduled 02/11/2026 00:00 GMT",
-      "created_at": "2026-11-02T00:12:44.516366+00:00",
-      "kind": "event-description",
-      "result": "College basketball game: Bucknell Bison vs. Iowa State Cyclones.",
-      "title": "Bucknell vs. Iowa State"
     },
     "d194cc0c565bb3f40e66cb6aa042c345d95a9f65a327900d4d8324032fc28d23": {
       "created_at": "2026-11-05T05:40:32.980004+00:00",
@@ -14476,13 +14255,6 @@
         "description": "Coverage of Ureña SC against Barquisimeto SC.",
         "raw": "Ureña SC vs. Barquisimeto SC"
       }
-    },
-    "d625e3124181fd89a86ebe54d08d16d6ba51605673733be32ba8a6189af902ac": {
-      "context": "MLS fixture scheduled 02/11/2026 00:25 GMT",
-      "created_at": "2026-11-02T00:12:44.516350+00:00",
-      "kind": "event-description",
-      "result": "MLS match: New England Revolution host Inter Miami CF at Gillette Stadium.",
-      "title": "| New England Revolution vs Inter Miami CF (Spanish)"
     },
     "d640050865fd488fa7494407e92220053ea6376d0948477e6d963ec7fa28969f": {
       "created_at": "2026-11-15T16:20:32.347292+00:00",
@@ -14885,13 +14657,6 @@
         "raw": "Arizona @ Kansas State"
       }
     },
-    "dd51e302876695fc060e55bcc351b995ccbe3bd67754bd76a8b5d4821e86ab95": {
-      "context": "MAX UK event scheduled 01/11/2026 22:00 GMT",
-      "created_at": "2026-11-01T21:19:10.371174+00:00",
-      "kind": "event-description",
-      "result": "Angel City FC host Boston Legacy in an NWSL match on 01/11/2026 at 22:00 GMT.",
-      "title": "NWSL: Angel City FC - Boston Legacy"
-    },
     "dd5a40ca7ad5fc45b025e720c2d2e77588139c6028855fd84cb657e776983cfb": {
       "created_at": "2026-11-13T15:26:51.536007+00:00",
       "kind": "live-title",
@@ -15108,6 +14873,15 @@
         "raw": "Penguins @ Sharks"
       }
     },
+    "e01b0a372b0217262d9c97808cdb3ff699b5c6277d8de3c24603499e6953fc07": {
+      "created_at": "2026-12-02T00:21:08.305705+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Florida Panthers vs New York Islanders",
+        "description": "Coverage of Florida Panthers against New York Islanders.",
+        "raw": "Panthers @ Islanders"
+      }
+    },
     "e038f069a1678cb539c284cee4e71484b6477f0c37398cf29749fd89319db2f2": {
       "context": "Disney+ Events event scheduled 03/11/2026 08:00 GMT",
       "created_at": "2026-11-03T09:30:27.039533+00:00",
@@ -15311,13 +15085,6 @@
       "result": "Stanford Cardinal compete against No. 10 North Carolina Tar Heels in the NCAA men’s basketball quarterfinals.",
       "title": "Stanford vs. #10 North Carolina (Quarterfinals)"
     },
-    "e3cf558ebadfedccfbb1741cb2811fa2159ffa6731c1dcff0112894c7286f9b1": {
-      "context": "Disney+ Events event scheduled 01/11/2026 03:55 GMT",
-      "created_at": "2026-11-01T06:23:52.067205+00:00",
-      "kind": "event-description",
-      "result": "A-League Men match between Melbourne Victory and Central Coast Mariners at AAMI Park, 3:00 pm AEDT.",
-      "title": "Melbourne Victory vs. Central Coast Mariners FC"
-    },
     "e3f4c8ead61ff412282c6295ba9950a9fac54d96a7bda480e9517bfec59e9f2f": {
       "created_at": "2026-11-27T14:19:55.229556+00:00",
       "kind": "live-title",
@@ -15344,13 +15111,6 @@
         "description": "Coverage of Fall Brawl.",
         "raw": "Fall Brawl Hickory"
       }
-    },
-    "e481761c60bf61ee6ecbb7e53639456d882038a5cbd237cd0749e62b54be8e5d": {
-      "context": "Paramount+ event scheduled 01/11/2026 03:00 GMT",
-      "created_at": "2026-11-01T06:23:52.067224+00:00",
-      "kind": "event-description",
-      "result": "cbssportshq Scoreboard Final broadcast, 3:00 pm GMT.",
-      "title": "cbssportshq: Scoreboard Final"
     },
     "e4857b1fd37557d597260da35e73f59edaef75656e1f21a84f473a2ca05514c2": {
       "created_at": "2026-11-04T13:50:28.840938+00:00",
@@ -15562,13 +15322,6 @@
         "raw": "Purdue @ Iowa"
       }
     },
-    "e653fd14e55dadb2a0e25ee5ce284bc3babbd88ac4aee7fdcbdcfe58608b313f": {
-      "context": "Disney+ Events event scheduled 01/11/2026 02:00 GMT",
-      "created_at": "2026-11-01T09:25:26.843926+00:00",
-      "kind": "event-description",
-      "result": "Cal State Northridge Matadors visit UC Santa Barbara Gauchos in a men's college basketball contest.",
-      "title": "Cal State Northridge vs. UC Santa Barbara"
-    },
     "e654984f9bcb737f5fafd3d5532eade5f7879bc39edd0f4191053f449f6ef128": {
       "created_at": "2026-11-21T16:25:10.199526+00:00",
       "kind": "live-title",
@@ -15614,13 +15367,6 @@
         "raw": "Hurricanes @ Islanders"
       }
     },
-    "e6f12aadecce5be279ced56a351ca00761910d7c65811947d2f2df9bd969bb0c": {
-      "context": "Disney+ Events event scheduled 01/11/2026 15:30 GMT",
-      "created_at": "2026-11-01T15:17:06.400742+00:00",
-      "kind": "event-description",
-      "result": "3. Liga match between Rot‑Weiss Essen and SG Sonnenhof Großaspach scheduled for 1 Nov 2026 at 15:30 GMT.",
-      "title": "Rot-Weiss Essen vs. Sonnenhof Grossaspach"
-    },
     "e704e3d29f66dc62d9ace0d47749700f52c302123e2cdc7c49a6ca4c12636b77": {
       "created_at": "2026-11-13T05:39:21.524017+00:00",
       "kind": "live-title",
@@ -15638,6 +15384,12 @@
         "description": "Coverage of Senators against Sabres.",
         "raw": "Senators @ Sabres"
       }
+    },
+    "e72331f1e1ce77e09884a24e88dd00a23d22e8f4957cef39d22394864e836093": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-02T00:36:02.829927+00:00"
     },
     "e730a01c9372d3c624851a3ca23deb53b954b106b640b2425b9176e1583603c8": {
       "created_at": "2026-11-08T05:29:32.514161+00:00",
@@ -15699,13 +15451,6 @@
         "description": "Football coverage of USFAS against Afrique Football Elite.",
         "raw": "USFAS vs. Afrique Football Élite"
       }
-    },
-    "e7c91ba4a5f8e672ae1894d07af385902338a0b17684162acbb2998490f812f6": {
-      "context": "Disney+ Events event scheduled 01/11/2026 02:00 GMT",
-      "created_at": "2026-11-01T09:25:26.843929+00:00",
-      "kind": "event-description",
-      "result": "Portland Pilots face Pacific Tigers in a men's college basketball game.",
-      "title": "#12 Portland vs. Pacific"
     },
     "e7e56d15721972334c0e2bceb41a9a33ded0a9676a86bf33bb5cb34800c6c273": {
       "created_at": "2026-11-24T16:23:58.593211+00:00",
@@ -16184,6 +15929,12 @@
         "description": "Coverage of Jaguars against Ravens.",
         "raw": "Jaguars @ Ravens (Spanish Broadcast)"
       }
+    },
+    "f0bd5a1841e48ae4b528d07ef9becc3ed392be61e44f6bd562ad1c3720d01009": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-02T00:36:02.829927+00:00"
     },
     "f0f645fa8d6fb893ac9428cdb951c328daa8c4c5fb84650853d1d9ccbdecf652": {
       "context": "DAZN UK event scheduled 03/11/2026 00:00 GMT",
@@ -16767,13 +16518,6 @@
       "result": "West Coast Baptist Tigers vs. Southern Utah Thunderbirds college football game on Disney+ Events, scheduled 03/11/2026 03:00 GMT.",
       "title": "West Coast Baptist vs. Southern Utah"
     },
-    "f8d814f120901a0f9225fc98838a2447b460c88260ee389411089f15ff723bb2": {
-      "context": "Paramount+ event scheduled 01/11/2026 12:20 GMT",
-      "created_at": "2026-11-01T12:11:17.877027+00:00",
-      "kind": "event-description",
-      "result": "Como vs Venezia in Italian Serie A.",
-      "title": "Serie A: Como vs. Venezia"
-    },
     "f91c719994fcd6d1747697865cc3e5ced5bb1a5de4957535240915a2caff3506": {
       "context": "MAX UK event scheduled 03/11/2026 17:45 GMT",
       "created_at": "2026-11-03T17:08:47.066374+00:00",
@@ -16835,6 +16579,12 @@
         "raw": "Cheshire Phoenix vs. Newcastle Eagles"
       }
     },
+    "fa51de9a7c097b69ea3173d4ad285cd9c8a796df2bfe63fd945b9d91360824dd": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-02T00:36:02.829927+00:00"
+    },
     "fa7e528393e3ad6346584df2f7c261c2edc9ac7453da027b6005977c3fc2fbc7": {
       "created_at": "2026-11-17T16:41:14.527044+00:00",
       "kind": "live-title",
@@ -16852,6 +16602,12 @@
         "description": "Coverage of Giants against Eagles.",
         "raw": "Giants @ Eagles"
       }
+    },
+    "faa62d78d28c344c60455db28a0ec57e589443068fa113cbc2a63beb58c2c353": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-02T00:36:02.829927+00:00"
     },
     "fac2c38ed021ab11e12dff0c53017e00487e4a586478786bfe41d90d81218299": {
       "created_at": "2026-11-04T00:18:05.294014+00:00",
@@ -16871,6 +16627,15 @@
         "raw": "Irony Tiberias vs. F.C. Kiryat Yam"
       }
     },
+    "faed2ddec6083db29402c99d8e4581887c420d80e93fef5cdee3af8515b4e947": {
+      "created_at": "2026-12-02T00:21:08.305717+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Thunder Bay, Ontario Day 1 Draw 4",
+        "description": "Coverage of Thunder Bay, Ontario Day 1 Draw 4.",
+        "raw": "Thunder Bay, Ontario - Day 1 - Draw 4"
+      }
+    },
     "faf40aeea11c1c93b12a78adb8a346d4e697e8a418ebd523064680680db66314": {
       "created_at": "2026-11-29T12:34:08.806877+00:00",
       "kind": "live-title",
@@ -16879,6 +16644,12 @@
         "description": "Coverage of Nashville Predators against Detroit Red Wings.",
         "raw": "Predators @ Red Wings"
       }
+    },
+    "fb080606c32880ae8fe8f805f145c589096c82d50ac57b772d154bd236f84403": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-02T00:36:02.829927+00:00"
     },
     "fb08487a9d8668ebb9fc237404359cf80c195b499c897446daa1a2afe8628c4a": {
       "created_at": "2026-11-06T05:37:42.631721+00:00",
@@ -17150,11 +16921,16 @@
         "description": "Coverage of Florida against Kentucky.",
         "raw": "Florida @ Kentucky"
       }
+    },
+    "ffb16d896074698cc2a9513abffc34f065aac8f2c7cd93ad07b737c298cff2c6": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-02T00:36:08.922207+00:00"
     }
   },
   "provider_cooldowns": {
-    "gemini": "2026-12-01T11:03:33.613924+00:00",
-    "groq": "2026-12-01T05:03:53.584419+00:00"
+    "gemini": "2026-12-02T06:21:02.310152+00:00"
   },
   "version": 1
 }
