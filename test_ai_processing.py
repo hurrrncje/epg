@@ -327,6 +327,24 @@ class AIProcessingTests(unittest.TestCase):
             self.assertEqual([r.findtext(tag) for r in guide],
                              ['No match today', 'No match today', 'Upcoming Match: A vs B', 'No event today'])
 
+    def test_midnight_gap_uses_only_dated_evidence(self):
+        ET = self.ns['ET']
+        guide = ET.fromstring('<tv><channel id="team"/><channel id="other"/></tv>')
+        kickoff = '20261204200000 +0000'
+        live = ET.SubElement(guide, 'programme', channel='team', start=kickoff,
+                             stop='20261204220000 +0000')
+        ET.SubElement(live, 'title').text = 'Home vs Away'
+        idle = ET.fromstring('<programme channel="team" start="20261204000000 +0000" '
+                             'stop="20261204060000 +0000"><title>No game today</title></programme>')
+        self.ns['_cover_event_guide'](guide, {'team'}, {'team'}, [idle],
+                                     self.ns['datetime'](2026, 12, 3, 22, tzinfo=self.ns['UTC']))
+        by_start = {row.get('start'): row for row in guide.findall('programme')}
+        self.assertEqual(by_start['20261204000000 +0000'].findtext('title'), 'No match today')
+        self.assertEqual(by_start['20261204060000 +0000'].get('stop'), kickoff)
+        self.assertEqual(by_start[kickoff].findtext('title'), 'Home vs Away')
+        self.assertEqual(by_start['20261204220000 +0000'].findtext('title'), 'Awaiting schedule update')
+        self.assertIsNone(guide.find("programme[@channel='other']"))
+
     def test_missing_football_listings_get_no_match_today(self):
         import xml.etree.ElementTree as ET
         folder = self.prepare_process([
@@ -354,6 +372,7 @@ class AIProcessingTests(unittest.TestCase):
         result = ET.fromstring(gzip.decompress((folder / 'guide.gz').read_bytes()))
         for channel in ('c0', 'c1', 'c2', 'c5'):
             rows = result.findall(f"programme[@channel='{channel}']")
+            rows = [row for row in rows if start.strftime('%Y%m%d%H%M%S %z') <= row.get('start') < stop.strftime('%Y%m%d%H%M%S %z')]
             self.assertEqual([row.findtext('title') for row in rows], ['No match today'] * 4)
             self.assertEqual(rows[-1].get('stop'), stop.strftime('%Y%m%d%H%M%S %z'))
         self.assertEqual(result.findtext("programme[@channel='c3']/title"),
@@ -504,6 +523,8 @@ class AIProcessingTests(unittest.TestCase):
             self.ns['process_epg']()
         result = ET.fromstring(gzip.decompress((folder / 'guide.gz').read_bytes()))
         programmes = result.findall("programme[@channel='dummy-12375']")
+        self.assertEqual([p.findtext('title') for p in programmes[6:]], ['Awaiting schedule update'] * 4)
+        programmes = programmes[:6]
         self.assertEqual([p.findtext('title') for p in programmes], [
             *(['Upcoming match: Chelsea vs Manchester City at 15:00'] * 3), 'Chelsea vs Manchester City', 'Match ended', 'Match ended',
         ])
@@ -544,6 +565,8 @@ class AIProcessingTests(unittest.TestCase):
             self.ns['process_epg']()
         result = ET.fromstring(gzip.decompress((folder / 'guide.gz').read_bytes()))
         programmes = result.findall("programme[@channel='dummy-12575']")
+        self.assertEqual([p.findtext('title') for p in programmes[6:]], ['Awaiting schedule update'] * 4)
+        programmes = programmes[:6]
         self.assertEqual([p.findtext('title') for p in programmes], [
             *(['Upcoming match: FC Halifax Town vs Yeovil at 15:00'] * 3), 'FC Halifax Town vs Yeovil', 'Match ended', 'Match ended',
         ])
@@ -551,7 +574,8 @@ class AIProcessingTests(unittest.TestCase):
         self.assertEqual(programmes[3].get('stop'), '20261101173000 +0000')
         for channel_id in ['dummy-12576', 'dummy-12577']:
             rows = result.findall(f"programme[@channel='{channel_id}']")
-            self.assertEqual(len(rows), 4)
+            self.assertEqual([row.findtext('title') for row in rows[4:]], ['Awaiting schedule update'] * 4)
+            self.assertEqual(len(rows[:4]), 4)
             self.assertEqual(rows[0].findtext('title'), 'No match today')
         active = result.find("programme[@channel='dummy-12578'][@start='20261101110000 +0000']")
         self.assertEqual(active.findtext('title'), 'Barrow vs Eastleigh')
@@ -655,7 +679,7 @@ class AIProcessingTests(unittest.TestCase):
         self.assertEqual(live[0].get('stop'), '20261102120000 +0000')
         self.assertEqual(live[1].findtext('title'), 'No further event scheduled')
         continuous = root.findall("programme[@channel='c7']")
-        self.assertEqual(len(continuous), 4)
+        self.assertEqual([row.findtext('title') for row in continuous], ['UFC Special Feed'] * 8)
         self.assertEqual(continuous[0].findtext('title'), 'UFC Special Feed')
         self.assertNotIn('estimated', continuous[0].findtext('desc'))
         self.requests.post.assert_not_called()
@@ -744,6 +768,9 @@ class AIProcessingTests(unittest.TestCase):
         for i in range(len(labels)):
             with self.subTest(channel=labels[i]):
                 rows = result.findall(f"programme[@channel='c{i}']")
+                self.assertEqual([row.findtext('title') for row in rows[4:]], ['Awaiting schedule update'] * 4)
+                self.assertEqual(rows[-1].get('stop'), '20261105000000 +0000')
+                rows = rows[:4]
                 self.assertEqual(len(rows), 4)
                 self.assertEqual(rows[0].findtext('title'), 'No event today')
                 self.assertEqual(rows[0].findtext('desc'), 'No event today')

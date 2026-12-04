@@ -2154,6 +2154,59 @@ def _clean_native_dynamic_rows(root: ET.Element, dynamic_ids: set[str], football
         root[:] = [item for item in root if item not in remove]
 
 
+def _cover_event_guide(root, event_ids, football_ids, source_rows, now):
+    """Cover today and tomorrow in London, including when the next refresh is late."""
+    stamp = "%Y%m%d%H%M%S %z"
+    midnight = now.astimezone(LONDON).replace(hour=0, minute=0, second=0, microsecond=0)
+    begin = midnight.astimezone(UTC)
+    end = (midnight + timedelta(days=2)).astimezone(UTC)
+    channels = {c.get("id") for c in root.iter("channel")} & event_ids
+    coverage = {channel: [] for channel in channels}
+    idle = {channel: [] for channel in channels}
+    explicit_idle = {"no scheduled event", "no event today", "no match today", "no game today"}
+
+    for rows, intervals, source in ((root.iter("programme"), coverage, False),
+                                    (source_rows, idle, True)):
+        for row in rows:
+            channel = row.get("channel")
+            if channel not in channels:
+                continue
+            if source and row.findtext("title", "").strip().casefold() not in explicit_idle:
+                continue
+            try:
+                start, stop = (datetime.strptime(row.get(k, ""), stamp)
+                               for k in ("start", "stop"))
+            except ValueError:
+                continue
+            start, stop = max(begin, start), min(end, stop)
+            if start < stop:
+                intervals[channel].append((start, stop))
+
+    for channel in sorted(channels):
+        # Sweep the boundaries so even an overlapping upstream idle notice
+        # cannot replace an existing fixture, preview, or other programme.
+        boundaries = {}
+        for kind, intervals in enumerate((coverage[channel], idle[channel])):
+            for start, stop in intervals:
+                boundaries.setdefault(start, [0, 0])[kind] += 1
+                boundaries.setdefault(stop, [0, 0])[kind] -= 1
+        cursor = begin
+        covered = confirmed_idle = 0
+        boundaries.setdefault(end, [0, 0])
+        for boundary, (coverage_delta, idle_delta) in sorted(boundaries.items()):
+            if cursor < boundary and not covered:
+                title = "Awaiting schedule update"
+                if confirmed_idle:
+                    title = "No match today" if channel in football_ids else "No event today"
+                row = ET.SubElement(root, "programme", channel=channel,
+                                    start=cursor.astimezone(UTC).strftime(stamp),
+                                    stop=boundary.astimezone(UTC).strftime(stamp))
+                ET.SubElement(row, "title").text = title
+            covered += coverage_delta
+            confirmed_idle += idle_delta
+            cursor = boundary
+
+
 def _split_long_event_listings(root: ET.Element, channel_ids: set[str]) -> None:
     """Keep in-progress listings inside Nuvio's six-hour start-time lookup."""
     limit = timedelta(hours=6)
@@ -2590,7 +2643,7 @@ def process_epg() -> None:
         raw_title = item["event_title"]
         if item["permanent"]:
             start_utc = datetime.combine(datetime.now(UTC).date(), datetime_time.min, tzinfo=UTC)
-            end_utc = start_utc + timedelta(days=1)
+            end_utc = start_utc + timedelta(days=2)
             programme = ET.Element("programme", {
                 "start": start_utc.strftime("%Y%m%d%H%M%S %z"),
                 "stop": end_utc.strftime("%Y%m%d%H%M%S %z"),
@@ -3184,7 +3237,9 @@ def process_epg() -> None:
     }
     _build_football_matchdays(root, matchday_ids, league_ids)
     _clean_team_previews(root, team_channel_ids)
-    _split_long_event_listings(root, matchday_ids | handled_channel_ids | football_mirror_ids | event_mirror_ids | bare_league_ids)
+    event_ids = matchday_ids | handled_channel_ids | event_mirror_ids | dynamic_ids
+    _cover_event_guide(root, event_ids, matchday_ids, source_programmes, now_utc)
+    _split_long_event_listings(root, event_ids)
     tree = ET.ElementTree(root)
     with gzip.open(
         OUTPUT_GZ_FILE, "wb", compresslevel=GZIP_COMPRESSLEVEL
