@@ -1913,6 +1913,12 @@ def _cache_failure_is_active(entry: Any) -> bool:
     return datetime.now(UTC) < retry_after
 
 
+def _remove_channel_programmes(root: ET.Element, channels) -> None:
+    """Remove replaced schedules in one pass while preserving document order."""
+    if channels:
+        root[:] = [row for row in root if row.tag != "programme" or row.get("channel") not in channels]
+
+
 def _download_epg_root() -> ET.Element:
     """Retry interrupted downloads and validate XML before changing any output."""
     for attempt in range(MAX_RETRIES):
@@ -2349,6 +2355,8 @@ def process_epg() -> None:
                 if channel_id not in football_mirror_ids:
                     event_mirror_ids.add(channel_id)
                 break
+    # Retain the pre-event history when a refresh runs after kickoff.
+    playlist_event_ids = dynamic_ids | {key for key in synced_labels if key.startswith("dummy-")}
     dynamic_defaults: dict[str, str] = {}
     mirrored_title_counts: dict[str, Counter[str]] = {}
     for programme in root.iter("programme"):
@@ -2662,13 +2670,7 @@ def process_epg() -> None:
         generated.append(notice)
 
     target_ids = set(targets)
-    programmes_to_remove = [
-        programme
-        for programme in root.iter("programme")
-        if programme.get("channel") in target_ids
-    ]
-    for programme in programmes_to_remove:
-        root.remove(programme)
+    _remove_channel_programmes(root, target_ids)
 
     for ch_id, item in targets.items():
         raw_title = item["event_title"]
@@ -2747,13 +2749,7 @@ def process_epg() -> None:
         ch_id for ch_id, item in dazn_targets.items()
         if (item["title"] and item["start_utc"] is not None) or item.get("no_event")
     }
-    programmes_to_remove = [
-        programme
-        for programme in root.iter("programme")
-        if programme.get("channel") in dazn_replace_ids
-    ]
-    for programme in programmes_to_remove:
-        root.remove(programme)
+    _remove_channel_programmes(root, dazn_replace_ids)
 
     for ch_id, item in dazn_targets.items():
         raw_title = item["title"]
@@ -2775,7 +2771,7 @@ def process_epg() -> None:
         day_end = day_start + timedelta(days=1)
 
         upcoming_start = guide_day_start
-        if upcoming_start < start_utc and (ch_id in dynamic_ids or now_utc < start_utc):
+        if upcoming_start < start_utc and (ch_id in playlist_event_ids or now_utc < start_utc):
             upcoming_title = (
                 f"Upcoming Event: {clean_title} at {_format_gmt_time(start_utc)}"
             )
@@ -2844,13 +2840,7 @@ def process_epg() -> None:
         for ch_id, item in {**epl_targets, **european_league_targets}.items()
         if item["start_utc"] is not None or ch_id not in scheduled_football_ids
     }
-    programmes_to_remove = [
-        programme
-        for programme in root.iter("programme")
-        if programme.get("channel") in dynamic_football_targets
-    ]
-    for programme in programmes_to_remove:
-        root.remove(programme)
+    _remove_channel_programmes(root, dynamic_football_targets)
 
     for ch_id, item in dynamic_football_targets.items():
         title = item["title"]
@@ -2879,7 +2869,7 @@ def process_epg() -> None:
         upcoming_start = guide_day_start
         upcoming_title = f"Upcoming Match: {title} at {_format_gmt_time(start_utc)}"
         description = _local_event_description(title, item.get("league", "Football"))
-        if upcoming_start < start_utc and (ch_id in dynamic_ids or now_utc < start_utc):
+        if upcoming_start < start_utc and (ch_id in playlist_event_ids or now_utc < start_utc):
             upcoming = ET.Element("programme", {
                 "start": upcoming_start.strftime("%Y%m%d%H%M%S %z"),
                 "stop": start_utc.strftime("%Y%m%d%H%M%S %z"),
@@ -2922,13 +2912,7 @@ def process_epg() -> None:
         ch_id for ch_id, item in paramount_targets.items()
         if (item["title"] and item["start_utc"] is not None) or item.get("no_event")
     }
-    programmes_to_remove = [
-        programme
-        for programme in root.iter("programme")
-        if programme.get("channel") in paramount_replace_ids
-    ]
-    for programme in programmes_to_remove:
-        root.remove(programme)
+    _remove_channel_programmes(root, paramount_replace_ids)
 
     for ch_id, item in paramount_targets.items():
         title = item["title"]
@@ -2945,7 +2929,7 @@ def process_epg() -> None:
         upcoming_start = guide_day_start
         upcoming_title = f"Upcoming Event: {title} at {_format_gmt_time(start_utc)}"
         description = _local_event_description(title)
-        if upcoming_start < start_utc and (ch_id in dynamic_ids or now_utc < start_utc):
+        if upcoming_start < start_utc and (ch_id in playlist_event_ids or now_utc < start_utc):
             upcoming = ET.Element("programme", {
                 "start": upcoming_start.strftime("%Y%m%d%H%M%S %z"),
                 "stop": start_utc.strftime("%Y%m%d%H%M%S %z"),
@@ -2981,13 +2965,7 @@ def process_epg() -> None:
         if (item["title"] and item["start_utc"] is not None)
         or item.get("no_event")
     }
-    programmes_to_remove = [
-        programme
-        for programme in root.iter("programme")
-        if programme.get("channel") in sports_event_replace_ids
-    ]
-    for programme in programmes_to_remove:
-        root.remove(programme)
+    _remove_channel_programmes(root, sports_event_replace_ids)
 
     for ch_id, item in sports_event_targets.items():
         title = item["title"]
@@ -3007,7 +2985,7 @@ def process_epg() -> None:
         description = _local_event_description(title)
         upcoming_start = guide_day_start
         upcoming_title = f"Upcoming Event: {title} at {_format_gmt_time(start_utc)}"
-        if upcoming_start < start_utc and (ch_id in dynamic_ids or now_utc < start_utc):
+        if upcoming_start < start_utc and (ch_id in playlist_event_ids or now_utc < start_utc):
             upcoming = ET.Element("programme", {
                 "start": upcoming_start.strftime("%Y%m%d%H%M%S %z"),
                 "stop": start_utc.strftime("%Y%m%d%H%M%S %z"),
@@ -3080,9 +3058,7 @@ def process_epg() -> None:
     mirror_ids_to_replace = (
         set(mirrored_football_targets) | set(mirrored_event_targets) | football_without_fixtures
     )
-    for programme in list(root.iter("programme")):
-        if programme.get("channel") in mirror_ids_to_replace:
-            root.remove(programme)
+    _remove_channel_programmes(root, mirror_ids_to_replace)
 
     mirror_today = datetime.now(LONDON).date()
     mirror_now_utc = datetime.now(UTC)
@@ -3121,7 +3097,7 @@ def process_epg() -> None:
             continue
         event_day_start = datetime.combine(start_utc.date(), datetime_time.min, tzinfo=UTC)
         event_day_end = event_day_start + timedelta(days=1)
-        if mirror_day_start < start_utc and (ch_id in dynamic_ids or mirror_now_utc < start_utc):
+        if mirror_day_start < start_utc and (ch_id in playlist_event_ids or mirror_now_utc < start_utc):
             upcoming = ET.Element("programme", {
                 "start": mirror_day_start.strftime("%Y%m%d%H%M%S %z"),
                 "stop": start_utc.strftime("%Y%m%d%H%M%S %z"),
@@ -3155,7 +3131,7 @@ def process_epg() -> None:
         match_day_start = datetime.combine(start_utc.date(), datetime_time.min, tzinfo=UTC)
         match_day_end = match_day_start + timedelta(days=1)
         match_end = min(start_utc + EPL_EVENT_DURATION, match_day_end)
-        if mirror_day_start < start_utc and (ch_id in dynamic_ids or mirror_now_utc < start_utc):
+        if mirror_day_start < start_utc and (ch_id in playlist_event_ids or mirror_now_utc < start_utc):
             upcoming = ET.Element("programme", {
                 "start": mirror_day_start.strftime("%Y%m%d%H%M%S %z"),
                 "stop": start_utc.strftime("%Y%m%d%H%M%S %z"),
@@ -3202,8 +3178,7 @@ def process_epg() -> None:
         (index for index, element in enumerate(root) if element.tag == "programme"),
         len(root),
     )
-    for offset, programme in enumerate(generated):
-        root.insert(first_programme_index + offset, programme)
+    root[first_programme_index:first_programme_index] = generated
 
     football_channel_ids = {
         channel.get("id")
