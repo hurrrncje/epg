@@ -436,7 +436,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-08T16:42:39.814357+00:00"
+      "retry_after": "2026-12-08T21:06:41.999702+00:00"
     },
     "0993852fec9a3a6a4a64be83b65bcd1b962ced7adbda9416d3529522154af5e4": {
       "created_at": "2026-11-15T05:33:11.434116+00:00",
@@ -913,15 +913,6 @@
         "clean_title": "Bubali vs Nacional",
         "description": "Coverage of Bubali against Nacional.",
         "raw": "Bubali vs. Nacional"
-      }
-    },
-    "146b1a5e7eeaa4047dfac3ca6bb61ad2d2dd1bde69e8545931f65d007dbd4d19": {
-      "created_at": "2026-11-08T17:16:11.697734+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "USS Kraké FC vs Coton FC",
-        "description": "Coverage of USS Kraké FC against Coton FC.",
-        "raw": "USS Kraké FC vs. Coton FC"
       }
     },
     "148441ecd2da962ad8a1a0cb89500853f1fe509a56e4bc874742c3fc6cbe2f89": {
@@ -1429,10 +1420,13 @@
       }
     },
     "1e3cab022d22b0ea21de02d2232a8ee93ff65b958f87609ae6e43d20e616c51c": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-08T20:51:43.594323+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-08T16:43:08.860574+00:00"
+      "result": {
+        "clean_title": "Southend vs Boston",
+        "description": "Coverage of Southend against Boston.",
+        "raw": "Southend vs. Boston"
+      }
     },
     "1e580fb5cdeb5e5eaddbc6c59f3e8d82aee97a93db2441ee018a9f5aa4eed306": {
       "created_at": "2026-11-20T18:37:11.300320+00:00",
@@ -1486,15 +1480,6 @@
         "clean_title": "PPL MGM Las Vegas - Day 2 - Session 2",
         "description": "Coverage of PPL MGM Las Vegas - Day 2 - Session 2.",
         "raw": "PPL MGM Las Vegas - Day 2 - Session 2"
-      }
-    },
-    "1edbeb8b6b3819e711f34e96d4e9adf6d8a1d4ba592f0ce60b725b7039e43475": {
-      "created_at": "2026-11-08T17:16:11.697737+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Union Saint-Gilloise vs Genk",
-        "description": "Coverage of Union Saint-Gilloise against Genk.",
-        "raw": "Union Saint-Gilloise vs. Genk"
       }
     },
     "1eea46cef32079e2ecf5fa45a37272bf8ae0227718e7219bfbaad258523f389b": {
@@ -1684,15 +1669,6 @@
         "clean_title": "Colombia vs. United States",
         "description": "Coverage of Colombia against United States.",
         "raw": "Colombia vs. United States"
-      }
-    },
-    "21a95dfce523936413b10b85269e88957f17fe037edc87539efaba794a357f1a": {
-      "created_at": "2026-11-08T17:16:11.697708+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Tadamon Sour SC vs Al Ansar FC",
-        "description": "Coverage of Tadamon Sour SC against Al Ansar FC.",
-        "raw": "Tadamon Sour SC vs. Al Ansar FC"
       }
     },
     "21cda49669f00e57cc3e6247acb8d78f9c3b1e76c07bba5df5927d7bdce5546a": {
@@ -3157,7 +3133,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-08T16:42:39.814357+00:00"
+      "retry_after": "2026-12-08T21:06:41.999702+00:00"
     },
     "3d601fd3e261484627e8ffea824b33c3467814d317913f01a0f2197978432a8e": {
       "created_at": "2026-11-28T14:31:03.718916+00:00",
@@ -3274,15 +3250,6 @@
         "clean_title": "IU Indy vs Penn State",
         "description": "Coverage of IU Indy against Penn State.",
         "raw": "IU Indy @ Penn State"
-      }
-    },
-    "3fc137731f25c2677611b8d3196b73424dcce9bfe0fe212001707ec52b647ec0": {
-      "created_at": "2026-11-08T17:16:11.697732+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "USGN vs Liberté FC",
-        "description": "Coverage of USGN against Liberté FC.",
-        "raw": "USGN vs. Liberté FC"
       }
     },
     "3fc94beb2dfa634850e08505f720f085d5fa86b333e05ed82759d8c3119e6020": {
@@ -6052,7 +6019,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-08T16:42:39.814357+00:00"
+      "retry_after": "2026-12-08T21:06:41.999702+00:00"
     },
     "734110e04acaa21ec5df4f4a326b9974943f3b65b653272e2d9a626325ace76a": {
       "created_at": "2026-11-21T15:25:41.696977+00:00",
@@ -6163,10 +6130,13 @@
       }
     },
     "7500ed6ac4974fa2842d5c8284c4524514e49933a6fff368d3789af7500e2b19": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-08T20:51:43.594326+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-08T16:43:08.860574+00:00"
+      "result": {
+        "clean_title": "Southern Utah vs Washington",
+        "description": "Coverage of Southern Utah against Washington.",
+        "raw": "Southern Utah @ Washington"
+      }
     },
     "75310920f1aa70b179f16a9dd263efeaf1392b8942e1380cc55d900900b04368": {
       "created_at": "2026-12-02T00:21:08.305713+00:00",
@@ -6748,7 +6718,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-08T16:42:39.814357+00:00"
+      "retry_after": "2026-12-08T21:06:41.999702+00:00"
     },
     "801b667e178fe244dbd68ce0571dc51702a946bb10320a30ae016a3d89108adf": {
       "created_at": "2026-11-14T13:34:16.187644+00:00",
@@ -7114,7 +7084,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-08T16:42:39.814357+00:00"
+      "retry_after": "2026-12-08T21:06:41.999702+00:00"
     },
     "84d273fac6c7d897ed0a44562f3d471390d2938b40f99dbfb1ef2b6551ca343b": {
       "created_at": "2026-11-10T13:47:32.391031+00:00",
@@ -7357,15 +7327,6 @@
         "clean_title": "Florida State vs Pittsburgh",
         "description": "Coverage of Florida State against Pittsburgh.",
         "raw": "Florida State @ Pittsburgh"
-      }
-    },
-    "8ada65a1a917c1f4f6a76e564c19f7f96b219af9e626830db6f5f4887909c950": {
-      "created_at": "2026-11-08T17:16:11.697739+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Utah State vs USC",
-        "description": "Coverage of Utah State against USC.",
-        "raw": "Utah State @ USC"
       }
     },
     "8adddc7f6613544642d9ac02442aa243358c6f44efe11a5d22cffe1b9c8ce76e": {
@@ -8146,13 +8107,13 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-08T16:42:39.814357+00:00"
+      "retry_after": "2026-12-08T21:06:41.999702+00:00"
     },
     "9ac48c5703083a4e30e8fb4829c3b22e0a5e7c8266e99a4e1746589100efb32c": {
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-08T16:42:39.814357+00:00"
+      "retry_after": "2026-12-08T21:06:41.999702+00:00"
     },
     "9acd134dfd0b9d9c96d4df4c79cb18a82e28ca9e7b1062db1050f61a982d867f": {
       "created_at": "2026-12-08T16:27:29.476451+00:00",
@@ -8164,10 +8125,13 @@
       }
     },
     "9b5d467393e6015bdbc315e10269f940f35ac438e8c81191214c40c12bbb8afc": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-08T20:51:43.594318+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-08T16:43:08.860574+00:00"
+      "result": {
+        "clean_title": "Solihull Moors vs Worthing",
+        "description": "Coverage of Solihull Moors against Worthing.",
+        "raw": "Solihull Moors vs. Worthing"
+      }
     },
     "9b6a1649c31d5f10418d710108bf281d65351df8bf7e643002fb98409befaec3": {
       "created_at": "2026-12-03T21:49:14.593431+00:00",
@@ -8854,10 +8818,13 @@
       }
     },
     "a9d643baf4057accd1121fc940a585ec49d27a38e114883b9e69b1bb06f28e29": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-08T20:51:43.594321+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-08T16:43:08.860574+00:00"
+      "result": {
+        "clean_title": "South Shields vs Scarborough",
+        "description": "Coverage of South Shields against Scarborough.",
+        "raw": "South Shields vs. Scarborough"
+      }
     },
     "a9fb0c3964027050252c36c1e62fcf655817c8807e968c847331fc689cb48170": {
       "created_at": "2026-11-18T17:38:00.284008+00:00",
@@ -9037,15 +9004,6 @@
         "clean_title": "Panthers @ Stars",
         "description": "Coverage of Panthers against Stars.",
         "raw": "Panthers @ Stars"
-      }
-    },
-    "af02a2c6daa0d4dadd965f91e3d306318d699de5973525d4b975fcd905b25b83": {
-      "created_at": "2026-11-08T17:16:11.697736+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Union Berlin vs Hoffenheim",
-        "description": "Coverage of Union Berlin against Hoffenheim.",
-        "raw": "Union Berlin vs. Hoffenheim"
       }
     },
     "af05072673ee365c1a785ccc2155957cb448c53c7f14d00bfaf2e5b5e004dcea": {
@@ -9475,7 +9433,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-08T16:42:39.814357+00:00"
+      "retry_after": "2026-12-08T21:06:41.999702+00:00"
     },
     "b7816bbc2778885ff26496ff088341a81baf5a1f5ec2db6a5bf5e0b1888b45b3": {
       "created_at": "2026-11-13T04:38:32.086496+00:00",
@@ -9819,15 +9777,6 @@
         "raw": "Shuriken Fight Series 25"
       }
     },
-    "be988001cd1d27120eef74c947dc044f3cc5dde2d438eb388a0c9e22f190ef69": {
-      "created_at": "2026-11-08T17:16:11.697727+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Texans vs Chargers",
-        "description": "Coverage of Texans against Chargers.",
-        "raw": "Texans @ Chargers"
-      }
-    },
     "be9c3d1f6ba97ff8d8a1801e395a4b812ff2a0eef177e08d62ab775fa3964cc3": {
       "created_at": "2026-11-09T18:28:25.464121+00:00",
       "kind": "live-title",
@@ -9841,7 +9790,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-08T16:42:39.814357+00:00"
+      "retry_after": "2026-12-08T21:06:41.999702+00:00"
     },
     "bec0e8cbc0bb4e72d7a07b9711e1dafd5de60154b2d38f55aa4ec0bcdd4c9d9c": {
       "created_at": "2026-11-11T06:38:48.807923+00:00",
@@ -9967,15 +9916,6 @@
         "clean_title": "Canadiens vs Hurricanes",
         "description": "Coverage of Canadiens against Hurricanes.",
         "raw": "Canadiens @ Hurricanes"
-      }
-    },
-    "c2662b3700ebcea10205bc97b077373b5a73e56b1d99dbac3bb1dbfb810c563a": {
-      "created_at": "2026-11-08T17:16:11.697730+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "US Touarga vs USS Berkane",
-        "description": "Coverage of US Touarga against USS Berkane.",
-        "raw": "US Touarga vs. USS Berkane"
       }
     },
     "c27be6f954dcb7f0ba2f31210352efef190743fc19a397b26201275ddedc14f0": {
@@ -10464,15 +10404,6 @@
         "raw": "AS Police vs Liberté FC"
       }
     },
-    "caa960aa4cc32c151cd5e9a6d79730cb056399cbbc56b22512d09cb205b27f69": {
-      "created_at": "2026-11-08T17:16:11.697723+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Tenerife vs Joventut",
-        "description": "Coverage of Tenerife against Joventut.",
-        "raw": "Tenerife vs. Joventut"
-      }
-    },
     "cac5ee2fb57fdebb2e7e0afe6d265fc896f20f229452ed9ff8b8b854dade6226": {
       "created_at": "2026-11-14T20:15:15.573744+00:00",
       "kind": "live-title",
@@ -10483,10 +10414,13 @@
       }
     },
     "cac6823366e0eacd5a0030f21553572ed636415b130f5123a3cd40dc094fd246": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-08T20:51:43.594301+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-08T16:43:08.860574+00:00"
+      "result": {
+        "clean_title": "Seton Hall vs Rutgers",
+        "description": "Coverage of Seton Hall against Rutgers.",
+        "raw": "Seton Hall @ Rutgers"
+      }
     },
     "cad189490000d9b9904ddeb448a33fd756a170de700dd64b45082e28cd17a766": {
       "created_at": "2026-11-27T22:57:00.276003+00:00",
@@ -11308,10 +11242,13 @@
       }
     },
     "d8eb8db1a64903adda8ff46199553c42af152aff252d3e903eaabdf1d90044bd": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-08T20:51:43.594330+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-08T16:43:08.860574+00:00"
+      "result": {
+        "clean_title": "Zimbabwe U17 vs Eswatini U17",
+        "description": "Coverage of Zimbabwe U17 against Eswatini U17.",
+        "raw": "Zimbabwe U17 vs. Eswatini U17"
+      }
     },
     "d938e5365f10ffc18dd03d8d1055511867d2771d5ee65931cb72c790dc86a017": {
       "created_at": "2026-11-11T19:41:56.553325+00:00",
@@ -11506,7 +11443,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-08T16:42:39.814357+00:00"
+      "retry_after": "2026-12-08T21:06:41.999702+00:00"
     },
     "de3ba621caa9623a27147687031aad117f5a2973b4935773e3e78544a0cfdb71": {
       "created_at": "2026-11-21T14:16:53.197652+00:00",
@@ -12967,10 +12904,13 @@
       }
     },
     "fd46a0640fa02597e2b34237dd4c1887faf4a644dd98770f5a0397a7a7ba3738": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-08T20:51:43.594328+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-08T16:43:08.860574+00:00"
+      "result": {
+        "clean_title": "USC vs San Diego",
+        "description": "Coverage of USC against San Diego.",
+        "raw": "USC @ San Diego"
+      }
     },
     "fd5b8aa24769fd3c3cbda3f693cc47bd4a98977ecf51915741f5a5949feaa0fe": {
       "created_at": "2026-11-10T16:30:33.325108+00:00",
@@ -13006,15 +12946,6 @@
         "clean_title": "Sydney, Nova Scotia - Day 3 - Draw 10",
         "description": "Coverage of Sydney, Nova Scotia - Day 3 - Draw 10.",
         "raw": "Sydney, Nova Scotia - Day 3 - Draw 10"
-      }
-    },
-    "fdf77ed24e6888fb45c36617e34f0ce69d93b53e81df88e0236069f135aa284f": {
-      "created_at": "2026-11-08T17:16:11.697741+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Venezuela U23 vs Republic of Korea U23",
-        "description": "Coverage of Venezuela U23 against Republic of Korea U23.",
-        "raw": "Venezuela U23 vs. Republic of Korea U23"
       }
     },
     "fe542bd4c9162f9178155218a0afe5de2a3b60a60d1be624a01691413c60499d": {
