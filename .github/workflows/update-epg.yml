@@ -22,7 +22,8 @@ permissions:
 
 concurrency:
   group: update-cleaned-epg
-  cancel-in-progress: false
+  # An older run cannot publish after the generator changes on main.
+  cancel-in-progress: ${{ github.event_name == 'push' }}
 
 jobs:
   update:
