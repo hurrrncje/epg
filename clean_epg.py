@@ -492,9 +492,17 @@ def _read_channel_id_manifest(path: Path) -> set[str]:
         return set()
 
 
+# Dated labels may omit the @ separator or use a 24-hour regional clock.
+_EVENT_CLOCK_SUFFIX = re.compile(
+    r"\s+(?:@\s*)?(?P<date>\d{1,2}\s+[A-Za-z]{3,9}|[A-Za-z]{3,9}\s+\d{1,2})"
+    r"\s+(?P<clock>\d{1,2}:\d{2})\s*(?P<period>AM|PM)?\s+"
+    r"(?P<zone>[A-Za-z]+(?:[+-]\d{1,2})?)(?:\s+-\s+Special Feed)?$", re.I,
+)
+
+
 def _clean_mirrored_event_title(raw_title: str) -> str:
     """Remove common channel labels, dates, clocks, and feed suffixes."""
-    title = raw_title.strip()
+    title = _EVENT_CLOCK_SUFFIX.sub("", raw_title.strip())
     # Some mirrored league feeds use a pipe separator rather than a colon,
     # e.g. `FA Cup 01 | Chelsea 15:00 Manchester City 16/05`.
     title = re.sub(
@@ -547,6 +555,18 @@ def _clean_mirrored_event_title(raw_title: str) -> str:
 
 def _parse_mirrored_start(raw_title: str, today: Any) -> datetime | None:
     """Parse common date/time suffixes from dynamically mirrored channel labels."""
+    suffix = _EVENT_CLOCK_SUFFIX.search(raw_title)
+    if suffix:
+        clock = suffix["clock"]
+        period = suffix["period"]
+        if not period:
+            try:
+                clock = datetime.strptime(clock, "%H:%M").strftime("%I:%M%p")
+            except ValueError:
+                return None
+        else:
+            clock += period
+        raw_title = f"@ {suffix['date']} {clock} {suffix['zone']}"
     match = re.search(
         r"(?:@|\bat\b)\s*(?:(?P<date>\d{4}-\d{1,2}-\d{1,2}|\d{1,2}\s+[A-Za-z]{3,9}|[A-Za-z]{3,9}\s+\d{1,2}|\d{1,2}/\d{1,2}(?:/\d{2,4})?)\s*)?"
         r"(?P<year>\d{4})?\s*(?P<clock>\d{1,2}(?::\d{2})?\s*(?:AM|PM))"
@@ -653,7 +673,12 @@ def _parse_mirrored_start(raw_title: str, today: Any) -> datetime | None:
     zone_aliases = {"ET": "America/New_York", "EDT": "America/New_York", "EST": "America/New_York",
                     "AEST": "Australia/Sydney", "AEDT": "Australia/Sydney",
                     "BST": "Europe/London", "UK": "Europe/London",
-                    "LONDON": "Europe/London", "GMT": "UTC"}
+                    "LONDON": "Europe/London", "GMT": "UTC",
+                    "SYDNEY": "Australia/Sydney", "OSLO": "Europe/Oslo",
+                    "AMSTERDAM": "Europe/Amsterdam", "ROME": "Europe/Rome",
+                    "STOCKHOLM": "Europe/Stockholm", "COPENHAGEN": "Europe/Copenhagen",
+                    "PT": "America/Los_Angeles", "PDT": "America/Los_Angeles",
+                    "PST": "America/Los_Angeles"}
     zone = zone_aliases.get(zone_name, zone_name)
     try:
         local_start = datetime.combine(local_date, local_clock, tzinfo=ZoneInfo(zone))
@@ -2311,6 +2336,19 @@ def process_epg() -> None:
     football_mirror_ids.update(dynamic_football)
     event_mirror_ids.update(dynamic_ids - dynamic_football)
     today_london = datetime.now(LONDON).date()
+    # Read the changing label itself, including static-event (dummy) IDs.
+    # A provider may leave yesterday's title in every programme row after
+    # rotating the channel to a new fixture.
+    synced_labels = {}
+    for channel_id, names in display_names_by_id.items():
+        if channel_id not in event_mirror_ids and channel_id not in football_mirror_ids and not re.fullmatch(r"dummy-\d+", channel_id):
+            continue
+        for name in names:
+            if _parse_mirrored_start(name, today_london) is not None:
+                synced_labels[channel_id] = name
+                if channel_id not in football_mirror_ids:
+                    event_mirror_ids.add(channel_id)
+                break
     dynamic_defaults: dict[str, str] = {}
     mirrored_title_counts: dict[str, Counter[str]] = {}
     for programme in root.iter("programme"):
@@ -2347,16 +2385,7 @@ def process_epg() -> None:
         else:
             if ch_id in dynamic_defaults:
                 mirrored_titles[ch_id] = dynamic_defaults[ch_id]
-    # Numbered Sky Sports+ feeds publish the current event in their channel
-    # label. EPG rows can still repeat the previous event after a slot rotates.
-    for ch_id in event_mirror_ids:
-        for name in display_names_by_id.get(ch_id, []):
-            if not re.match(r"^Sky Sports\s*\+\s*\d+\s*:", name, re.I):
-                continue
-            start = _parse_mirrored_start(name, today_london)
-            if start and today_london <= start.astimezone(LONDON).date() <= today_london + timedelta(days=1):
-                mirrored_titles[ch_id] = name
-                break
+    mirrored_titles.update(synced_labels)
     # An explicit empty-event alias is sufficient even when the provider has
     # omitted programme rows entirely. Only reviewed event channels qualify.
     for ch_id in event_mirror_ids:
@@ -2382,6 +2411,8 @@ def process_epg() -> None:
         if not ch_id:
             continue
         for display_el in channel.findall("display-name"):
+            if ch_id in synced_labels and (display_el.text or "").strip() != synced_labels[ch_id]:
+                continue
             parsed = _parse_epl_dynamic_label((display_el.text or "").strip(), epl_today)
             if parsed:
                 epl_targets[ch_id] = parsed
