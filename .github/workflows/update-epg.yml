@@ -15,6 +15,7 @@ on:
       - event_mirror_channel_ids.txt
       - football_mirror_channel_ids.txt
       - clean_epg.py
+      - .github/workflows/update-epg.yml
 
 permissions:
   contents: write
@@ -29,6 +30,8 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -57,11 +60,17 @@ jobs:
           else
             git commit -m "Update cleaned EPG"
             for attempt in 1 2 3; do
-              git pull --rebase origin main
               if git push origin HEAD:main; then
                 exit 0
               fi
-              echo "Push raced with another update; retrying ($attempt/3)."
+              git fetch origin main
+              # A newer generation must keep its own guide and cache together.
+              if ! git diff --quiet HEAD^ FETCH_HEAD -- cleaned_epg.xml.gz ai_cache.json clean_epg.py requirements.txt "*.tsv" "*.txt" .github/workflows/update-epg.yml; then
+                echo "Guide inputs or outputs changed during generation. Start a fresh run."
+                exit 1
+              fi
+              git rebase --onto FETCH_HEAD HEAD^ HEAD
+              echo "Retrying publication on the updated branch ($attempt/3)."
               sleep "$((attempt * 2))"
             done
             echo "Could not publish EPG after three attempts."
