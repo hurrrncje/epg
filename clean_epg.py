@@ -674,6 +674,7 @@ def _parse_mirrored_start(raw_title: str, today: Any) -> datetime | None:
                     "AEST": "Australia/Sydney", "AEDT": "Australia/Sydney",
                     "BST": "Europe/London", "UK": "Europe/London",
                     "LONDON": "Europe/London", "GMT": "UTC",
+                    "CET": "Europe/Paris", "CEST": "Europe/Paris",
                     "SYDNEY": "Australia/Sydney", "OSLO": "Europe/Oslo",
                     "AMSTERDAM": "Europe/Amsterdam", "ROME": "Europe/Rome",
                     "STOCKHOLM": "Europe/Stockholm", "COPENHAGEN": "Europe/Copenhagen",
@@ -1189,6 +1190,10 @@ def _parse_european_league_label(label: str, today: Any) -> dict[str, Any] | Non
         )
         matchup = LEAGUE_MATCHUP_PATTERN.match(matchup_text)
         if not matchup:
+            # UEFA also supplies dash-separated teams, multiview and studio shows.
+            result["start_utc"] = _parse_mirrored_start(details, today)
+            if result["start_utc"] is not None:
+                result["title"] = re.sub(r"\s+[-–]\s+", " vs ", matchup_text.strip(" |"), count=1)
             return result
         date_text = fixture.group("date")
         year_text = fixture.group("year")
@@ -2761,11 +2766,7 @@ def process_epg() -> None:
             print(f"No scheduled listing for {item['channel_name']} (no event or unparsed label).")
             continue
 
-        result = cleaned_mapping.get(raw_title, {
-            "clean_title": raw_title,
-            "description": "Live event",
-        })
-        clean_title = _format_title_event_name(result["clean_title"])
+        clean_title = _format_title_event_name(raw_title)
         description = _local_event_description(clean_title)
         day_start = datetime.combine(start_utc.date(), datetime_time.min, tzinfo=UTC)
         day_end = day_start + timedelta(days=1)
