@@ -654,6 +654,12 @@
         "raw": "MLTT - Week 5: Portland Paddlers vs. Carolina Gold Rush"
       }
     },
+    "0e6ad7cb6fac6517334cc1d45963ec3f007f8949db7c821315670024495b7a10": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-09T17:34:42.871159+00:00"
+    },
     "0e9aff1e8f9d6979400193e744d6df98f4cdbba4c09d0134adcda65e76c18684": {
       "created_at": "2026-11-20T06:37:15.185496+00:00",
       "kind": "live-title",
@@ -766,7 +772,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-09T17:17:09.342097+00:00"
+      "retry_after": "2026-12-09T17:34:42.396043+00:00"
     },
     "1113c41e16c39b92c61a6d7dd3092c6f01bf724a38e7e08d4655e75e7cc025c2": {
       "created_at": "2026-11-15T05:32:30.749294+00:00",
@@ -1972,7 +1978,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-09T17:17:09.342097+00:00"
+      "retry_after": "2026-12-09T17:34:42.396043+00:00"
     },
     "265f09f61ccf6e3e5e7b3ab200b6ac73c108cbea20627ed59c8c7c03d2e44383": {
       "created_at": "2026-11-28T21:53:17.021602+00:00",
@@ -2442,6 +2448,12 @@
         "raw": "Utah @ Arizona"
       }
     },
+    "2dc539b06d31b4446e60d22d52959d9e80550016c06d2f8883ab0372396763b9": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-09T17:34:42.871159+00:00"
+    },
     "2dc6c8e545463a4d7cf2fccf9e038f696d9abda6f718391db6540d6f63402955": {
       "created_at": "2026-11-24T16:23:55.945441+00:00",
       "kind": "live-title",
@@ -2464,7 +2476,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-09T17:17:09.342097+00:00"
+      "retry_after": "2026-12-09T17:34:42.396043+00:00"
     },
     "2eb9b4b52ec1d89dc8e29e4fdeff9abba3731deefcea437e6051a0421433792b": {
       "created_at": "2026-11-25T10:30:02.497350+00:00",
@@ -5524,7 +5536,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-09T17:17:09.342097+00:00"
+      "retry_after": "2026-12-09T17:34:42.396043+00:00"
     },
     "6b9f4426fb45d31df63abb6ac41d4e49ab545c438f26d698eec6fef72289e3dd": {
       "created_at": "2026-11-27T22:57:00.275996+00:00",
@@ -6106,7 +6118,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-09T17:17:09.342097+00:00"
+      "retry_after": "2026-12-09T17:34:42.396043+00:00"
     },
     "7461912143d4a5e7f7e0fcac41637b46059f324806e198c898a79e24f8116c8c": {
       "created_at": "2026-11-20T06:37:15.185501+00:00",
@@ -6559,7 +6571,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-09T17:17:09.342097+00:00"
+      "retry_after": "2026-12-09T17:34:42.396043+00:00"
     },
     "7cb9993e1444fa073590b2cee3ddaafd56846b9343df37125e97807de04f8961": {
       "created_at": "2026-11-20T18:37:11.300351+00:00",
@@ -7330,7 +7342,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-09T17:17:09.342097+00:00"
+      "retry_after": "2026-12-09T17:34:42.396043+00:00"
     },
     "8a78f905c1253b814a06dfc0471bfd8e7cf531035ece1759c487fad0d6350ab0": {
       "created_at": "2026-11-26T13:08:33.122780+00:00",
@@ -9898,7 +9910,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-09T17:17:09.342097+00:00"
+      "retry_after": "2026-12-09T17:34:42.396043+00:00"
     },
     "c0f888d85723428f78ef3c9954aec7e6b681b3aa659f7fe755042895d75d89c9": {
       "created_at": "2026-11-21T16:25:10.199504+00:00",
@@ -11353,7 +11365,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-09T17:17:09.342097+00:00"
+      "retry_after": "2026-12-09T17:34:42.396043+00:00"
     },
     "dc494eda702c58e0160f7ebd2fa91b8edb9fa4aac6008f6e4c1a24d73369b7f5": {
       "created_at": "2026-11-12T09:36:23.034814+00:00",
@@ -12268,7 +12280,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-09T17:17:09.342097+00:00"
+      "retry_after": "2026-12-09T17:34:42.396043+00:00"
     },
     "ee0243161de5411837166025b931c82118ec6819245b633f1759ea83f6aceb00": {
       "created_at": "2026-11-28T14:31:03.718914+00:00",
@@ -13091,8 +13103,7 @@
     }
   },
   "provider_cooldowns": {
-    "gemini": "2026-12-09T23:16:41.338682+00:00",
-    "groq": "2026-12-09T17:17:09.342097+00:00"
+    "gemini": "2026-12-09T23:16:41.338682+00:00"
   },
   "version": 1
 }
