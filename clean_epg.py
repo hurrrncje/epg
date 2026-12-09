@@ -496,7 +496,7 @@ def _read_channel_id_manifest(path: Path) -> set[str]:
 _EVENT_CLOCK_SUFFIX = re.compile(
     r"\s+(?:@\s*)?(?P<date>\d{1,2}\s+[A-Za-z]{3,9}|[A-Za-z]{3,9}\s+\d{1,2})"
     r"\s+(?P<clock>\d{1,2}:\d{2})\s*(?P<period>AM|PM)?\s+"
-    r"(?P<zone>[A-Za-z]+(?:[+-]\d{1,2})?)(?:\s+-\s+Special Feed)?$", re.I,
+    r"(?P<zone>(?!(?:AM|PM)\b)[A-Za-z]+(?:[+-]\d{1,2})?)(?:\s+-\s+Special Feed)?$", re.I,
 )
 
 
