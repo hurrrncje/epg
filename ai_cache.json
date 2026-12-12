@@ -198,6 +198,12 @@
         "raw": "Stanford @ Washington"
       }
     },
+    "0542ad6da3736f09c5056f710213d782b9f9984f4f0e2982825802db84b5780d": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-12T11:47:18.365517+00:00"
+    },
     "0575998ab1c492de94eba02b128bfd6597ecb228117c420dd4b491f57762c263": {
       "created_at": "2026-11-22T05:36:25.981144+00:00",
       "kind": "live-title",
@@ -1045,10 +1051,13 @@
       }
     },
     "1910448b4f6d1f7e8c10aef6027594783f605d69a252969247e2a5c5f6a144f5": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-12T11:47:08.001062+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-12T11:30:31.806679+00:00"
+      "result": {
+        "clean_title": "Dessie vs. Menge",
+        "description": "Coverage of Dessie against Menge.",
+        "raw": "Dessie vs. Menge"
+      }
     },
     "191b7cb2ac0bda11a66ea0af173c2bf531379226d882d30049e3bedb2e1c7b1a": {
       "created_at": "2026-12-06T18:15:37.751242+00:00",
@@ -1330,10 +1339,13 @@
       }
     },
     "1df60f6936981cfce106b70bf656d23fb413bf425f0492d65e0efd43958af639": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-12T11:47:08.001068+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-12T11:30:31.806679+00:00"
+      "result": {
+        "clean_title": "FCS Quarterfinal",
+        "description": "Coverage of FCS Quarterfinal.",
+        "raw": "FCS Quarterfinal: South Dakota vs. Tarleton State"
+      }
     },
     "1df639412f4731ed42c3c081f9425465da5976facd8c976a3054bc563d43481c": {
       "created_at": "2026-11-15T05:32:57.224736+00:00",
@@ -1451,6 +1463,12 @@
         "description": "Coverage of Round 3.",
         "raw": "Round 3"
       }
+    },
+    "1f430ac00e665111300ddfe3d059233ea5c36d97ed89235117d8aa2f69b18c84": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-12T11:47:18.365517+00:00"
     },
     "1f6554cb0cee475f445026531bbce3e15882ba359914cd05c134f1d762e7620e": {
       "created_at": "2026-11-20T05:40:59.837969+00:00",
@@ -2272,10 +2290,13 @@
       }
     },
     "2d3f09cabc6f4484688189afd67c0b18813caab87ac49f6468a0c482f3c2f45b": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-12T11:47:08.001056+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-12T11:30:31.806679+00:00"
+      "result": {
+        "clean_title": "Cholet vs. Bourg",
+        "description": "Coverage of Cholet against Bourg.",
+        "raw": "Cholet vs. Bourg"
+      }
     },
     "2d487927ab332bee49a50283d7c21530c6b7419ab864714f0542153e61a8a7df": {
       "created_at": "2026-11-19T13:57:15.226038+00:00",
@@ -2764,10 +2785,13 @@
       }
     },
     "37ece5bae3d0d6307a8beb7dd8495212c963a004591d92f044ac38acc86dc8a1": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-12T11:47:08.001060+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-12T11:30:31.806679+00:00"
+      "result": {
+        "clean_title": "Como vs. Bologna",
+        "description": "Coverage of Como against Bologna.",
+        "raw": "Como vs. Bologna"
+      }
     },
     "37ffcd37b83ba6f9e294ef7157364ee4dc7858abb278438e69a24aa49ce533b1": {
       "created_at": "2026-11-16T05:06:06.607822+00:00",
@@ -2795,6 +2819,12 @@
         "description": "Coverage of Rice against Temple.",
         "raw": "Rice @ Temple"
       }
+    },
+    "394668ac83719eb71fbe4828b537c51ee5b24944f8f6460e6519ae24e392c488": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-12T11:47:18.365517+00:00"
     },
     "398b72fcc54a6aca4153d8f40dbbe42a8a91b5b2747027727f75dde279f107ff": {
       "created_at": "2026-11-20T12:38:50.625985+00:00",
@@ -3238,10 +3268,13 @@
       }
     },
     "41e90733147814a5159d6492445acc8de5bf7d230eed81347ecebfc7f8bd69f4": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-12T11:47:08.001066+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-12T11:30:31.806679+00:00"
+      "result": {
+        "clean_title": "Esgueira vs. Braga",
+        "description": "Coverage of Esgueira against Braga.",
+        "raw": "Esgueira vs. Braga"
+      }
     },
     "423a57306d2f4dae3859b9ea43659a345f17c7f2fb8c5cffa70dabbde672d0f5": {
       "created_at": "2026-11-17T16:41:14.527024+00:00",
@@ -3307,10 +3340,13 @@
       }
     },
     "42fcbcd649de8c4fa1aeb6ee3c2f020b7ad73c286bd0ff07d2126326240302ec": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-12T11:47:08.001065+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-12T11:30:31.806679+00:00"
+      "result": {
+        "clean_title": "Ducks @ Sabres",
+        "description": "Coverage of Ducks against Sabres.",
+        "raw": "Ducks @ Sabres"
+      }
     },
     "42fda3e7af1f0ba5913ca0431ecba16c0789dce40d261ef01df2db2fece59b69": {
       "created_at": "2026-12-04T08:29:20.683044+00:00",
@@ -3451,7 +3487,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-12T11:45:07.846761+00:00"
+      "retry_after": "2026-12-12T12:01:58.766896+00:00"
     },
     "46f814787e3982de9aec81a988996e7ebcf3d6414fcd58eac5dbf7618ec6ff16": {
       "created_at": "2026-11-29T12:34:12.637833+00:00",
@@ -3493,7 +3529,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-12T11:45:07.846761+00:00"
+      "retry_after": "2026-12-12T12:01:58.766896+00:00"
     },
     "48832c2a4fe5b33132f01744d5e114664506b73f109eca94f1154c041df55c99": {
       "created_at": "2026-11-21T15:25:41.697013+00:00",
@@ -3658,10 +3694,13 @@
       }
     },
     "4b3d90701200d2e9a78564f3fe64306ba2b6024330fce133f233aa16a88f5aa1": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-12T11:47:08.001053+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-12T11:30:31.806679+00:00"
+      "result": {
+        "clean_title": "Challenger Cup",
+        "description": "Coverage of Challenger Cup.",
+        "raw": "Challenger Cup | Palmeiras vs. Mamelodi Sundowns FC"
+      }
     },
     "4b90f0b97bc527635f977acdb98c1d4b042e98fab800ecbd2ab08c0fd79e6f3d": {
       "created_at": "2026-11-21T00:27:53.783007+00:00",
@@ -3817,10 +3856,13 @@
       }
     },
     "4f65b6635c9e73637c9ada48307b6b310e5ef8571611827a43c3ff8eb557ae84": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-12T11:47:08.001036+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-12T11:30:31.806679+00:00"
+      "result": {
+        "clean_title": "Celebration Bowl",
+        "description": "Coverage of Celebration Bowl.",
+        "raw": "Celebration Bowl: South Carolina State vs. Prairie View A&M"
+      }
     },
     "4f75b8a1c112c7175435d15b43319fbd398b946ffdbef0965d586c2514a54a8d": {
       "created_at": "2026-11-19T15:38:08.734999+00:00",
@@ -4312,7 +4354,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-12T11:45:07.846761+00:00"
+      "retry_after": "2026-12-12T12:01:58.766896+00:00"
     },
     "56f2887c84885074401c0e8c97799bdb5c60e2bdaaafc90bd7be8f19db9f4c2d": {
       "created_at": "2026-11-23T11:32:45.981936+00:00",
@@ -4430,6 +4472,12 @@
         "description": "Coverage of Dallas Stars against Vegas Golden Knights.",
         "raw": "Stars @ Golden Knights"
       }
+    },
+    "58dcc97bcff86f53c69fd50c4ec2b9b6da9aff5cfcddb5fdc3d39f74e321b947": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-12T11:47:18.365517+00:00"
     },
     "59121317f2e55b0b2fa1f3e55fb1175ebe5faff6835a9363203c14982cec229b": {
       "created_at": "2026-11-13T15:26:57.908663+00:00",
@@ -5916,6 +5964,12 @@
         "raw": "Kraken @ Sharks"
       }
     },
+    "7830d9521876c60fdc759abcd834172d7b3c2257fc38d75dc08389785ac92ae5": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-12T11:47:18.365517+00:00"
+    },
     "783ae4e3cdcdb540637d1b27249f0e9dfe47d07351af5e17941aa176d27926e9": {
       "created_at": "2026-11-22T05:36:53.443938+00:00",
       "kind": "live-title",
@@ -5965,7 +6019,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-12T11:45:07.846761+00:00"
+      "retry_after": "2026-12-12T12:01:58.766896+00:00"
     },
     "78c0bb56e3c170d919ee86d30432ac57e4c6bcda44b36820dc96d0f339a1236c": {
       "created_at": "2026-11-27T22:57:00.276010+00:00",
@@ -6025,7 +6079,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-12T11:45:07.846761+00:00"
+      "retry_after": "2026-12-12T12:01:58.766896+00:00"
     },
     "7a3b4e3ee4393a444b03b9a43e1c92c796f5f79ffebdd25452318c83620ed599": {
       "created_at": "2026-11-20T06:37:15.185505+00:00",
@@ -6706,7 +6760,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-12T11:45:07.846761+00:00"
+      "retry_after": "2026-12-12T12:01:58.766896+00:00"
     },
     "8526041da9ac37b73b7808e492030b5f8d5002706feec8ae740456edac1d7bae": {
       "created_at": "2026-11-25T20:11:17.849969+00:00",
@@ -6847,7 +6901,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-12T11:45:07.846761+00:00"
+      "retry_after": "2026-12-12T12:01:58.766896+00:00"
     },
     "886a4ff67b2d3a6dc4cf3655975b632a27929b732bbc0598a938ba669b519a71": {
       "created_at": "2026-11-14T13:34:13.414028+00:00",
@@ -6940,10 +6994,13 @@
       }
     },
     "8bb2eb70a515484ae898e99ae1ceca1c92ec272178b91ab026e95ce287967358": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-12T11:47:08.001063+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-12T11:30:31.806679+00:00"
+      "result": {
+        "clean_title": "Devils @ Bruins",
+        "description": "Coverage of Devils against Bruins.",
+        "raw": "Devils @ Bruins"
+      }
     },
     "8bd84baf85da3ffee6150be5d4b9040c33e6a90afb5ff0325b572805a88bc47b": {
       "created_at": "2026-11-28T04:57:35.416775+00:00",
@@ -7093,7 +7150,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-12T11:45:07.846761+00:00"
+      "retry_after": "2026-12-12T12:01:58.766896+00:00"
     },
     "901564ae743dcc84cf0efcf5d25baae4013d9481761d2387deb734a87692513d": {
       "created_at": "2026-11-28T04:57:35.416748+00:00",
@@ -7265,6 +7322,12 @@
         "description": "Coverage of AS Sonabel against US Forces Armées.",
         "raw": "AS Sonabel vs. US Forces Armées"
       }
+    },
+    "93bb4ddea54c6caae589b6ccaee323b52297409d4cb80dd2696e0066893b35b2": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-12T11:47:18.365517+00:00"
     },
     "93ce5b7ff68a6c82ad6d3bf567e6c0fe98ee189ccbe1587797c7aa4e613f2db7": {
       "created_at": "2026-11-29T20:54:13.703607+00:00",
@@ -8188,7 +8251,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-12T11:45:07.846761+00:00"
+      "retry_after": "2026-12-12T12:01:58.766896+00:00"
     },
     "a8b8ae6cfcafd707055705e4b27298bc5a88a267f03820b9f967846b62fa35bd": {
       "created_at": "2026-11-21T14:16:53.197657+00:00",
@@ -8851,7 +8914,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-12T11:45:07.846761+00:00"
+      "retry_after": "2026-12-12T12:01:58.766896+00:00"
     },
     "b7351fdabf639f94c5655867595deb19dd8b6b940b747848eabbfd1f75ecec8d": {
       "created_at": "2026-12-05T11:11:10.402642+00:00",
@@ -9313,10 +9376,13 @@
       }
     },
     "c204a87d7149efa3bc9bdd507b4f3d944eb2472aa8288584e51e04236da2b5cb": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-12T11:47:08.001058+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-12T11:30:31.806679+00:00"
+      "result": {
+        "clean_title": "College GameDay",
+        "description": "Coverage of College GameDay.",
+        "raw": "College GameDay - Dec 12"
+      }
     },
     "c22e4ad5985a462d129aeae7833d011f5910adea29c2581bba9d6a56021e93e7": {
       "created_at": "2026-11-14T06:31:37.561340+00:00",
@@ -9894,6 +9960,12 @@
         "raw": "Inter vs. Genoa"
       }
     },
+    "cb64ad9c3edd6181c31500ddd5cea292c112d4c26a95aecc9682ab657edc0e20": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-12T11:47:18.365517+00:00"
+    },
     "cba1de49ed07ede8b0a1dbf03a492870290160fff7ec8148408c1a27678f36e1": {
       "created_at": "2026-11-27T22:56:52.123849+00:00",
       "kind": "live-title",
@@ -10316,6 +10388,12 @@
         "description": "Coverage of Stars against Golden Knights.",
         "raw": "Stars @ Golden Knights"
       }
+    },
+    "d2fefe7c9ef713aab7f82fc12ceacc0a44ec77b77bd37334ef964e7a66036f2a": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-12T11:47:18.365517+00:00"
     },
     "d33bf9a05f42fed0a50e64ad3e16574e426b986796e77abaa2686e93e6918948": {
       "created_at": "2026-12-03T21:49:14.593447+00:00",
@@ -10812,6 +10890,12 @@
         "raw": "Players Era 8 - Quarterfinal: West Virginia vs. Auburn"
       }
     },
+    "df27ca34e7ee63ab8834e6d2783345e8a1d835433a8ee4fccacf38b598c3a71b": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-12T11:47:18.365517+00:00"
+    },
     "df64b806053c79bca53291029693942cbe35f36df95a4f3abefbc4d27a781f0b": {
       "created_at": "2026-11-15T22:16:40.539439+00:00",
       "kind": "live-title",
@@ -11261,6 +11345,12 @@
         "description": "Coverage of Japan against Serbia.",
         "raw": "Japan U17 vs. Serbia U17"
       }
+    },
+    "e86973d39b7169af274ce9eb775accea3c8f594af2036bd655d94845cd597584": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-12T11:47:18.365517+00:00"
     },
     "e896e38b24ccc7a504994f83dc743348ad4e164e61de6457d42d5bee5ca8f07f": {
       "created_at": "2026-11-20T13:55:04.539537+00:00",
@@ -12399,7 +12489,7 @@
   },
   "provider_cooldowns": {
     "gemini": "2026-12-12T17:10:48.609285+00:00",
-    "groq": "2026-12-12T11:30:31.806679+00:00"
+    "groq": "2026-12-12T11:47:18.365517+00:00"
   },
   "version": 1
 }
