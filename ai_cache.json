@@ -469,10 +469,13 @@
       }
     },
     "0ad68c9c77311cb4ac6048de82c708e10dff10c42731da2ee59a20be3ee6e8e6": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-12T12:31:55.167908+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-12T12:02:59.778658+00:00"
+      "result": {
+        "clean_title": "US Forces Armées vs. FocuSport FC",
+        "description": "Coverage of US Forces Armées against FocuSport FC.",
+        "raw": "US Forces Armées vs. FocuSport FC"
+      }
     },
     "0b5e18c3d64abe01e87b3379cc851eb060bc06ae657428ad1ddaa9315635e9b3": {
       "created_at": "2026-11-23T11:32:45.981943+00:00",
@@ -631,7 +634,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-12T12:17:21.756252+00:00"
+      "retry_after": "2026-12-12T12:46:53.278320+00:00"
     },
     "0e08e6deebebcf258077d97f41bb666c14199bf4c25d5771853a9c0258831693": {
       "created_at": "2026-11-20T10:37:33.605021+00:00",
@@ -772,7 +775,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-12T12:17:21.756252+00:00"
+      "retry_after": "2026-12-12T12:46:53.278320+00:00"
     },
     "11b314fbbccecc10eb6e92301abc2723f460c643d803d37ad2075441e9dca260": {
       "created_at": "2026-11-19T16:43:26.683129+00:00",
@@ -1648,10 +1651,13 @@
       }
     },
     "2126e671307e6b72e6c78cf69ee270871ef2d217a14541526d2da7f5e2954da7": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-12T12:31:55.167910+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-12T12:02:59.778658+00:00"
+      "result": {
+        "clean_title": "USS Berkane vs. Phoenix Marrakesh",
+        "description": "Coverage of USS Berkane against Phoenix Marrakesh.",
+        "raw": "USS Berkane vs. Phoenix Marrakesh"
+      }
     },
     "2131274ca8af9a68267ad77bc6c240055952743a2647208d3044455c90b64ffb": {
       "created_at": "2026-11-28T04:57:59.009881+00:00",
@@ -1720,7 +1726,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-12T12:17:21.756252+00:00"
+      "retry_after": "2026-12-12T12:46:53.278320+00:00"
     },
     "21e36b487035d90116881f7d209037c84ab2b56d3c015ab427c5f9ae040cfdac": {
       "created_at": "2026-11-15T05:32:57.224746+00:00",
@@ -2362,10 +2368,13 @@
       }
     },
     "2caf9fe1ef9dcea58178ad3030b6ec058780d50a1d0c83fe88144fea3ed84ea2": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-12T12:31:55.167915+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-12T12:02:59.778658+00:00"
+      "result": {
+        "clean_title": "Vitesse FC vs. Rahimo FC",
+        "description": "Coverage of Vitesse FC against Rahimo FC.",
+        "raw": "Vitesse FC vs. Rahimo FC"
+      }
     },
     "2cd571018fbcf78d8fc8b55bc48c76fe39f69c890b15a10f8b1f71aac7b13969": {
       "created_at": "2026-11-15T05:33:11.434126+00:00",
@@ -2398,7 +2407,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-12T12:17:21.756252+00:00"
+      "retry_after": "2026-12-12T12:46:53.278320+00:00"
     },
     "2d3f09cabc6f4484688189afd67c0b18813caab87ac49f6468a0c482f3c2f45b": {
       "created_at": "2026-12-12T11:47:08.001056+00:00",
@@ -3259,7 +3268,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-12T12:17:21.756252+00:00"
+      "retry_after": "2026-12-12T12:46:53.278320+00:00"
     },
     "3f896ee53315563bc1ad75f1534ab84e8940c561967ae53914ff11cc5d0e3928": {
       "created_at": "2026-11-15T16:20:32.347268+00:00",
@@ -3643,7 +3652,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-12T12:17:15.000169+00:00"
+      "retry_after": "2026-12-12T12:46:52.605176+00:00"
     },
     "46f814787e3982de9aec81a988996e7ebcf3d6414fcd58eac5dbf7618ec6ff16": {
       "created_at": "2026-11-29T12:34:12.637833+00:00",
@@ -3685,7 +3694,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-12T12:17:15.000169+00:00"
+      "retry_after": "2026-12-12T12:46:52.605176+00:00"
     },
     "48832c2a4fe5b33132f01744d5e114664506b73f109eca94f1154c041df55c99": {
       "created_at": "2026-11-21T15:25:41.697013+00:00",
@@ -4219,10 +4228,13 @@
       }
     },
     "52a96568c7c3f2e03f04c0c1afe49297f0e348a7476f5cc52ed9bcf676e7990f": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-12T12:31:55.167897+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-12T12:02:59.778658+00:00"
+      "result": {
+        "clean_title": "Transit Camp FC vs. Kigamboni United FC",
+        "description": "Coverage of Transit Camp FC against Kigamboni United FC.",
+        "raw": "Transit Camp FC vs. Kigamboni United FC"
+      }
     },
     "52aac6a34f00324d0c34490828a96a800a925d17d5affd48f4e6be51e382bfb6": {
       "created_at": "2026-11-15T15:20:47.533739+00:00",
@@ -4534,7 +4546,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-12T12:17:15.000169+00:00"
+      "retry_after": "2026-12-12T12:46:52.605176+00:00"
     },
     "56f2887c84885074401c0e8c97799bdb5c60e2bdaaafc90bd7be8f19db9f4c2d": {
       "created_at": "2026-11-23T11:32:45.981936+00:00",
@@ -5428,10 +5440,13 @@
       }
     },
     "69fdb68e37b3da437b65bd70c6ad77753ad406dedc90d20d815efa08ea0ed9df": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-12T12:31:55.167913+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-12T12:02:59.778658+00:00"
+      "result": {
+        "clean_title": "Villanova vs. Wisconsin",
+        "description": "Coverage of Villanova against Wisconsin.",
+        "raw": "Villanova vs. Wisconsin"
+      }
     },
     "6ae19d52f46ec457735fa1763b3794dc10858d8a11adc1b8e12657f41935826d": {
       "created_at": "2026-11-13T15:26:54.247634+00:00",
@@ -6190,10 +6205,13 @@
       }
     },
     "776dc814d12ba63b8819fc104ed69ba394f5100d3584b56f732c7c887bc92e74": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-12T12:31:55.167911+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-12T12:02:59.778658+00:00"
+      "result": {
+        "clean_title": "Vacoas-Phoenix vs. La Cure Waves",
+        "description": "Coverage of Vacoas-Phoenix against La Cure Waves.",
+        "raw": "Vacoas-Phoenix vs. La Cure Waves"
+      }
     },
     "77bb4f8a98af2b5a77418daaa56f7c60acbba96e3567cf6f631fff17650a3979": {
       "created_at": "2026-11-21T14:17:17.573058+00:00",
@@ -6262,7 +6280,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-12T12:17:15.000169+00:00"
+      "retry_after": "2026-12-12T12:46:52.605176+00:00"
     },
     "78c0bb56e3c170d919ee86d30432ac57e4c6bcda44b36820dc96d0f339a1236c": {
       "created_at": "2026-11-27T22:57:00.276010+00:00",
@@ -6322,7 +6340,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-12T12:17:15.000169+00:00"
+      "retry_after": "2026-12-12T12:46:52.605176+00:00"
     },
     "7a3b4e3ee4393a444b03b9a43e1c92c796f5f79ffebdd25452318c83620ed599": {
       "created_at": "2026-11-20T06:37:15.185505+00:00",
@@ -7003,7 +7021,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-12T12:17:15.000169+00:00"
+      "retry_after": "2026-12-12T12:46:52.605176+00:00"
     },
     "8526041da9ac37b73b7808e492030b5f8d5002706feec8ae740456edac1d7bae": {
       "created_at": "2026-11-25T20:11:17.849969+00:00",
@@ -7153,7 +7171,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-12T12:17:15.000169+00:00"
+      "retry_after": "2026-12-12T12:46:52.605176+00:00"
     },
     "886a4ff67b2d3a6dc4cf3655975b632a27929b732bbc0598a938ba669b519a71": {
       "created_at": "2026-11-14T13:34:13.414028+00:00",
@@ -7357,7 +7375,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-12T12:17:21.178316+00:00"
+      "retry_after": "2026-12-12T12:46:53.278320+00:00"
     },
     "8d81f2c6a918ce563152f194f7805b08ec819b2b7933debdd33191519b0d978f": {
       "created_at": "2026-11-19T16:43:17.107961+00:00",
@@ -7408,7 +7426,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-12T12:17:15.000169+00:00"
+      "retry_after": "2026-12-12T12:46:52.605176+00:00"
     },
     "901564ae743dcc84cf0efcf5d25baae4013d9481761d2387deb734a87692513d": {
       "created_at": "2026-11-28T04:57:35.416748+00:00",
@@ -7711,7 +7729,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-12T12:17:21.756252+00:00"
+      "retry_after": "2026-12-12T12:46:53.278320+00:00"
     },
     "960924cb3c59f742e52c8724bff67429aea11f2c62fedad4c97c2649c044ee01": {
       "created_at": "2026-11-13T15:26:57.908659+00:00",
@@ -7831,10 +7849,13 @@
       }
     },
     "97c7f4f9168ceba9ab232b67084ea0aa171878f929893662344fa9069ffb88b3": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-12T12:32:04.233787+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-12T12:02:59.778658+00:00"
+      "result": {
+        "clean_title": "WOW 35: Madrid",
+        "description": "Coverage of WOW 35: Madrid.",
+        "raw": "WOW 35"
+      }
     },
     "97dd0abf768e97892598e1d623f7946a78d99f4240f8d32cc77ec3a30db4cc82": {
       "created_at": "2026-11-28T04:57:59.009878+00:00",
@@ -7843,6 +7864,15 @@
         "clean_title": "Prelims: Kabayel vs. Hysa",
         "description": "Coverage of Prelims: Kabayel against Hysa.",
         "raw": "Prelims Kabayel v Hysa"
+      }
+    },
+    "9804eb5273f0110854121cb3e2f8d883d7c59f95f42ce644bb07489788e5d98b": {
+      "created_at": "2026-12-12T12:32:04.233808+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Florida vs. Pittsburgh – NCAA Women's Volleyball Regional Final",
+        "description": "Coverage of Florida against Pittsburgh – NCAA Women's Volleyball Regional Final.",
+        "raw": "Women's Volleyball Championship - Regional Final: Florida vs. Pittsburgh"
       }
     },
     "983b29d9860ed236b478fe1d62d3dc9d57dd10965056df47e3a7e52f071d6384": {
@@ -8038,7 +8068,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-12T12:17:21.756252+00:00"
+      "retry_after": "2026-12-12T12:46:53.278320+00:00"
     },
     "9d504e773e85b421eda689d6a8ce550ba5cb20bb86cb85d1e8efe553c3819742": {
       "created_at": "2026-11-15T15:20:47.533744+00:00",
@@ -8184,6 +8214,12 @@
         "raw": "Predators @ Kraken"
       }
     },
+    "9f960d14f8c6b4ed8a08596d53632e5a78bcc2f014c721e276394fbabd838cb3": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-12T12:47:04.233820+00:00"
+    },
     "9fa56de7bbd2da1410ac289411963c1d8f5174474e2c0442757815723a1b8dd1": {
       "created_at": "2026-12-12T12:02:41.616617+00:00",
       "kind": "live-title",
@@ -8269,7 +8305,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-12T12:17:21.756252+00:00"
+      "retry_after": "2026-12-12T12:46:53.278320+00:00"
     },
     "a15ef6b16fbd03de171969f201cfd3dcb4b149d279327c3ddd53f1d2da3fc836": {
       "created_at": "2026-11-19T16:43:26.683150+00:00",
@@ -8563,7 +8599,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-12T12:17:15.000169+00:00"
+      "retry_after": "2026-12-12T12:46:52.605176+00:00"
     },
     "a8b8ae6cfcafd707055705e4b27298bc5a88a267f03820b9f967846b62fa35bd": {
       "created_at": "2026-11-21T14:16:53.197657+00:00",
@@ -8799,6 +8835,15 @@
         "raw": "MLTT - Week 6: New York Slice vs. Atlanta Blazers"
       }
     },
+    "acc965c15657bb45a1dc85eb48695ef9a3236c910c1daad3efc6a12bffd165b5": {
+      "created_at": "2026-12-12T12:32:04.233806+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Werder Bremen vs. Eintracht Frankfurt",
+        "description": "Coverage of Werder Bremen against Eintracht Frankfurt.",
+        "raw": "Werder Bremen vs. Frankfurt"
+      }
+    },
     "ace1ce5e1155c13bf298912c78447c7d179fdb9b2ba622f39f081d0bc19d6ab9": {
       "created_at": "2026-11-20T12:38:50.625976+00:00",
       "kind": "live-title",
@@ -8923,6 +8968,15 @@
         "clean_title": "Nancy vs Pau-Lacq-Orthez",
         "description": "Coverage of Nancy against Pau-Lacq-Orthez.",
         "raw": "Nancy vs. Pau-Lacq-Orthez"
+      }
+    },
+    "b06e18de05d3673682e8d604678b035107653a4411022f74d10a9216c1d7fb13": {
+      "created_at": "2026-12-12T12:32:04.233812+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Yeka vs. Debre Birhan – Ethiopian Football",
+        "description": "Football coverage of Yeka against Debre Birhan – Ethiopian Football.",
+        "raw": "Yeka vs. Debre Birhan"
       }
     },
     "b06ec5af7c1667fc7b697f7d816128d7968d15ab18b7616c3c035daf8dbb4d77": {
@@ -9253,7 +9307,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-12T12:17:15.000169+00:00"
+      "retry_after": "2026-12-12T12:46:52.605176+00:00"
     },
     "b7351fdabf639f94c5655867595deb19dd8b6b940b747848eabbfd1f75ecec8d": {
       "created_at": "2026-12-05T11:11:10.402642+00:00",
@@ -9687,6 +9741,15 @@
         "raw": "Portugal U19 vs. Germany U19"
       }
     },
+    "c0e9a5c16aa33d854ece2f656e7e7d23e2be910539420cc765006c9c9a8ac590": {
+      "created_at": "2026-12-12T12:32:04.233804+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "WWE WrestlePalooza",
+        "description": "Coverage of WWE WrestlePalooza.",
+        "raw": "WWE Wrestlepalooza"
+      }
+    },
     "c0f888d85723428f78ef3c9954aec7e6b681b3aa659f7fe755042895d75d89c9": {
       "created_at": "2026-11-21T16:25:10.199504+00:00",
       "kind": "live-title",
@@ -10012,10 +10075,13 @@
       }
     },
     "c748b09a3f859ed67cf1a01f797e3901959eacd5e78bf28c08e461e6b169e05b": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-12T12:31:55.167902+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-12T12:02:59.778658+00:00"
+      "result": {
+        "clean_title": "UCF vs. Indiana",
+        "description": "Coverage of UCF against Indiana.",
+        "raw": "UCF @ Indiana"
+      }
     },
     "c74fc5d9f6615f71c1915c4c2b69ea188cb381a4d274c769376be88547d2ac4b": {
       "created_at": "2026-12-02T00:21:08.305712+00:00",
@@ -11062,10 +11128,13 @@
       }
     },
     "da46a6ea01aaf2104ca41847d59090a9a2aeb35076fb5fd0af079f647c30713e": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-12T12:31:55.167880+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-12T12:17:21.756252+00:00"
+      "result": {
+        "clean_title": "Nebraska vs. Missouri",
+        "description": "Coverage of Nebraska against Missouri.",
+        "raw": "Nebraska vs. Missouri"
+      }
     },
     "da8d87249412eefa69b68a7899755aa135bdd11fab6faca85d6bd168c2aa5dde": {
       "created_at": "2026-12-09T06:08:15.582604+00:00",
@@ -11128,6 +11197,15 @@
         "clean_title": "Arkansas vs. Indiana",
         "description": "Coverage of Arkansas against Indiana.",
         "raw": "Arkansas vs. Indiana"
+      }
+    },
+    "dbaa0ab0048dee512a9057946b053f7637092be7e40b95513c0da0b57bfefb38": {
+      "created_at": "2026-12-12T12:32:04.233810+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "SMU vs. Louisville – NCAA Women's Volleyball Regional Final",
+        "description": "Coverage of SMU against Louisville – NCAA Women's Volleyball Regional Final.",
+        "raw": "Women's Volleyball Championship - Regional Final: SMU vs. Louisville"
       }
     },
     "dc6a9d866152f015233fc74bd34c075487a3bc349c21de184ccd15e1dcdd6339": {
@@ -11710,7 +11788,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-12T12:17:21.756252+00:00"
+      "retry_after": "2026-12-12T12:46:53.278320+00:00"
     },
     "e737b3f232ad895c4e6dcb4bd8a554d72a210c81ba3788d42eaa63f8d6f5da93": {
       "created_at": "2026-11-28T14:31:03.718918+00:00",
@@ -12019,10 +12097,13 @@
       }
     },
     "ec96e11d183bc89f816689b02b10f6eea621d00238d5f5fe929211413788620f": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-12T12:31:55.167904+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-12T12:02:59.778658+00:00"
+      "result": {
+        "clean_title": "UFC Fight Nigh - Special Feed",
+        "description": "Coverage of UFC Fight Nigh - Special Feed.",
+        "raw": "UFC Fight Nigh - Special Feed"
+      }
     },
     "eca74158a6dbd35955a2d375efde219ce6402b23026ddfc1c1106b782d86c4fa": {
       "created_at": "2026-11-21T16:25:14.230384+00:00",
@@ -12808,10 +12889,13 @@
       }
     },
     "fbf85662eac35dca7ec7fab1e2b63210999856b0a7989771a796d5dcfd72186d": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-12T12:31:55.167906+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-12T12:02:59.778658+00:00"
+      "result": {
+        "clean_title": "US Comoé vs. AS Maaya",
+        "description": "Coverage of US Comoé against AS Maaya.",
+        "raw": "US Comoé vs. AS Maaya"
+      }
     },
     "fc15de91f53d0531f81a05f7fd4220be58dace03c8661610c93b89e3261f57c3": {
       "created_at": "2026-11-16T05:06:06.607791+00:00",
@@ -12995,8 +13079,7 @@
     }
   },
   "provider_cooldowns": {
-    "gemini": "2026-12-12T17:10:48.609285+00:00",
-    "groq": "2026-12-12T12:02:59.778658+00:00"
+    "gemini": "2026-12-12T17:10:48.609285+00:00"
   },
   "version": 1
 }
