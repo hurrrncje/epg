@@ -3667,7 +3667,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-12T16:46:44.041396+00:00"
+      "retry_after": "2026-12-12T17:10:48.609285+00:00"
     },
     "46f814787e3982de9aec81a988996e7ebcf3d6414fcd58eac5dbf7618ec6ff16": {
       "created_at": "2026-11-29T12:34:12.637833+00:00",
@@ -3709,7 +3709,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-12T16:46:44.041396+00:00"
+      "retry_after": "2026-12-12T17:10:48.609285+00:00"
     },
     "48832c2a4fe5b33132f01744d5e114664506b73f109eca94f1154c041df55c99": {
       "created_at": "2026-11-21T15:25:41.697013+00:00",
@@ -4458,15 +4458,6 @@
         "raw": "Inter Moengotapoe vs. Voorwaarts"
       }
     },
-    "5561195955f02ebd3e59e2d9964f432653509e75bd096334e05cc3f22e3740d5": {
-      "created_at": "2026-11-12T16:41:29.270275+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Round 2",
-        "description": "Coverage of Round 2.",
-        "raw": "Round 2"
-      }
-    },
     "556a46d913726fe15493b92f8dd11f43e6413e5b38e3a10e4cb4c406774b13a4": {
       "created_at": "2026-11-15T14:26:17.445698+00:00",
       "kind": "live-title",
@@ -4561,7 +4552,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-12T16:46:44.041396+00:00"
+      "retry_after": "2026-12-12T17:10:48.609285+00:00"
     },
     "56f2887c84885074401c0e8c97799bdb5c60e2bdaaafc90bd7be8f19db9f4c2d": {
       "created_at": "2026-11-23T11:32:45.981936+00:00",
@@ -5670,15 +5661,6 @@
         "raw": "NC State @ North Carolina"
       }
     },
-    "6ecc20e5e2ea52ce701aebd4391b60dbc6eef369a20366c42154a3fe65e2459c": {
-      "created_at": "2026-11-12T16:41:29.270282+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Tennessee Tech vs Indiana",
-        "description": "Coverage of Tennessee Tech against Indiana.",
-        "raw": "Tennessee Tech @ Indiana"
-      }
-    },
     "6ee79f3b93edb8ede92c24edecd61989faacd8a95c49695e6ab701352269c88a": {
       "created_at": "2026-11-30T14:26:50.467207+00:00",
       "kind": "live-title",
@@ -5776,15 +5758,6 @@
         "clean_title": "RedZone Week 10",
         "description": "Coverage of RedZone Week 10.",
         "raw": "RedZone - Week 10"
-      }
-    },
-    "6f6f0170967fb4690299d50109746a7cb60b8c0a83eb8531bbd3883a75f96aad": {
-      "created_at": "2026-11-12T16:41:29.270286+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Wild vs Maple Leafs",
-        "description": "Coverage of Wild against Maple Leafs.",
-        "raw": "Wild @ Maple Leafs"
       }
     },
     "6f7b3ff9fdca301a6a480f96e08dc18eb7522169fa73bbd40c045c8ea40dddde": {
@@ -6295,7 +6268,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-12T16:46:44.041396+00:00"
+      "retry_after": "2026-12-12T17:10:48.609285+00:00"
     },
     "78c0bb56e3c170d919ee86d30432ac57e4c6bcda44b36820dc96d0f339a1236c": {
       "created_at": "2026-11-27T22:57:00.276010+00:00",
@@ -6355,7 +6328,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-12T16:46:44.041396+00:00"
+      "retry_after": "2026-12-12T17:10:48.609285+00:00"
     },
     "7a3b4e3ee4393a444b03b9a43e1c92c796f5f79ffebdd25452318c83620ed599": {
       "created_at": "2026-11-20T06:37:15.185505+00:00",
@@ -7036,7 +7009,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-12T16:46:44.041396+00:00"
+      "retry_after": "2026-12-12T17:10:48.609285+00:00"
     },
     "8526041da9ac37b73b7808e492030b5f8d5002706feec8ae740456edac1d7bae": {
       "created_at": "2026-11-25T20:11:17.849969+00:00",
@@ -7081,15 +7054,6 @@
         "clean_title": "Georgia State Race Championship Sunday",
         "description": "Coverage of Georgia State Race Championship Sunday.",
         "raw": "Georgia State Race Championship Sunday"
-      }
-    },
-    "85d176a35defc7b35cca846f251ce443ef3e2d3e7b9d2cb9b826dae1b75548e4": {
-      "created_at": "2026-11-12T16:41:29.270279+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Sabres vs Blackhawks",
-        "description": "Coverage of Sabres against Blackhawks.",
-        "raw": "Sabres @ Blackhawks"
       }
     },
     "86abfcaaa1504a80a0ceac9d97ba5f66b6b3fbf7cf57bf43755408f5939fe8d9": {
@@ -7186,7 +7150,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-12T16:46:44.041396+00:00"
+      "retry_after": "2026-12-12T17:10:48.609285+00:00"
     },
     "886a4ff67b2d3a6dc4cf3655975b632a27929b732bbc0598a938ba669b519a71": {
       "created_at": "2026-11-14T13:34:13.414028+00:00",
@@ -7444,7 +7408,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-12T16:46:44.041396+00:00"
+      "retry_after": "2026-12-12T17:10:48.609285+00:00"
     },
     "901564ae743dcc84cf0efcf5d25baae4013d9481761d2387deb734a87692513d": {
       "created_at": "2026-11-28T04:57:35.416748+00:00",
@@ -8629,7 +8593,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-12T16:46:44.041396+00:00"
+      "retry_after": "2026-12-12T17:10:48.609285+00:00"
     },
     "a8b8ae6cfcafd707055705e4b27298bc5a88a267f03820b9f967846b62fa35bd": {
       "created_at": "2026-11-21T14:16:53.197657+00:00",
@@ -8719,15 +8683,6 @@
         "clean_title": "New Orleans Saints @ Cincinnati Bengals, Tennessee Titans @ Jacksonville Jaguars, New York Giants @ Indianapolis Colts, New York Jets @ Miami Dolphins",
         "description": "Coverage of New Orleans Saints against Cincinnati Bengals, Tennessee Titans @ Jacksonville Jaguars, New York Giants @ Indianapolis Colts, New York Jets @ Miami Dolphins.",
         "raw": "NO @ CIN, TEN @ JAX, NYG @ IND, NYJ @ MIA"
-      }
-    },
-    "a9a87ec2435c757ca1920e5e2ea4b8bb4831aaae2895509c41d77cb49cdf1f75": {
-      "created_at": "2026-11-12T16:41:29.270259+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Riley vs. Coupe Press Conference",
-        "description": "Press conference covering Riley vs. Coupe.",
-        "raw": "Riley vs. Coupe: Press Conference"
       }
     },
     "a9bccccae19ee374176af4479735702d87fa18c064ed180375573b912c1cd971": {
@@ -9337,7 +9292,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-12T16:46:44.041396+00:00"
+      "retry_after": "2026-12-12T17:10:48.609285+00:00"
     },
     "b7351fdabf639f94c5655867595deb19dd8b6b940b747848eabbfd1f75ecec8d": {
       "created_at": "2026-12-05T11:11:10.402642+00:00",
@@ -10138,15 +10093,6 @@
         "clean_title": "Yeka Sub City vs Melka Nono",
         "description": "Coverage of Yeka Sub City against Melka Nono.",
         "raw": "Yeka vs. Melka Nono"
-      }
-    },
-    "c7c9514a6ed2b58ecfc64a17d88dc3c6a790e7f8e3f46ebe4f03e12150f01746": {
-      "created_at": "2026-11-12T16:41:29.270284+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "UConn vs Ohio State",
-        "description": "Coverage of UConn against Ohio State.",
-        "raw": "UConn @ Ohio State"
       }
     },
     "c7cec25c129cc58eca595d120a3a77beaa321e5532b03fa979d5a978c1aa1e26": {
