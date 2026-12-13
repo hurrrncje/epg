@@ -819,15 +819,6 @@
         "raw": "AEW Full Gear 2026 - Buy-In"
       }
     },
-    "1114f340a363c9fc49f140bec4320c991f504112f2504c6daf0f20d88e5d142c": {
-      "created_at": "2026-11-13T12:37:26.138303+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Commanders @ Giants",
-        "description": "Coverage of Commanders against Giants.",
-        "raw": "Commanders @ Giants"
-      }
-    },
     "119fe61a36ccf7ff53578b22e16980482fdc83f033bf552c344a2725aa31205d": {
       "created_at": "2026-11-25T10:30:02.497378+00:00",
       "kind": "live-title",
@@ -4180,7 +4171,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-13T12:46:47.549274+00:00"
+      "retry_after": "2026-12-13T13:17:20.881376+00:00"
     },
     "4cef3c6274b5da17912cb280f5d31845597f84515545a132f503041d633e9721": {
       "created_at": "2026-11-25T20:11:14.165417+00:00",
@@ -5793,15 +5784,6 @@
         "raw": "NRL 360: 2027 Draw"
       }
     },
-    "69cf0c22af94f0dbece0d9e86b43d428317e5444e3b979aa6697d9dba400cc24": {
-      "created_at": "2026-11-13T12:37:26.138307+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Commanders @ Giants",
-        "description": "Coverage of Commanders against Giants.",
-        "raw": "Commanders @ Giants (Spanish Broadcast)"
-      }
-    },
     "69fdb68e37b3da437b65bd70c6ad77753ad406dedc90d20d815efa08ea0ed9df": {
       "created_at": "2026-12-12T12:31:55.167913+00:00",
       "kind": "live-title",
@@ -5962,15 +5944,6 @@
         "clean_title": "MLTT Week 6: Atlanta Blazers vs Portland Paddlers",
         "description": "Coverage of MLTT Week 6: Atlanta Blazers against Portland Paddlers.",
         "raw": "MLTT - Week 6: Atlanta Blazers vs. Portland Paddlers"
-      }
-    },
-    "6d72ea5398b65561b523ec01aa4e929ade68ee9e067f2638217f4354b4380dd6": {
-      "created_at": "2026-11-13T12:37:26.138295+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Avalanche @ Senators",
-        "description": "Coverage of Avalanche against Senators.",
-        "raw": "Avalanche @ Senators"
       }
     },
     "6dc799530561ccc50dae344881048f4d5d762033f43e8bf727ae54077edf62c4": {
@@ -7548,15 +7521,6 @@
         "raw": "KS Kastrioti vs. Eagle FA"
       }
     },
-    "88bade1606c02b1c86888e793522828276dfca82f6ea628a99f0355787088868": {
-      "created_at": "2026-11-13T12:37:26.138292+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Arizona @ UCLA",
-        "description": "Coverage of Arizona against UCLA.",
-        "raw": "Arizona @ UCLA"
-      }
-    },
     "8a6c86937f3b3308265453f59a7b946943897605ce06d5a70956a868b82322ee": {
       "created_at": "2026-12-13T10:32:06.768730+00:00",
       "kind": "live-title",
@@ -7600,15 +7564,6 @@
         "clean_title": "Florida State vs Pittsburgh",
         "description": "Coverage of Florida State against Pittsburgh.",
         "raw": "Florida State @ Pittsburgh"
-      }
-    },
-    "8adddc7f6613544642d9ac02442aa243358c6f44efe11a5d22cffe1b9c8ce76e": {
-      "created_at": "2026-11-13T12:37:26.138273+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "AMA EnduroCross Idaho Falls",
-        "description": "Coverage of AMA EnduroCross Idaho Falls.",
-        "raw": "AMA EnduroCross Idaho Falls"
       }
     },
     "8adedc31a7f82bc3154d3dfcbfd5f0feed8b0e452e84c9ab69ad22ca251e622f": {
@@ -8601,15 +8556,6 @@
         "raw": "Dijon vs. Boulazac"
       }
     },
-    "9f85674dd7ab441469aad21aeb5fc20aafeb51d76a3b1b7ec48e838e6054482b": {
-      "created_at": "2026-11-13T12:37:26.138305+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Commanders @ Giants",
-        "description": "Coverage of Commanders against Giants.",
-        "raw": "Commanders @ Giants (Prime Vision with Next Gen Stats)"
-      }
-    },
     "9f920276dfddbc641421880405f4f2813a381e0b339fe0220ead4e2d47b9fd07": {
       "created_at": "2026-12-12T12:02:25.980815+00:00",
       "kind": "live-title",
@@ -9424,7 +9370,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-13T12:46:47.549274+00:00"
+      "retry_after": "2026-12-13T13:17:20.881376+00:00"
     },
     "b019e93c9d72e77812090851959916d45dfe3a797403fa4afe1dab38479f4acc": {
       "created_at": "2026-11-17T13:54:02.320907+00:00",
@@ -10414,15 +10360,6 @@
         "clean_title": "NPA Anchors vs Freeport FC",
         "description": "Coverage of NPA Anchors against Freeport FC.",
         "raw": "NPA Anchors vs. Freeport FC"
-      }
-    },
-    "c393e054d4cd0dc8551a0bca1fa17c81d93a90dcfa8b0805273830b5b5b0eef1": {
-      "created_at": "2026-11-13T12:37:26.138301+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Capitals @ Devils",
-        "description": "Coverage of Capitals against Devils.",
-        "raw": "Capitals @ Devils"
       }
     },
     "c3a509ef55a08d02c9b400a07fbb19c3b2d4a6866fc3f5fd50edbb9b8fac2bc6": {
@@ -11433,15 +11370,6 @@
         "raw": "Colts @ Texans (US., French, German, Japanese, Portuguese Game Commentary Available)"
       }
     },
-    "d38df2710958dbf7a7ccb1dc8f8d2a132dc15ff7b3e1b8f85999d0a2273f36a1": {
-      "created_at": "2026-11-13T12:37:26.138308+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Commanders @ Giants",
-        "description": "Coverage of Commanders against Giants.",
-        "raw": "Commanders @ Giants (US., French, German, Japanese, Portuguese Game Commentary Available)"
-      }
-    },
     "d394652c1def97a776cb769427d09cf4387d3537925bebb0d489cd814be708b3": {
       "created_at": "2026-12-05T11:10:47.095354+00:00",
       "kind": "live-title",
@@ -11737,15 +11665,6 @@
         "clean_title": "Zimbabwe U17 vs Eswatini U17",
         "description": "Coverage of Zimbabwe U17 against Eswatini U17.",
         "raw": "Zimbabwe U17 vs. Eswatini U17"
-      }
-    },
-    "dab2c5c71c79e8e5b47f01e3fe065f31e0b7867e8e6d0903ff4dbf50cad271b0": {
-      "created_at": "2026-11-13T12:37:26.138299+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Canadiens @ Bruins",
-        "description": "Coverage of Canadiens against Bruins.",
-        "raw": "Canadiens @ Bruins"
       }
     },
     "dafbefab8bbfa1c5e49bf80fb25f86d76ecc195563c97658b55e76bb8c4d4bfc": {
@@ -12988,15 +12907,6 @@
         "clean_title": "Volusia Sprint Cars",
         "description": "Coverage of Volusia Sprint Cars.",
         "raw": "Volusia Sprint Cars"
-      }
-    },
-    "f214eb4c6e6d37bdeda43405e843785c03bc7d58b9432c6570c6b1cd04261b3f": {
-      "created_at": "2026-11-13T12:37:26.138298+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Blues @ Mammoth",
-        "description": "Coverage of Blues against Mammoth.",
-        "raw": "Blues @ Mammoth"
       }
     },
     "f2394fbb5d04a06de1541a75579ae8ff13150ccc83213bc3d03d99fc0e82ed09": {
