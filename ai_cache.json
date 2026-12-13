@@ -514,10 +514,13 @@
       }
     },
     "0b3d5b75964534224651d3e5f3370933e495445ea833dace1727baf35b3c8572": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-13T12:31:45.691741+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-13T12:17:03.801535+00:00"
+      "result": {
+        "clean_title": "Inter vs Torino",
+        "description": "Coverage of Inter against Torino.",
+        "raw": "Inter vs. Torino"
+      }
     },
     "0b5e18c3d64abe01e87b3379cc851eb060bc06ae657428ad1ddaa9315635e9b3": {
       "created_at": "2026-11-23T11:32:45.981943+00:00",
@@ -3175,10 +3178,13 @@
       }
     },
     "38c4314b8c29c3e98b98eac16297d451fc2e710fdab88c38f4d16fc1aa607a3d": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-13T12:31:45.691761+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-13T12:17:03.801535+00:00"
+      "result": {
+        "clean_title": "JU Kintélé vs Red Stars",
+        "description": "Coverage of JU Kintélé against Red Stars.",
+        "raw": "JU Kintélé vs. Red Stars"
+      }
     },
     "39228f3e527fab38fd161fd5ca65440e03ca67ae958405e80056758fe3abd3ed": {
       "created_at": "2026-11-19T15:38:08.734991+00:00",
@@ -3496,10 +3502,13 @@
       }
     },
     "3ed8fd1bfe53864605beab575d9e5e77e07b69587cf79a97a4e4905a8609439e": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-13T12:31:45.691759+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-13T12:17:03.801535+00:00"
+      "result": {
+        "clean_title": "Inyemera WFC vs Muhazi United WFC",
+        "description": "Coverage of Inyemera WFC against Muhazi United WFC.",
+        "raw": "Inyemera WFC vs. Muhazi United WFC"
+      }
     },
     "3f3551a8e821cf44caa03bce79f2629f2d598ea9722248cbb7b98dc63d8d1806": {
       "created_at": "2026-12-12T14:02:21.869757+00:00",
@@ -4171,7 +4180,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-13T12:17:04.219173+00:00"
+      "retry_after": "2026-12-13T12:46:47.549274+00:00"
     },
     "4cef3c6274b5da17912cb280f5d31845597f84515545a132f503041d633e9721": {
       "created_at": "2026-11-25T20:11:14.165417+00:00",
@@ -4741,10 +4750,13 @@
       }
     },
     "553a6f1fa9f89d12936930a1bcf21db2f4961e6f9cdcdeafa84f31063af42796": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-13T12:31:45.691768+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-13T12:17:03.801535+00:00"
+      "result": {
+        "clean_title": "LMPS FC vs Manonyane FC",
+        "description": "Coverage of LMPS FC against Manonyane FC.",
+        "raw": "LMPS FC vs. Manonyane FC"
+      }
     },
     "556a46d913726fe15493b92f8dd11f43e6413e5b38e3a10e4cb4c406774b13a4": {
       "created_at": "2026-11-15T14:26:17.445698+00:00",
@@ -5278,10 +5290,13 @@
       }
     },
     "6029421182b09f592d9125d826b176bcb729d951f05eca6a8224d594ed5ee309": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-13T12:31:45.691773+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-13T12:17:03.801535+00:00"
+      "result": {
+        "clean_title": "Le Messager vs Olympic Star",
+        "description": "Coverage of Le Messager against Olympic Star.",
+        "raw": "Le Messager vs. Olympic Star"
+      }
     },
     "604d394e3ce31ce2f67294ea01abb159a6b06128a9d5732dc015dea546b6b878": {
       "created_at": "2026-11-22T05:36:53.443944+00:00",
@@ -5833,10 +5848,13 @@
       }
     },
     "6b866f768f6129a698f496a49c496890bf95b125839a9f7b309240bed9d5fb9b": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-13T12:31:45.691766+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-13T12:17:03.801535+00:00"
+      "result": {
+        "clean_title": "KF Vllaznia vs KF Egnatia",
+        "description": "Coverage of KF Vllaznia against KF Egnatia.",
+        "raw": "KF Vllaznia vs. KF Egnatia"
+      }
     },
     "6b9f4426fb45d31df63abb6ac41d4e49ab545c438f26d698eec6fef72289e3dd": {
       "created_at": "2026-11-27T22:57:00.275996+00:00",
@@ -8134,10 +8152,13 @@
       }
     },
     "96322b6a9c637e0e77a9f1986ea1b898424fd9698091973815e332cc50af00b2": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-13T12:31:45.691763+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-13T12:17:03.801535+00:00"
+      "result": {
+        "clean_title": "Joventut vs Obradoiro",
+        "description": "Coverage of Joventut against Obradoiro.",
+        "raw": "Joventut vs. Obradoiro"
+      }
     },
     "966252217eaa3bef21fccc9c4b2f2d8517bb860cbcd3447c4cd513b5d8ced7f6": {
       "created_at": "2026-12-05T11:10:47.095347+00:00",
@@ -9403,7 +9424,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-13T12:17:04.219173+00:00"
+      "retry_after": "2026-12-13T12:46:47.549274+00:00"
     },
     "b019e93c9d72e77812090851959916d45dfe3a797403fa4afe1dab38479f4acc": {
       "created_at": "2026-11-17T13:54:02.320907+00:00",
@@ -9568,10 +9589,13 @@
       }
     },
     "b2b8e85894de1eb96164ec4067115f64abc50a8a0f4b505e26a2698e3de1d6fc": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-13T12:31:45.691771+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-13T12:17:03.801535+00:00"
+      "result": {
+        "clean_title": "Lazio vs Roma",
+        "description": "Coverage of Lazio against Roma.",
+        "raw": "Lazio vs. Roma"
+      }
     },
     "b2fed70bc182fc2ba6b18bb074587739e85776aa2f645322d44c297fc608bf4a": {
       "created_at": "2026-11-18T18:30:03.534437+00:00",
@@ -11167,10 +11191,13 @@
       }
     },
     "d0305f1328b8eef0161f84c7b302ea0e4776d8bd295c9bb9a16fe23b6c41348c": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-13T12:31:45.691770+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-13T12:17:03.801535+00:00"
+      "result": {
+        "clean_title": "LU FC vs Lioli FC",
+        "description": "Coverage of LU FC against Lioli FC.",
+        "raw": "LU FC vs. Lioli FC"
+      }
     },
     "d03a1ee2ad6439a7bf5e536c43e19b78a78a8d3a1acc43b477312cbdf92051eb": {
       "created_at": "2026-11-22T05:36:34.912628+00:00",
@@ -12352,10 +12379,13 @@
       }
     },
     "e66db09d30fbf6574f46b856612c6935964e44bc07833519c670f3de027e7e7a": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-13T12:31:45.691765+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-13T12:17:03.801535+00:00"
+      "result": {
+        "clean_title": "Jwaya SC vs Beirut FA",
+        "description": "Coverage of Jwaya SC against Beirut FA.",
+        "raw": "Jwaya SC vs. Beirut FA"
+      }
     },
     "e67ff27c97b92549d51289c3c7162bcb64d457c71f971dc5ab050ba2e17300d7": {
       "created_at": "2026-11-15T05:33:11.434121+00:00",
