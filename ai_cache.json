@@ -2259,15 +2259,6 @@
         "raw": "Islanders @ Red Wings"
       }
     },
-    "2974e0ab8a41409e98e295da093b3e86a5177ee3d88f5c2c412495675dac774d": {
-      "created_at": "2026-11-13T16:33:13.684172+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "World Final Championship 2026 - Day 1",
-        "description": "Coverage of World Final Championship 2026 - Day 1.",
-        "raw": "World Final Championship 2026 - Day 1"
-      }
-    },
     "297791ce6d7a76b58c6a8f8a08cee94d334e30befe26b894e2c9bea1ef414642": {
       "created_at": "2026-11-20T05:40:59.837970+00:00",
       "kind": "live-title",
@@ -2644,15 +2635,6 @@
         "clean_title": "Ottawa Senators vs Carolina Hurricanes",
         "description": "Coverage of Ottawa Senators against Carolina Hurricanes.",
         "raw": "Senators @ Hurricanes"
-      }
-    },
-    "2f00a5a8e058502fbe9eeea5251acb6cc6d97db3dff676f9aa54c2b7f399479d": {
-      "created_at": "2026-11-13T16:33:13.684170+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Wellington Phoenix Reserves vs Auckland City FC",
-        "description": "Coverage of Wellington Phoenix Reserves against Auckland City FC.",
-        "raw": "Wellington Phoenix Reserves vs. Auckland City FC"
       }
     },
     "2f7efdf633425299209b107c722d2b73d3348e40165bdaef5ecbbdbd3039715d": {
@@ -4078,10 +4060,13 @@
       }
     },
     "4ce9bfe15073c6b14ee98a0314efe417188e4ee42d433da8fc9d3be3f1f51e42": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-13T17:02:05.611603+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-13T16:47:07.403395+00:00"
+      "result": {
+        "clean_title": "Women's Volleyball Championship Regional Final: Wisconsin vs. Kentucky",
+        "description": "Coverage of Women's Volleyball Championship Regional Final: Wisconsin against Kentucky.",
+        "raw": "Women's Volleyball Championship - Regional Final: Wisconsin vs. Kentucky"
+      }
     },
     "4cef3c6274b5da17912cb280f5d31845597f84515545a132f503041d633e9721": {
       "created_at": "2026-11-25T20:11:14.165417+00:00",
@@ -9151,10 +9136,13 @@
       }
     },
     "b00639bc763db64880579188ec60813c52f40bc9d2df0e248ea34c43489674bd": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-13T17:02:05.611584+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-13T16:47:07.403395+00:00"
+      "result": {
+        "clean_title": "Women's Volleyball Championship Regional Final: Penn State vs. Nebraska",
+        "description": "Coverage of Women's Volleyball Championship Regional Final: Penn State against Nebraska.",
+        "raw": "Women's Volleyball Championship - Regional Final: Penn State vs. Nebraska"
+      }
     },
     "b019e93c9d72e77812090851959916d45dfe3a797403fa4afe1dab38479f4acc": {
       "created_at": "2026-11-17T13:54:02.320907+00:00",
@@ -11503,15 +11491,6 @@
         "clean_title": "Lijabatho FC vs. Machokha FC",
         "description": "Coverage of Lijabatho FC against Machokha FC.",
         "raw": "Lijabatho FC vs. Machokha FC"
-      }
-    },
-    "dd8e5cfac5e6e83a046ec39febe3d743996f6af5f764f6fa7fd0ead6c5a6cc98": {
-      "created_at": "2026-11-13T16:33:13.684153+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Venezuela U23 vs Puerto Rico U23",
-        "description": "Coverage of Venezuela U23 against Puerto Rico U23.",
-        "raw": "Venezuela U23 vs. Puerto Rico U23"
       }
     },
     "dda4cceddd4afcc751093137822128aff2c1c5c16916826ba9ac309fbb2643d2": {
