@@ -3663,12 +3663,6 @@
         "raw": "Islanders @ Kings"
       }
     },
-    "4620ac0b12d1993efd20a1d1c237064bb9929466b2fbe3ffa809ce4003001ffc": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-12-12T23:31:47.887472+00:00"
-    },
     "46f814787e3982de9aec81a988996e7ebcf3d6414fcd58eac5dbf7618ec6ff16": {
       "created_at": "2026-11-29T12:34:12.637833+00:00",
       "kind": "live-title",
@@ -3704,12 +3698,6 @@
         "description": "Coverage of Stanford against Virginia Tech.",
         "raw": "Stanford @ Virginia Tech"
       }
-    },
-    "4845cf387873d59b13b8f0a85ed97e0843fa9c25e05b49da61975ccd919649a1": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-12-12T23:31:47.887472+00:00"
     },
     "48832c2a4fe5b33132f01744d5e114664506b73f109eca94f1154c041df55c99": {
       "created_at": "2026-11-21T15:25:41.697013+00:00",
@@ -4547,12 +4535,6 @@
         "description": "Coverage of Kidderminster against FC Halifax Town.",
         "raw": "Kidderminster vs. FC Halifax Town"
       }
-    },
-    "56ddf8ffd055a558db3bf97ffc09c4011d9f7c445c73c58f345cbdc0969cc639": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-12-12T23:31:47.887472+00:00"
     },
     "56f2887c84885074401c0e8c97799bdb5c60e2bdaaafc90bd7be8f19db9f4c2d": {
       "created_at": "2026-11-23T11:32:45.981936+00:00",
@@ -6264,12 +6246,6 @@
         "raw": "Yeka vs. Sululta"
       }
     },
-    "788d99af5b3924dabef4d8e50b37944289af04e66f5edfb0fb24d648aaf35c31": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-12-12T23:31:47.887472+00:00"
-    },
     "78c0bb56e3c170d919ee86d30432ac57e4c6bcda44b36820dc96d0f339a1236c": {
       "created_at": "2026-11-27T22:57:00.276010+00:00",
       "kind": "live-title",
@@ -6323,12 +6299,6 @@
         "description": "Coverage of The Run Home with Scope and Fletch.",
         "raw": "The Run Home with Scope and Fletch"
       }
-    },
-    "7a1349fa2fa72fd5dffa6a5e372852bf5a5b9d9b43deec890876ec5ec6e32a5d": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-12-12T23:31:47.887472+00:00"
     },
     "7a3b4e3ee4393a444b03b9a43e1c92c796f5f79ffebdd25452318c83620ed599": {
       "created_at": "2026-11-20T06:37:15.185505+00:00",
@@ -7005,12 +6975,6 @@
         "raw": "Breogán vs. Real Madrid"
       }
     },
-    "8524d30431de6136c70d340c12f53691ed03ade0f089ec1317e9139633a15899": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-12-12T23:31:47.887472+00:00"
-    },
     "8526041da9ac37b73b7808e492030b5f8d5002706feec8ae740456edac1d7bae": {
       "created_at": "2026-11-25T20:11:17.849969+00:00",
       "kind": "live-title",
@@ -7145,12 +7109,6 @@
         "description": "Coverage of Blues against Penguins.",
         "raw": "Blues @ Penguins"
       }
-    },
-    "880d91d77582c6c9e605d435f19e88f56883ad900f9d24316c9930e5615d2cec": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-12-12T23:31:47.887472+00:00"
     },
     "886a4ff67b2d3a6dc4cf3655975b632a27929b732bbc0598a938ba669b519a71": {
       "created_at": "2026-11-14T13:34:13.414028+00:00",
@@ -7403,12 +7361,6 @@
         "description": "Coverage of TENN against TAMU, BAY vs. BYU, MISS vs. OU, UW vs. MSU.",
         "raw": "TENN @ TAMU, BAY @ BYU, MISS @ OU, UW @ MSU"
       }
-    },
-    "8f7e52adba365b6e3174dd69a40e777ee1abf6ea84167f0d20d9bff0b6d57a45": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-12-12T23:31:47.887472+00:00"
     },
     "901564ae743dcc84cf0efcf5d25baae4013d9481761d2387deb734a87692513d": {
       "created_at": "2026-11-28T04:57:35.416748+00:00",
@@ -8589,12 +8541,6 @@
         "raw": "Houston @ Colorado"
       }
     },
-    "a808eb70886a11997c90bc71434a780148bf0cb36ad0511ddf4dc59ac8db7c26": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-12-12T23:31:47.887472+00:00"
-    },
     "a8b8ae6cfcafd707055705e4b27298bc5a88a267f03820b9f967846b62fa35bd": {
       "created_at": "2026-11-21T14:16:53.197657+00:00",
       "kind": "live-title",
@@ -9287,12 +9233,6 @@
         "description": "Coverage of Ole Miss against Oklahoma.",
         "raw": "Ole Miss @ Oklahoma"
       }
-    },
-    "b6ede8a1d4f0bb04348a4dfae4b5348c858723bbb5e898112e25a80c049131b6": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-12-12T23:31:47.887472+00:00"
     },
     "b7351fdabf639f94c5655867595deb19dd8b6b940b747848eabbfd1f75ecec8d": {
       "created_at": "2026-12-05T11:11:10.402642+00:00",
@@ -13057,8 +12997,6 @@
       }
     }
   },
-  "provider_cooldowns": {
-    "gemini": "2026-12-12T23:31:47.887472+00:00"
-  },
+  "provider_cooldowns": {},
   "version": 1
 }
