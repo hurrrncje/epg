@@ -2746,10 +2746,13 @@
       }
     },
     "36db1a188c53acb1859f965da4b4214179e99bfa4c7a7e3c02330f78e32d8da9": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-14T15:02:46.049099+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-14T14:46:55.892714+00:00"
+      "result": {
+        "clean_title": "Mauritius U16 vs Madagascar U16",
+        "description": "Coverage of Mauritius U16 against Madagascar U16.",
+        "raw": "Mauritius U16 vs. Madagascar U16"
+      }
     },
     "36eb3f896f12933465928ab87611b9523c0444e79752234ca78d7895c2efd556": {
       "created_at": "2026-11-28T21:53:41.113198+00:00",
@@ -4021,10 +4024,13 @@
       }
     },
     "516d01e47e078aacc902d69600b453cee4dad4999e6b151043816e48e757c5a4": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-14T15:02:46.049095+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-14T14:46:55.892714+00:00"
+      "result": {
+        "clean_title": "Madagascar U16 vs Mayotte U16",
+        "description": "Coverage of Madagascar U16 against Mayotte U16.",
+        "raw": "Madagascar U16 vs. Mayotte U16"
+      }
     },
     "51a3b666bef996f144d3023aef71a66db85247672e91939ef37d5e601892c381": {
       "created_at": "2026-12-04T19:54:49.678424+00:00",
@@ -5179,10 +5185,13 @@
       }
     },
     "6ae8b10957087df87be99e4640cf35cb16f665974c4974568e9a5ae6f71435df": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-14T15:02:47.707308+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-14T14:46:56.349665+00:00"
+      "result": {
+        "clean_title": "Steelers vs. Jaguars",
+        "description": "Coverage of Steelers against Jaguars.",
+        "raw": "Steelers @ Jaguars"
+      }
     },
     "6b3236203af98a2b5ea84ab414ef854c1d25436933dff7c756918c3c221cecef": {
       "created_at": "2026-11-28T21:53:11.747243+00:00",
@@ -6427,10 +6436,13 @@
       }
     },
     "81c1251814db5644e37820b1e190798dcee09eae8766a68d28b944f0cc9174e9": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-14T15:02:46.049105+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-14T14:46:55.892714+00:00"
+      "result": {
+        "clean_title": "Sabres vs Senators",
+        "description": "Coverage of Sabres against Senators.",
+        "raw": "Sabres @ Senators"
+      }
     },
     "8218d7d01b8f46e8c786d1fdead4afdc07bea2580b202d3ebba09d7321213284": {
       "created_at": "2026-11-27T22:56:46.958888+00:00",
@@ -6496,10 +6508,13 @@
       }
     },
     "82df2d9347e3bb95c09b924a5bb9a1563a2d114a55b9612229f42b46dfc40e11": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-14T15:02:46.049097+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-14T14:46:55.892714+00:00"
+      "result": {
+        "clean_title": "Mammoth vs Avalanche",
+        "description": "Coverage of Mammoth against Avalanche.",
+        "raw": "Mammoth @ Avalanche"
+      }
     },
     "82fe1d2e7867b3844402f6e9317afd2fcbaf3fd3085a52d4d6fb6206f989850e": {
       "created_at": "2026-11-24T16:23:55.945450+00:00",
@@ -8986,10 +9001,13 @@
       }
     },
     "b962569c6bb9d433ae736db789e3de33a11e8e1a210be4f86578dec24d3f564f": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-14T15:02:46.049091+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-14T14:46:55.892714+00:00"
+      "result": {
+        "clean_title": "Leverkusen vs Köln",
+        "description": "Coverage of Leverkusen against Köln.",
+        "raw": "Leverkusen vs. Köln"
+      }
     },
     "b981a78102597cb2bfc1761db1394ff6b8ad356bfc3351904999db873c07a1ac": {
       "created_at": "2026-11-20T10:37:33.605036+00:00",
@@ -9982,10 +10000,13 @@
       }
     },
     "cd8bfda081119e6439af69aee2f2d02c6a6801727bab9bdd3aa0b4eaea39d610": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-14T15:02:46.049108+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-14T14:46:55.892714+00:00"
+      "result": {
+        "clean_title": "Seychelles U16 vs Mayotte U16",
+        "description": "Coverage of Seychelles U16 against Mayotte U16.",
+        "raw": "Seychelles U16 vs. Mayotte U16"
+      }
     },
     "cde5b6581a93b7bcb196abf085973bd40acc48abd800a8685324349537950955": {
       "created_at": "2026-11-23T11:32:25.825759+00:00",
@@ -10825,10 +10846,13 @@
       }
     },
     "df221236055369170724fa577a45eaa57905651d687946dd2917e038302d6a31": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-14T15:02:46.049106+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-14T14:46:55.892714+00:00"
+      "result": {
+        "clean_title": "Seychelles U16 vs Comoros U16",
+        "description": "Coverage of Seychelles U16 against Comoros U16.",
+        "raw": "Seychelles U16 vs. Comoros U16"
+      }
     },
     "df27ca34e7ee63ab8834e6d2783345e8a1d835433a8ee4fccacf38b598c3a71b": {
       "created_at": "2026-12-12T12:02:17.029614+00:00",
@@ -10876,10 +10900,13 @@
       }
     },
     "dfbe3a43d4d09bd861ee66dfe717087bad75ff61f934eaabae72ba60233d1dd3": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-14T15:02:46.049101+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-14T14:46:55.892714+00:00"
+      "result": {
+        "clean_title": "Panthers vs Flyers",
+        "description": "Coverage of Panthers against Flyers.",
+        "raw": "Panthers @ Flyers"
+      }
     },
     "dfe544f6818f260d15c08a167f7fca5248c10b3580dad17a8a02d4a1917d53cb": {
       "created_at": "2026-12-12T12:02:21.178276+00:00",
@@ -11413,16 +11440,22 @@
       }
     },
     "ea60329acdfd599be3bf637a6fcbaa1b7a70900007691910833e02ab5a7f7386": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-14T15:02:46.049075+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-14T14:46:55.892714+00:00"
+      "result": {
+        "clean_title": "Juventus vs Monza",
+        "description": "Coverage of Juventus against Monza.",
+        "raw": "Juventus vs. Monza"
+      }
     },
     "ea93d022915018330ee73cc591800732f6dd281ace89d5ce548ab779128d5fe7": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-14T15:02:46.049103+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-14T14:46:55.892714+00:00"
+      "result": {
+        "clean_title": "RCA vs Bubali",
+        "description": "Coverage of RCA against Bubali.",
+        "raw": "RCA v Bubali"
+      }
     },
     "eaff35448149fe136d239f35c2c031cc0c0587bc5cb9677b8ee740db5f93276b": {
       "created_at": "2026-11-18T05:43:14.839862+00:00",
@@ -11794,10 +11827,13 @@
       }
     },
     "f28513df103dd337d840bc4b2718c962d06721b22fc0902f677d4b8432c82f9d": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-14T15:02:47.707325+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-14T14:46:56.349665+00:00"
+      "result": {
+        "clean_title": "Steelers vs. Jaguars",
+        "description": "Coverage of Steelers against Jaguars.",
+        "raw": "Steelers @ Jaguars (Spanish Broadcast)"
+      }
     },
     "f287b1dc48b114cba32f7ffc97b6522a22303ca63fa5231291269af5a9cfd114": {
       "created_at": "2026-11-27T22:56:52.123825+00:00",
@@ -12331,10 +12367,13 @@
       }
     },
     "fc17500056d260fa0db24813495e8c2df9a7ba7d5d349167e07fbed05f507ebc": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-14T15:02:47.707328+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-14T14:46:56.349665+00:00"
+      "result": {
+        "clean_title": "Tripoli SC vs. Nejmeh SC",
+        "description": "Coverage of Tripoli SC against Nejmeh SC.",
+        "raw": "Tripoli SC vs. Nejmeh SC"
+      }
     },
     "fc3701709ca44da9c95241cd85c8a3f0d166da74d76cb93cd0529f963be4462b": {
       "created_at": "2026-11-19T08:10:30.315672+00:00",
