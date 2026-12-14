@@ -1386,6 +1386,15 @@
         "raw": "Juvenes Dogana vs. San Marino Academy U22"
       }
     },
+    "1d5f1ccdbad3ac2de7588bf608a47f25ed3d9f2462e975bbee845254f52b2d4d": {
+      "created_at": "2026-12-14T05:01:46.452607+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Bills vs Packers",
+        "description": "Coverage of Bills against Packers.",
+        "raw": "Bills @ Packers (U.S., French, German, Japanese, Portuguese Game Commentary Available)"
+      }
+    },
     "1d718e73117c147911f857362d78a9b98ffe05d420771bcbbd72b2d92bdd5bdc": {
       "created_at": "2026-12-05T11:11:10.402628+00:00",
       "kind": "live-title",
@@ -6732,6 +6741,15 @@
         "raw": "Inter Willemstad vs. Santa Rosa"
       }
     },
+    "7eb17157bc62bf950ea3173eb453d05cc2c445571ea648bf4c20eb92254f05c0": {
+      "created_at": "2026-12-14T05:01:46.452603+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Bills vs Packers",
+        "description": "Coverage of Bills against Packers.",
+        "raw": "Bills @ Packers"
+      }
+    },
     "7ecb92514f68c695108d796e2e1842729844b2f62f7006306ffc9cfd99d30583": {
       "created_at": "2026-11-22T01:52:08.694338+00:00",
       "kind": "live-title",
@@ -7279,6 +7297,15 @@
         "clean_title": "Blues vs Penguins",
         "description": "Coverage of Blues against Penguins.",
         "raw": "Blues @ Penguins"
+      }
+    },
+    "87f2de04cafca31122ca23549b43771591467a671761030bed2fa4968d62724b": {
+      "created_at": "2026-12-14T05:01:46.452609+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Lightning vs Blues",
+        "description": "Coverage of Lightning against Blues.",
+        "raw": "Lightning @ Blues"
       }
     },
     "886a4ff67b2d3a6dc4cf3655975b632a27929b732bbc0598a938ba669b519a71": {
@@ -8152,6 +8179,15 @@
         "clean_title": "FC Dinamo vs FK Partizani",
         "description": "Coverage of FC Dinamo against FK Partizani.",
         "raw": "FC Dinamo vs. FK Partizani"
+      }
+    },
+    "9ced696e4065eb274f99db644aa2cb9ce1f191ca5a4af780b1a8c842a104ea51": {
+      "created_at": "2026-12-14T05:01:46.452606+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Bills vs Packers",
+        "description": "Coverage of Bills against Packers.",
+        "raw": "Bills @ Packers (Spanish Broadcast)"
       }
     },
     "9d175173bca0c555acbbd4635e7b390bc19549621e87b1f2af704aef5ee7a887": {
@@ -9070,6 +9106,15 @@
         "clean_title": "Gulf United vs Al Bataeh",
         "description": "Coverage of Gulf United against Al Bataeh.",
         "raw": "Gulf United vs. Al Bataeh"
+      }
+    },
+    "aff96cdf957093e1b554065aafa6ba48558977f0b2d84d8456fc722c40f4fce1": {
+      "created_at": "2026-12-14T05:01:46.452611+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "UFC Fight Night (Special Feed)",
+        "description": "Coverage of UFC Fight Night (Special Feed).",
+        "raw": "UFC Fight Nigh - Special Feed"
       }
     },
     "affe2374efc59b33eed8f0b65e29b38a778eee0f4bfec8255abdb6daf3432869": {
@@ -11250,6 +11295,15 @@
         "raw": "Rayon Sports WFC vs. APR WFC"
       }
     },
+    "d99a411996ccb226ed9677544bf5e894d11d60ef9dc89f1605938ab1a7e29cdb": {
+      "created_at": "2026-12-14T05:01:46.452610+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "UCLA vs Washington",
+        "description": "Coverage of UCLA against Washington.",
+        "raw": "UCLA @ Washington"
+      }
+    },
     "d9e68943805b3584fd62e0cdba48da78ee7b168bf88bb4bae2fb3bc6084cb17c": {
       "created_at": "2026-11-24T16:23:58.593217+00:00",
       "kind": "live-title",
@@ -11446,6 +11500,15 @@
         "clean_title": "Rovers FC vs. Real Maldive FC",
         "description": "Coverage of Rovers FC against Real Maldive FC.",
         "raw": "Rovers FC vs. Real Maldive FC"
+      }
+    },
+    "de418d8746b22bf4a384104ff9cdf7c0e08a5e1be1d8cd9ab16e4c21fbe36244": {
+      "created_at": "2026-12-14T05:01:46.452586+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "AEW Saturday Tailgate Brawl",
+        "description": "Coverage of AEW Saturday Tailgate Brawl.",
+        "raw": "AEW Saturday Tailgate Brawl"
       }
     },
     "de5c3ee3abad7f9ec6153806d93b9406461032c405bfcabcf0f2746a7227fdf8": {
@@ -13231,6 +13294,8 @@
       }
     }
   },
-  "provider_cooldowns": {},
+  "provider_cooldowns": {
+    "gemini": "2026-12-14T11:01:44.820446+00:00"
+  },
   "version": 1
 }
