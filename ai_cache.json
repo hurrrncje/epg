@@ -378,15 +378,6 @@
         "raw": "BKFC Fight Night Richardson v Oxendine"
       }
     },
-    "083aaad78d077c9f78034b0e36452769154830a03d40691c95b2b770e6ac56a1": {
-      "created_at": "2026-11-14T05:29:37.608179+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Houston vs. Colorado",
-        "description": "Coverage of Houston against Colorado.",
-        "raw": "Houston @ Colorado"
-      }
-    },
     "087fc800f09f181d3165dbb6e8a50fd7ecec4a10c2e2710a903a1200701eae4b": {
       "created_at": "2026-11-14T14:26:04.754150+00:00",
       "kind": "live-title",
@@ -1899,15 +1890,6 @@
         "raw": "Chorale Roanne vs. Limoges"
       }
     },
-    "251709f0aec90a1ea53840a9e4dc8e19b36101d11944adcb5881fe3c749d9f63": {
-      "created_at": "2026-11-14T05:29:37.608182+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Illinois vs. UCLA",
-        "description": "Coverage of Illinois against UCLA.",
-        "raw": "Illinois @ UCLA"
-      }
-    },
     "2552394a0266e38e9a08ef0add89cb270df03217850b9fe82cee7b8231e5b266": {
       "created_at": "2026-11-21T14:17:17.573057+00:00",
       "kind": "live-title",
@@ -2320,15 +2302,6 @@
         "clean_title": "VT vs MIM, AZN vs KSU, UGA vs SC, UK vs MIZ",
         "description": "Coverage of VT against MIM, AZN vs KSU, UGA vs SC, UK vs MIZ.",
         "raw": "VT @ MIM, AZN @ KSU, UGA @ SC, UK @ MIZ"
-      }
-    },
-    "2a7adc846a983c8f320da70a9c0dd201c6195f86c9688f620e5c3d7fcfb0b977": {
-      "created_at": "2026-11-14T05:29:37.608184+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Japan U23 vs. Chinese Taipei U23",
-        "description": "Coverage of Japan U23 against Chinese Taipei U23.",
-        "raw": "Japan U23 vs. Chinese Taipei U23"
       }
     },
     "2af299d8e92c558a485ea11a13f30f90a6f3d525fd47492bc10b57d4f038be01": {
@@ -3213,15 +3186,6 @@
         "raw": "Charleston Classic: Oklahoma State vs. Minnesota"
       }
     },
-    "3ca098cf61555d0860d044dc7783b63e8d2fb8b4e61c86ccd71ea5ba8060ad95": {
-      "created_at": "2026-11-14T05:29:37.608188+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Princeton Revolution vs. Carolina Gold Rush",
-        "description": "Coverage of Princeton Revolution against Carolina Gold Rush.",
-        "raw": "MLTT - Week 5: Princeton Revolution vs. Carolina Gold Rush"
-      }
-    },
     "3ca54ff21eb987af0d6eb33ef4e3a73e6592b6672bf96f480a151ddc21d00f55": {
       "created_at": "2026-11-14T14:26:04.754140+00:00",
       "kind": "live-title",
@@ -3373,15 +3337,6 @@
         "clean_title": "Dolphins vs. Colts",
         "description": "Coverage of Dolphins against Colts.",
         "raw": "Dolphins @ Colts"
-      }
-    },
-    "3f8c459b28264b2c85b1bd4d420c06476368b3791ecb5dde28d30b808904a46c": {
-      "created_at": "2026-11-14T05:29:37.608192+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Northern Iowa vs. Michigan State",
-        "description": "Coverage of Northern Iowa against Michigan State.",
-        "raw": "Northern Iowa @ Michigan State"
       }
     },
     "3fb678e00839781285ea81fb777cd4ba608b9ed84de5b68c2a1f5178dc7aef57": {
@@ -5670,15 +5625,6 @@
         "raw": "Michigan @ Rutgers"
       }
     },
-    "6bcd7828a51181b840ef63b7a1bc13f9001045dc023fe5c984d42b42a1d89870": {
-      "created_at": "2026-11-14T05:29:37.608196+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Peterson vs. Hernandez",
-        "description": "Coverage of Peterson against Hernandez.",
-        "raw": "Peterson vs. Hernandez"
-      }
-    },
     "6bee3ddd37bbca2cdd7cc7f067aa3d8087fe8dc09298bf368110093b7f996f7e": {
       "created_at": "2026-11-20T12:38:45.034136+00:00",
       "kind": "live-title",
@@ -6532,15 +6478,6 @@
         "clean_title": "Burayu vs. Menge",
         "description": "Coverage of Burayu against Menge.",
         "raw": "Burayu vs. Menge"
-      }
-    },
-    "7aaff56b24f7e2d8be85765da9c969cdd758302a962a051f72b1e6bc6b86ab0e": {
-      "created_at": "2026-11-14T05:29:37.608160+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Mississippi State vs. Xavier",
-        "description": "Coverage of Mississippi State against Xavier.",
-        "raw": "Greenbrier Tip-Off: Mississippi State vs. Xavier"
       }
     },
     "7b249c9a384f9a722229a73d45bc8f2057aebe7249d26131f38fe1a76a911943": {
@@ -7495,15 +7432,6 @@
         "clean_title": "Colts vs Texans",
         "description": "Coverage of Colts against Texans.",
         "raw": "Colts @ Texans (Spanish Broadcast)"
-      }
-    },
-    "8d4be924a88ccf252a50396050a09c897fa7ae57ddd23f5a1d5e9ac0f84c18c2": {
-      "created_at": "2026-11-14T05:29:37.608190+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "NARA Nationals at Southern Illinois",
-        "description": "Coverage of NARA Nationals at Southern Illinois.",
-        "raw": "NARA Nationals Southern Illinois"
       }
     },
     "8d5044f3d3b4d54149696cee18e3d67ef8327cf80b0138f52fc85064cb1f890d": {
@@ -8917,15 +8845,6 @@
         "clean_title": "Kabayel vs Hysa",
         "description": "Coverage of Kabayel against Hysa.",
         "raw": "Kabayel v Hysa"
-      }
-    },
-    "abdc25837cf0de4416521bf68ef8c4daabf394718478e853eaafe252b55c20c8": {
-      "created_at": "2026-11-14T05:29:37.608194+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Peterson vs. Hernandez",
-        "description": "Coverage of Peterson against Hernandez.",
-        "raw": "Peterson v Hernandez"
       }
     },
     "abdcdebc7c8fe51ac8c492167a40ab976f3d0c72c8704ea1bec59a28eaade4fa": {
@@ -12402,15 +12321,6 @@
         "raw": "Oakland @ Purdue"
       }
     },
-    "ef1ab0c66b6b768cf1bab6153b1f0b42f3ef8d9519e48141c19c2c31c5579a7a": {
-      "created_at": "2026-11-14T05:29:37.608186+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Le Castellet Race 1",
-        "description": "Coverage of Le Castellet Race 1.",
-        "raw": "Le Castellet: Race 1"
-      }
-    },
     "efb0748a492fa2a999d6cc501a9c377076d362191de8480edb8894e444c2637f": {
       "created_at": "2026-11-28T14:31:23.786717+00:00",
       "kind": "live-title",
@@ -13237,6 +13147,15 @@
         "clean_title": "Snowbird Outlaw Nationals – Bradenton",
         "description": "Coverage of Snowbird Outlaw Nationals – Bradenton.",
         "raw": "Snowbird Outlaw Nationals Brandenton"
+      }
+    },
+    "fe7a5c7d84fd54b3235a3f1bc57f170cafc019b360523d114a6789b358310d4d": {
+      "created_at": "2026-12-14T05:31:41.945195+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "WWE Monday Night RAW: John Cena Classic",
+        "description": "Coverage of WWE Monday Night RAW: John Cena Classic.",
+        "raw": "WWE Monday Night RAW John Cena Classic"
       }
     },
     "feb1a6711bb042c8764a9d2c255d4c5a1dcbcf5fc67b44b76ee5003a403ef2b2": {
