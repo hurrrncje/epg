@@ -1827,6 +1827,15 @@
         "raw": "Wild @ Sharks"
       }
     },
+    "2636839eac4b04e7bea870d9fa5b4477d7533966b3ee53f2d7c3b9e7169972cb": {
+      "created_at": "2026-12-15T05:02:06.737948+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Steelers vs. Jaguars",
+        "description": "Coverage of Steelers against Jaguars.",
+        "raw": "Steelers @ Jaguars"
+      }
+    },
     "265f09f61ccf6e3e5e7b3ab200b6ac73c108cbea20627ed59c8c7c03d2e44383": {
       "created_at": "2026-11-28T21:53:17.021602+00:00",
       "kind": "live-title",
@@ -2078,6 +2087,12 @@
         "description": "Coverage of Jones against Pettus.",
         "raw": "Jones v Pettus"
       }
+    },
+    "29b21357b5ee804a941e56f8751a26bf8aaac6172ad9277531daae8150074112": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-15T05:17:05.081065+00:00"
     },
     "29bcf0141e7d4722f7b013ade13471f08f7cab2074f519e250782d6e95ca5bb1": {
       "created_at": "2026-11-17T15:32:08.558525+00:00",
@@ -2537,6 +2552,12 @@
         "description": "Coverage of Steelers against Bengals.",
         "raw": "Steelers @ Bengals (Spanish Broadcast)"
       }
+    },
+    "32fb6d107d397c0f1b23fe992bcc41ee13299bdbc029b181a2b66fb21e2c08c6": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-15T05:17:05.081065+00:00"
     },
     "33135972befe597dc96b7c5fd7ad0d523b20653149a7937db08e370b204df75f": {
       "created_at": "2026-11-25T10:30:02.497380+00:00",
@@ -5868,6 +5889,12 @@
         "raw": "Burayu vs. Menge"
       }
     },
+    "7b0f1be1e45d614af54799191273c8bc4d51e80aac7a225b7f9d6b0726887598": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-15T05:17:05.081065+00:00"
+    },
     "7b74b1c3a85e37e0ceb7f008e2ad2607ebd4c3bf169e257f4999bbd0677ac3c3": {
       "created_at": "2026-11-20T12:38:45.034176+00:00",
       "kind": "live-title",
@@ -6714,6 +6741,15 @@
         "raw": "Jets @ Devils"
       }
     },
+    "8c730c9bbe3a8c46730e9ce7c11f2f2547533b23be9d4e545e3420f76ae52fc9": {
+      "created_at": "2026-12-15T05:02:06.737973+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "UFC Fight Night - Special Feed",
+        "description": "Coverage of UFC Fight Night - Special Feed.",
+        "raw": "UFC Fight Nigh - Special Feed"
+      }
+    },
     "8c7479b246301a93bbf2a9ca1cd8fb79db3c3f61e8c06fee78b6889beb40cadb": {
       "created_at": "2026-12-07T00:39:42.317861+00:00",
       "kind": "live-title",
@@ -7432,6 +7468,15 @@
         "clean_title": "Power Slap 28",
         "description": "Coverage of Power Slap 28.",
         "raw": "Power Slap 28"
+      }
+    },
+    "9d9e59c68d635cd31edafcc9c83092475e0efc67f90fbb28f8bb139ad42ac558": {
+      "created_at": "2026-12-15T05:02:06.737931+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Seychelles U16 vs. Mayotte U16",
+        "description": "Coverage of Seychelles U16 against Mayotte U16.",
+        "raw": "Seychelles U16 vs. Mayotte U16"
       }
     },
     "9db8e38a23e4b7cc886bca7447919b6dfac0a78de4710f3f67a105ce295cb946": {
@@ -8496,6 +8541,12 @@
         "raw": "Patriots vs. Lions"
       }
     },
+    "b3e7a305c6f8a6b32bfb76d8f36f9a91590328d7e5ed7709fce7d87b3e45a938": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-15T05:17:05.081065+00:00"
+    },
     "b4175b85816d86a2768417b28da8fca0ff6fb0560e6d9096b5ed4f307a4aa9d3": {
       "created_at": "2026-11-21T15:25:46.310375+00:00",
       "kind": "live-title",
@@ -8937,6 +8988,12 @@
         "raw": "Sint-Truiden vs. Genk"
       }
     },
+    "be18d0af92d422bebd360be62fd6338cfc4d3d7629bb6f0cf175b1517a010a64": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-15T05:17:05.081065+00:00"
+    },
     "be39bc4901215da51784f1334d36705263d8fe813c6deda067e3effb68610177": {
       "created_at": "2026-11-28T21:53:14.345431+00:00",
       "kind": "live-title",
@@ -9161,6 +9218,12 @@
         "description": "Coverage of Denver Broncos against New York Jets, Chicago Bears vs. Miami Dolphins, Indianapolis Colts vs. Philadelphia Eagles, RedZone.",
         "raw": "DEN @ NYJ, CHI @ MIA, IND @ PHI, RedZone"
       }
+    },
+    "c42c5eefc32e6630fb4d2254e7b41219c28b82000802d99cfdc634eb1b83be0d": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-15T05:17:05.081065+00:00"
     },
     "c43ffe070875d95efd5c48513c46a2d83af27e7d5a38b3c7de0401f033b22524": {
       "created_at": "2026-12-13T11:32:03.347805+00:00",
@@ -11106,6 +11169,12 @@
         "raw": "RCA v Bubali"
       }
     },
+    "eaa6eef4fcfb26b0510d111948cf87eec9e78a4c0623a6502b5bee32f64dd28f": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-15T05:17:05.081065+00:00"
+    },
     "eaff35448149fe136d239f35c2c031cc0c0587bc5cb9677b8ee740db5f93276b": {
       "created_at": "2026-11-18T05:43:14.839862+00:00",
       "kind": "live-title",
@@ -11862,6 +11931,15 @@
         "raw": "Barcelona vs. Força Lleida"
       }
     },
+    "f9d3717aac7b699bbcc9121c515489c026872a61cb2fc24c7b523878e3e9c01f": {
+      "created_at": "2026-12-15T05:02:06.737971+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Steelers vs. Jaguars (Spanish Broadcast)",
+        "description": "Coverage of Steelers against Jaguars (Spanish Broadcast).",
+        "raw": "Steelers @ Jaguars (Spanish Broadcast)"
+      }
+    },
     "f9e6ce2eb5c9145f0cf2a5b10458e45d235b2db43d8c423174f1c1243fd37483": {
       "created_at": "2026-11-25T20:11:14.165407+00:00",
       "kind": "live-title",
@@ -12033,6 +12111,12 @@
         "raw": "USC @ San Diego"
       }
     },
+    "fd5a167e614879716496e069ae531158cc49cc4321311810036867add26551fd": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-15T05:17:05.081065+00:00"
+    },
     "fd86543ab1b159c55a472101398cf66a70668084c750c37e943e39d46bb71d25": {
       "created_at": "2026-11-25T01:05:11.489074+00:00",
       "kind": "live-title",
@@ -12050,6 +12134,12 @@
         "description": "Coverage of Texas against Miami.",
         "raw": "Texas vs. Miami"
       }
+    },
+    "fdafd221f0aa9a037bd209acb177aea7431c23c49abf14972f5d5c48bd4bff58": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-15T05:17:05.081065+00:00"
     },
     "fdb7f0e744ba56e3de1ed66ef27c3b1fba3d0d056f205e87a69480994d890e9d": {
       "created_at": "2026-12-13T11:01:57.086057+00:00",
@@ -12177,6 +12267,12 @@
         "raw": "MLTT - Week 5: Florida Crocs vs. Carolina Gold Rush"
       }
     },
+    "ff552e87f9796a5d4cbcf5e7b06a13558e13c5d7e868b96c8e898aa34cd25f97": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-15T05:17:05.081065+00:00"
+    },
     "ff82b9f47cee9277ae7ad8051ec3d379cf0d445450fd1f0a6c3adc3f49f62ccd": {
       "created_at": "2026-12-13T11:32:05.183956+00:00",
       "kind": "live-title",
@@ -12187,6 +12283,8 @@
       }
     }
   },
-  "provider_cooldowns": {},
+  "provider_cooldowns": {
+    "gemini": "2026-12-15T11:02:04.363306+00:00"
+  },
   "version": 1
 }
