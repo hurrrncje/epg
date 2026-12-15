@@ -1458,15 +1458,6 @@
         "raw": "Texas @ Texas A&M"
       }
     },
-    "2153f327a3760c9bef0fd60413ed5d87682aa24a6804e2cfe39813386f0f3f20": {
-      "created_at": "2026-11-15T15:20:39.075647+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "BUF @ NYJ, CAR @ NO, HOU @ CLE",
-        "description": "Coverage of BUF against NYJ, CAR @ NO, HOU @ CLE.",
-        "raw": "BUF @ NYJ, CAR @ NO, HOU @ CLE, RedZone"
-      }
-    },
     "215bf2bd69ea532b61d4d39a4f3f00caa6b34790227561485ac923ee0092c435": {
       "created_at": "2026-11-30T14:26:36.033920+00:00",
       "kind": "live-title",
@@ -2392,15 +2383,6 @@
         "clean_title": "Michigan vs Villanova",
         "description": "Coverage of Michigan against Villanova.",
         "raw": "Michigan @ Villanova"
-      }
-    },
-    "32ed802d711b42d28967791614cc4436645d7d1abcc9609f576416af516a82dd": {
-      "created_at": "2026-11-15T15:20:47.533718+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Steelers @ Bengals",
-        "description": "Coverage of Steelers against Bengals.",
-        "raw": "Steelers @ Bengals (Spanish Broadcast)"
       }
     },
     "32fb6d107d397c0f1b23fe992bcc41ee13299bdbc029b181a2b66fb21e2c08c6": {
@@ -3456,15 +3438,6 @@
         "raw": "Lideta vs. Dessie"
       }
     },
-    "4c590bbebfcb3675d6f11aef76ea3f6741be67ed7fe313948f793b56d164c22a": {
-      "created_at": "2026-11-15T15:20:39.075639+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "AM Laâyoune vs. Phoenix Marrakesh",
-        "description": "Coverage of AM Laâyoune against Phoenix Marrakesh.",
-        "raw": "AM Laâyoune vs. Phoenix Marrakesh"
-      }
-    },
     "4c694b8da612c3ce7cff05bdb7945539d1ecb9391baa30e2eb0cb33e358a1fb5": {
       "created_at": "2026-11-29T20:54:13.703633+00:00",
       "kind": "live-title",
@@ -3607,15 +3580,6 @@
         "clean_title": "UCAM Murcia vs Zaragoza",
         "description": "Coverage of UCAM Murcia against Zaragoza.",
         "raw": "UCAM Murcia vs. Zaragoza"
-      }
-    },
-    "4f3fe6456ec66a33a947fbbbd751c1fa055479a42f201e386ffdaf1ed274eaba": {
-      "created_at": "2026-11-15T15:20:47.533749+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "UE Santa Coloma vs. City Escaldes",
-        "description": "Coverage of UE Santa Coloma against City Escaldes.",
-        "raw": "UE Santa Coloma vs. City Escaldes"
       }
     },
     "4f65b6635c9e73637c9ada48307b6b310e5ef8571611827a43c3ff8eb557ae84": {
@@ -3832,15 +3796,6 @@
         "clean_title": "Transit Camp FC vs. Kigamboni United FC",
         "description": "Coverage of Transit Camp FC against Kigamboni United FC.",
         "raw": "Transit Camp FC vs. Kigamboni United FC"
-      }
-    },
-    "52aac6a34f00324d0c34490828a96a800a925d17d5affd48f4e6be51e382bfb6": {
-      "created_at": "2026-11-15T15:20:47.533739+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Tanzania Prisons SC vs. KMC FC",
-        "description": "Coverage of Tanzania Prisons SC against KMC FC.",
-        "raw": "Tanzania Prisons SC vs. KMC FC"
       }
     },
     "52d9592ac7b17873fb0ad7e7af896d4f9b540b70e236c7d33b71e73a771f6cda": {
@@ -4156,15 +4111,6 @@
         "clean_title": "Napoli vs Torino",
         "description": "Coverage of Napoli against Torino.",
         "raw": "Napoli vs. Torino"
-      }
-    },
-    "586f3427669f0cd47b19ffa21f6e0bc30ec801c7b1fb09776d22d2582fea6b30": {
-      "created_at": "2026-11-15T15:20:47.533751+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "USS Berkane vs. Wydad AC",
-        "description": "Coverage of USS Berkane against Wydad AC.",
-        "raw": "USS Berkane vs. Wydad AC"
       }
     },
     "58857df37d8f05e4912dbe909e3b684943369b29450999d49e8acff9483ca443": {
@@ -4590,15 +4536,6 @@
         "raw": "Pittsburgh @ California"
       }
     },
-    "626d27d76e0afe21436d10c843bf9fe5dcc777dc422091ea7a37ffca82f6b411": {
-      "created_at": "2026-11-15T15:20:47.533746+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Turrialbeñas vs. Somos La Unión",
-        "description": "Coverage of Turrialbeñas against Somos La Unión.",
-        "raw": "Turrialbeñas vs. Somos La Unión"
-      }
-    },
     "62cbf7620077fe3017dbca554de164ec0ea93ee08dffae6af55071c4a31bfa94": {
       "created_at": "2026-12-04T08:29:20.683039+00:00",
       "kind": "live-title",
@@ -4759,15 +4696,6 @@
         "clean_title": "Partizani vs Vllaznia",
         "description": "Coverage of Partizani against Vllaznia.",
         "raw": "FK Partizani vs. KF Vllaznia"
-      }
-    },
-    "67ef6d8922ce3bd083a8fc5c0ba04423fd121db4ee45d51383ac7b9d8465e48d": {
-      "created_at": "2026-11-15T15:20:39.075646+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Ayema FC vs. USS Kraké",
-        "description": "Coverage of Ayema FC against USS Kraké.",
-        "raw": "Ayema FC vs. USS Kraké"
       }
     },
     "680d9e593829b398528ac523ba0b374ca811df66c3b557e12a7f66ff98638cd4": {
@@ -5724,15 +5652,6 @@
         "raw": "Stanford @ Washington"
       }
     },
-    "7cbf40d8f9d235f4c37789e49eaf7c0c74056df78f74149f19a3316c198d3fd7": {
-      "created_at": "2026-11-15T15:20:39.075644+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Anse La Raye vs. Canaries",
-        "description": "Coverage of Anse La Raye against Canaries.",
-        "raw": "Anse La Raye vs. Canaries"
-      }
-    },
     "7cd17c35824a14a20a3a899424dd64497602f517ff1550ab14426391c2a9eb84": {
       "created_at": "2026-12-10T09:58:44.664579+00:00",
       "kind": "live-title",
@@ -5812,15 +5731,6 @@
         "clean_title": "Atalanta vs Genoa",
         "description": "Coverage of Atalanta against Genoa.",
         "raw": "Atalanta vs. Genoa"
-      }
-    },
-    "7e14ecde724844848506ce03e619a7666d96f3ff22adef41624fef6be8fd703e": {
-      "created_at": "2026-11-15T15:20:47.533742+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Teremoana vs. Ahio",
-        "description": "Coverage of Teremoana against Ahio.",
-        "raw": "Teremoana vs. Ahio: Press Conference"
       }
     },
     "7e3f96c710a981fecdddf8ca3a8108a80e7b3d2a40ec47d624878c3d8494fac2": {
@@ -5940,15 +5850,6 @@
         "raw": "PPL MGM Las Vegas - Day 3 - Session 3"
       }
     },
-    "80683c4e1ca0e8717ce73fc572e01bbd6dc013d09664f6bea3528f584a1cb460": {
-      "created_at": "2026-11-15T15:20:39.075649+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "BUF @ NYJ, CAR @ NO, MIA @ IND",
-        "description": "Coverage of BUF against NYJ, CAR @ NO, MIA @ IND.",
-        "raw": "BUF @ NYJ, CAR @ NO, MIA @ IND, RedZone"
-      }
-    },
     "80fdadda0798b3f24521964174c6e2bf66b9eea23514f598c9424326b8f90a26": {
       "created_at": "2026-11-28T21:53:28.340227+00:00",
       "kind": "live-title",
@@ -5965,15 +5866,6 @@
         "clean_title": "Pro Padel League Las Vegas - Day 1",
         "description": "Coverage of Pro Padel League Las Vegas - Day 1.",
         "raw": "PPL MGM Las Vegas - Day 1"
-      }
-    },
-    "81488b32384a6acba8f46fe8b6740dba2bcb85c2aa97e09ac3e8f6819d6045ee": {
-      "created_at": "2026-11-15T15:20:39.075641+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "AS GNN vs. Espoir FC",
-        "description": "Coverage of AS GNN against Espoir FC.",
-        "raw": "AS GNN vs. Espoir FC"
       }
     },
     "8148e35a59c3ce9ac45bc27f9d5398883ebcd753c2b16ad53b6bd79eacfcca92": {
@@ -6064,15 +5956,6 @@
         "clean_title": "Union Berlin vs Leverkusen",
         "description": "Coverage of Union Berlin against Leverkusen.",
         "raw": "Union Berlin vs. Leverkusen"
-      }
-    },
-    "827a65a62ab344ab344abfb2f3d5a6a41711eac5d0d96f2cc389085c7bff8cb3": {
-      "created_at": "2026-11-15T15:20:39.075636+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "49ers @ Cowboys",
-        "description": "Coverage of 49ers against Cowboys.",
-        "raw": "49ers @ Cowboys"
       }
     },
     "8283150c4ba4eacbb5d8d8f4daa7d9fa33bfe2cbb31144991588a3b3dc4c02a9": {
@@ -6768,15 +6651,6 @@
         "raw": "Seahawks @ 49ers"
       }
     },
-    "93a7a183f9bd9140b40f235a1f48f06b37d9d64bccff52b85b78e873565afb29": {
-      "created_at": "2026-11-15T15:20:39.075643+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "AS Sonabel vs. US Forces Armées",
-        "description": "Coverage of AS Sonabel against US Forces Armées.",
-        "raw": "AS Sonabel vs. US Forces Armées"
-      }
-    },
     "93b3ffd3f1cfb004d5c94d2b961004a660ce1f40ace5ffd0aea2bfc70391df64": {
       "created_at": "2026-12-15T14:02:20.057119+00:00",
       "kind": "live-title",
@@ -6820,15 +6694,6 @@
         "clean_title": "Senegal U17 vs Cuba U17",
         "description": "Coverage of Senegal U17 against Cuba U17.",
         "raw": "Senegal U17 vs. Cuba U17"
-      }
-    },
-    "945729dbbb99ca0b85d80f0868618debc328fe0f6c02e41788da96c782603e9c": {
-      "created_at": "2026-11-15T15:20:47.533736+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Steelers @ Bengals",
-        "description": "Coverage of Steelers against Bengals.",
-        "raw": "Steelers @ Bengals (US., French, German, Japanese, Portuguese Game Commentary Available)"
       }
     },
     "9463f8cf0992ac40dbe6424bad0eb643681f8a47881badd2b33abf7e4db85d38": {
@@ -7083,15 +6948,6 @@
         "raw": "Senshi 34"
       }
     },
-    "9971f2dae8d449762fff2b80c84c5facffb4a865d33ca818436cb0f4d0878b2e": {
-      "created_at": "2026-11-15T15:20:39.075633+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "113th Grey Cup: Montreal Alouettes vs. Edmonton Elks",
-        "description": "Coverage of 113th Grey Cup: Montreal Alouettes against Edmonton Elks.",
-        "raw": "113th Grey Cup: Montreal Alouettes vs. Edmonton Elks (French Broadcast)"
-      }
-    },
     "997952f95f1b8d5d197df0f85cc9cddd2fc95a9aac265040c6e13a4b9d91ebfc": {
       "created_at": "2026-12-04T19:54:41.136716+00:00",
       "kind": "live-title",
@@ -7216,15 +7072,6 @@
         "clean_title": "Nancy vs. Saint Quentin",
         "description": "Coverage of Nancy against Saint Quentin.",
         "raw": "Nancy vs. Saint Quentin"
-      }
-    },
-    "9d504e773e85b421eda689d6a8ce550ba5cb20bb86cb85d1e8efe553c3819742": {
-      "created_at": "2026-11-15T15:20:47.533744+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Texans @ Browns",
-        "description": "Coverage of Texans against Browns.",
-        "raw": "Texans @ Browns"
       }
     },
     "9d65b16f311114249a88fc3e70d5066208d6a85bb6a442ad3e4ff7d9a1236039": {
@@ -8883,15 +8730,6 @@
         "raw": "Canadiens @ Hurricanes"
       }
     },
-    "c27be6f954dcb7f0ba2f31210352efef190743fc19a397b26201275ddedc14f0": {
-      "created_at": "2026-11-15T15:20:39.075615+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "113th Grey Cup: Montreal Alouettes vs. Edmonton Elks",
-        "description": "Coverage of 113th Grey Cup: Montreal Alouettes against Edmonton Elks.",
-        "raw": "113th Grey Cup: Montreal Alouettes vs. Edmonton Elks"
-      }
-    },
     "c30f7ff4a0e338b297aaad169197a46256661482e8b72120523524510d7f5599": {
       "created_at": "2026-12-05T02:39:52.326289+00:00",
       "kind": "live-title",
@@ -9925,15 +9763,6 @@
         "clean_title": "Thor Mini Os Gatorback",
         "description": "Coverage of Thor Mini Os Gatorback.",
         "raw": "Thor Mini Os Gatorback"
-      }
-    },
-    "d616939e69b83b781a2ddd74922dd866aea9e5c6e6fb6e713204fc2a68aac492": {
-      "created_at": "2026-11-15T15:20:47.533753+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Ureña SC vs. Barquisimeto SC",
-        "description": "Coverage of Ureña SC against Barquisimeto SC.",
-        "raw": "Ureña SC vs. Barquisimeto SC"
       }
     },
     "d640050865fd488fa7494407e92220053ea6376d0948477e6d963ec7fa28969f": {
@@ -11311,15 +11140,6 @@
         "clean_title": "Inter Willemstad vs. Santa Rosa",
         "description": "Coverage of Inter Willemstad against Santa Rosa.",
         "raw": "Inter Willemstad vs. Santa Rosa"
-      }
-    },
-    "f40754a59ebd761186ca842f3659db5071a5e465610222864e7a4672089189bd": {
-      "created_at": "2026-11-15T15:20:47.533754+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Valencia vs. Coruña",
-        "description": "Coverage of Valencia against Coruña.",
-        "raw": "Valencia vs. Coruña"
       }
     },
     "f446fc0dd6eedb6ee690850cfff1235d00b2f90e4926c0d4740935566727713c": {
