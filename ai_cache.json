@@ -621,15 +621,6 @@
         "raw": "Tennessee vs. NC State"
       }
     },
-    "0fc72c93e1faec9f654a1290439a218891a828a3d661dd1a0ed070b8fdc8fc9f": {
-      "created_at": "2026-11-15T16:20:32.347295+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Venezuela U23 vs. Australia U23",
-        "description": "Coverage of Venezuela U23 against Australia U23.",
-        "raw": "Final | Venezuela U23 vs. Australia U23"
-      }
-    },
     "0ff1e18d03733cb65deceeefeb4c90de9d1163803753927f14191d7fb82b0a3f": {
       "created_at": "2026-12-14T14:31:55.337082+00:00",
       "kind": "live-title",
@@ -1654,15 +1645,6 @@
         "clean_title": "Kentucky vs. Missouri",
         "description": "Coverage of Kentucky against Missouri.",
         "raw": "Kentucky @ Missouri"
-      }
-    },
-    "2566c45cbb5814c884358943f6fe743e80c956657077618401049d95ce303005": {
-      "created_at": "2026-11-15T16:20:32.347285+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Dynamo FC vs. AS Cotonou",
-        "description": "Coverage of Dynamo FC against AS Cotonou.",
-        "raw": "Dynamo FC vs. AS Cotonou"
       }
     },
     "2583a12495ed72e41aa76974887912a9d710f2ba9e5cc458acb4a81d8fff177d": {
@@ -2925,15 +2907,6 @@
         "raw": "Mississippi State @ Marquette"
       }
     },
-    "3f896ee53315563bc1ad75f1534ab84e8940c561967ae53914ff11cc5d0e3928": {
-      "created_at": "2026-11-15T16:20:32.347268+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Dolphins vs. Colts",
-        "description": "Coverage of Dolphins against Colts.",
-        "raw": "Dolphins @ Colts"
-      }
-    },
     "3fb678e00839781285ea81fb777cd4ba608b9ed84de5b68c2a1f5178dc7aef57": {
       "created_at": "2026-11-18T17:38:00.283996+00:00",
       "kind": "live-title",
@@ -3067,15 +3040,6 @@
         "clean_title": "Capitals @ Stars",
         "description": "Coverage of Capitals against Stars.",
         "raw": "Capitals @ Stars"
-      }
-    },
-    "42446361549c8badd647e859156bad4e8eabcd88ac57e89ab283dc4dd76d86f9": {
-      "created_at": "2026-11-15T16:20:32.347294+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Costa Rica U19 vs. Honduras U19",
-        "description": "Coverage of Costa Rica U19 against Honduras U19.",
-        "raw": "Final | Costa Rica U19 vs. Honduras U19"
       }
     },
     "425200f461d3a79220bf653cce209d57abb72fb298ad5e28a235911a68fef8ab": {
@@ -4293,15 +4257,6 @@
         "raw": "Portimonense vs. Porto"
       }
     },
-    "5cb11178cedc2e6b2eafbc0589b88d0dbe5c6d84c9a86c1d7a0f4a720cdce437": {
-      "created_at": "2026-11-15T16:20:32.347291+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "FK TransINVEST vs. Kauno Rajono FA",
-        "description": "Coverage of FK TransINVEST against Kauno Rajono FA.",
-        "raw": "FK TransINVEST vs. Kauno Rajono FA"
-      }
-    },
     "5cdb101a6e46c47107addcf730cc7ca1be5aff22fa7c5762429457005debb0b7": {
       "created_at": "2026-12-15T14:02:42.178762+00:00",
       "kind": "live-title",
@@ -4390,15 +4345,6 @@
         "clean_title": "Japan U17 vs. Colombia U17",
         "description": "Coverage of Japan U17 against Colombia U17.",
         "raw": "Japan U17 vs. Colombia U17"
-      }
-    },
-    "5fd8c3882c462cc29cf37b1c9dbbd22efb6edbf2aba94bba6496009ab7d81d02": {
-      "created_at": "2026-11-15T16:20:32.347287+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "El Salvador U19 vs. Nicaragua U19",
-        "description": "Coverage of El Salvador U19 against Nicaragua U19.",
-        "raw": "El Salvador U19 vs. Nicaragua U19"
       }
     },
     "6029421182b09f592d9125d826b176bcb729d951f05eca6a8224d594ed5ee309": {
@@ -8235,15 +8181,6 @@
         "raw": "Oilers @ Hurricanes"
       }
     },
-    "b60918af80b11a562d653bb2de971c720dade7bb68673a19ba28fae1e2d2e1b7": {
-      "created_at": "2026-11-15T16:20:32.347290+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "FK Banga vs. MFA Žalgiris",
-        "description": "Coverage of FK Banga against MFA Žalgiris.",
-        "raw": "FK Banga vs. MFA Žalgiris"
-      }
-    },
     "b61caca542fea04571bbe7a5c9f0bdc44961eb44a2fcfb98ec34634d1d59eb80": {
       "created_at": "2026-11-24T16:24:06.251817+00:00",
       "kind": "live-title",
@@ -9765,15 +9702,6 @@
         "raw": "Thor Mini Os Gatorback"
       }
     },
-    "d640050865fd488fa7494407e92220053ea6376d0948477e6d963ec7fa28969f": {
-      "created_at": "2026-11-15T16:20:32.347292+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "FK Žalgiris vs. FA Šiauliai",
-        "description": "Coverage of FK Žalgiris against FA Šiauliai.",
-        "raw": "FK Žalgiris vs. FA Šiauliai"
-      }
-    },
     "d67d956c951327ad5872f0bdb41e0a01c8a3b8c298ce5276127a159c91fba701": {
       "created_at": "2026-11-16T07:19:15.111713+00:00",
       "kind": "live-title",
@@ -10105,15 +10033,6 @@
         "clean_title": "Jones vs. Pettus",
         "description": "Coverage of Jones against Pettus.",
         "raw": "Jones vs. Pettus"
-      }
-    },
-    "deacf2e03b4dcc3158fab0b4a78235d0b1b16f624fe1e445e787d39183e22ac1": {
-      "created_at": "2026-11-15T16:20:32.347296+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Flames vs. Ducks",
-        "description": "Coverage of Flames against Ducks.",
-        "raw": "Flames @ Ducks"
       }
     },
     "df0664a2bd8c13e740ead281c120e7b6666716fac2acef306c04a2ac7325986a": {
@@ -11689,15 +11608,6 @@
         "clean_title": "Raiders @ Browns",
         "description": "Coverage of Raiders against Browns.",
         "raw": "Raiders @ Browns (U.S., French, German, Japanese, Portuguese Game Commentary Available)"
-      }
-    },
-    "fe6d1774ea586d49de3b7a5889e4058c86a9a3d6e61f9bc07f2a764c6f63f058": {
-      "created_at": "2026-11-15T16:20:32.347297+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Força Lleida vs. Manresa",
-        "description": "Coverage of Força Lleida against Manresa.",
-        "raw": "Força Lleida vs. Manresa"
       }
     },
     "fe758020707fefc4fef492f4707390e85da34330ae48291e4b621d1976e7244e": {
