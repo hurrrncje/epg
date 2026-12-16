@@ -10,10 +10,13 @@
       }
     },
     "0041ba40c7d071e8f719911278a60409f862c6dac7ee6e3e064b4465d2750ef6": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-16T08:01:55.897761+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-16T07:46:38.889709+00:00"
+      "result": {
+        "clean_title": "Flames vs Sabres",
+        "description": "Coverage of Flames against Sabres.",
+        "raw": "Flames @ Sabres"
+      }
     },
     "00edb41133a978f502f607aabe1f0c80edf372462b9d989b5dc2258aa939ec20": {
       "created_at": "2026-11-20T01:52:43.898401+00:00",
@@ -2149,10 +2152,13 @@
       }
     },
     "2e31ba67460e0865514581e11ac3a75374d45b4446ab92baa201c45f896c8ea8": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-16T08:01:55.897766+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-16T07:46:38.889709+00:00"
+      "result": {
+        "clean_title": "Hurricanes vs Blue Jackets",
+        "description": "Coverage of Hurricanes against Blue Jackets.",
+        "raw": "Hurricanes @ Blue Jackets"
+      }
     },
     "2e32b417a23e53f7c263c90fe4b603cfe61b5e28b38fbd8d9f75b3e2d7a794dc": {
       "created_at": "2026-12-12T11:10:58.791986+00:00",
@@ -2308,10 +2314,13 @@
       }
     },
     "3294ae0f2f31d74ceb9920097cf2c7dfdf0ce0caed76fd9fd71157cf5926d2a4": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-16T08:01:55.897775+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-16T07:46:38.889709+00:00"
+      "result": {
+        "clean_title": "Kings vs Red Wings",
+        "description": "Coverage of Kings against Red Wings.",
+        "raw": "Kings @ Red Wings"
+      }
     },
     "3299552cead3c5ff4f08b53c6f2e5d6f9e069b96a0c0be4f2571e7fb2ae7217f": {
       "created_at": "2026-11-21T16:25:10.199524+00:00",
@@ -3691,10 +3700,13 @@
       }
     },
     "534c58faa7a5e45e62941e6785a2ffda2c5859c06d1e407b3dc91220d4ee9ecc": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-16T08:01:55.897759+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-16T07:46:38.889709+00:00"
+      "result": {
+        "clean_title": "Debre Birhan vs Melka Nono",
+        "description": "Coverage of Debre Birhan against Melka Nono.",
+        "raw": "Debre Birhan vs. Melka Nono"
+      }
     },
     "53575e7ad8bd95172f21bb54b630f08db12a8c4607a026a346ae85143f7847ae": {
       "created_at": "2026-11-29T12:34:08.806866+00:00",
@@ -4696,10 +4708,13 @@
       }
     },
     "6c0bcead8e39cc58daebefd91912a0eb026732a38761614af919b18e22840f1d": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-16T08:01:55.897764+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-16T07:46:38.889709+00:00"
+      "result": {
+        "clean_title": "Frisco Football Classic: North Texas vs Buffalo",
+        "description": "Football coverage of Frisco Football Classic: North Texas against Buffalo.",
+        "raw": "Frisco Football Classic: North Texas vs. Buffalo"
+      }
     },
     "6c145bcfeca7c603faf1dccca959ad7d7567222b6926391dd8011b1e3837f8cf": {
       "created_at": "2026-11-21T05:35:15.722099+00:00",
@@ -4981,10 +4996,13 @@
       }
     },
     "70d399210e84e7dadf39d91bbf6c82222f33ee39dc78ba16a0348f6ae0d7996a": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-16T08:01:55.897771+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-16T07:46:38.889709+00:00"
+      "result": {
+        "clean_title": "Jets vs Blues",
+        "description": "Coverage of Jets against Blues.",
+        "raw": "Jets @ Blues"
+      }
     },
     "71020514b4d43a25ff5ce41281d0d634880292fc8bc76b7eb96e62eabd313388": {
       "created_at": "2026-11-17T15:32:08.558509+00:00",
@@ -6049,10 +6067,13 @@
       }
     },
     "8a09c83654a6446205b98af3ea3d103bacac76434d2d4f967fff65dc6521b463": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-16T08:01:55.897757+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-16T07:46:38.889709+00:00"
+      "result": {
+        "clean_title": "Capitals vs Stars",
+        "description": "Coverage of Capitals against Stars.",
+        "raw": "Capitals @ Stars"
+      }
     },
     "8a6c86937f3b3308265453f59a7b946943897605ce06d5a70956a868b82322ee": {
       "created_at": "2026-12-13T10:32:06.768730+00:00",
@@ -7342,10 +7363,13 @@
       }
     },
     "a727a6f39b920625226720f985750d0f78dd4065b93f4c6337b659875b5aabc8": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-16T08:01:55.897753+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-16T07:46:38.889709+00:00"
+      "result": {
+        "clean_title": "Campbell vs Duke",
+        "description": "Coverage of Campbell against Duke.",
+        "raw": "Campbell @ Duke"
+      }
     },
     "a7dd4149f91f59cc497645729aea11a5e0d1bab0e8829898114d6c3c5e30c97d": {
       "created_at": "2026-11-27T22:56:52.123845+00:00",
@@ -9472,10 +9496,13 @@
       }
     },
     "d7e0386386104f9fce21c5a29e49377c61b8ee4471f451930fcf4e4ea5e3e832": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-16T08:01:55.897768+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-16T07:46:38.889709+00:00"
+      "result": {
+        "clean_title": "Islanders vs Mammoth",
+        "description": "Coverage of Islanders against Mammoth.",
+        "raw": "Islanders @ Mammoth"
+      }
     },
     "d7f94f3ab951a3b12283c56ea1952452b9c1b56765ce17e2358e6d1b5ebb57cd": {
       "created_at": "2026-12-15T14:01:59.164481+00:00",
@@ -10243,10 +10270,13 @@
       }
     },
     "e7d4850c52101e62a7d52cce9584cbf8c2e1cc0e25bc3e286682f583e1388943": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-16T08:01:55.897735+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-16T07:46:38.889709+00:00"
+      "result": {
+        "clean_title": "AEW Saturday Tailgate Brawl",
+        "description": "Coverage of AEW Saturday Tailgate Brawl.",
+        "raw": "AEW Saturday Tailgate Brawl"
+      }
     },
     "e7e56d15721972334c0e2bceb41a9a33ded0a9676a86bf33bb5cb34800c6c273": {
       "created_at": "2026-11-24T16:23:58.593211+00:00",
