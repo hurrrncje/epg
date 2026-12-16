@@ -541,10 +541,13 @@
       }
     },
     "0c4c8b5d6c7cca0ca071e413b88f333c57043f5e3bbe3d9bdf346e85436c233d": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-16T12:02:17.221416+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-16T11:47:07.520282+00:00"
+      "result": {
+        "clean_title": "Telekom Baskets Bonn vs Asisa Joventut",
+        "description": "Coverage of Telekom Baskets Bonn against Asisa Joventut.",
+        "raw": "Telekom Baskets Bonn vs. Asisa Joventut"
+      }
     },
     "0c581188dde03892b1ab760727f01d702a6be2de17c8344bd53949a2c4a4ba76": {
       "created_at": "2026-12-13T05:01:59.405515+00:00",
@@ -1096,10 +1099,13 @@
       }
     },
     "1ba9e2bc59ab1b9e9d9ee39bf51616456b8b16f9786446c1bec448279552aad1": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-16T12:02:17.221420+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-16T11:47:07.520282+00:00"
+      "result": {
+        "clean_title": "West Georgia vs Georgia",
+        "description": "Coverage of West Georgia against Georgia.",
+        "raw": "West Georgia @ Georgia"
+      }
     },
     "1bbe8d5c4ef17fbdb0b65d4bc9a48007b9873a9600f3066896c8924c999652ff": {
       "created_at": "2026-12-16T05:02:25.063254+00:00",
@@ -1300,10 +1306,13 @@
       }
     },
     "1e53855263478e74226833aa31125af8707ea958ed074a700d30c9bb149e2a3c": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-16T12:02:17.221413+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-16T11:47:07.520282+00:00"
+      "result": {
+        "clean_title": "Southern vs Oregon",
+        "description": "Coverage of Southern against Oregon.",
+        "raw": "Southern @ Oregon"
+      }
     },
     "1e580fb5cdeb5e5eaddbc6c59f3e8d82aee97a93db2441ee018a9f5aa4eed306": {
       "created_at": "2026-11-20T18:37:11.300320+00:00",
@@ -1756,10 +1765,13 @@
       }
     },
     "2682b31f147abb1044b2d7dba77931f08c9804f6638f0ceae88e9796912a3064": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-16T12:02:17.221418+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-16T11:47:07.520282+00:00"
+      "result": {
+        "clean_title": "Texas Southern vs Minnesota",
+        "description": "Coverage of Texas Southern against Minnesota.",
+        "raw": "Texas Southern @ Minnesota"
+      }
     },
     "2686907d9c58da4b48c82456d51e5fd67f3e87d99af473074ca3f2c1cde15368": {
       "created_at": "2026-11-25T01:05:11.489083+00:00",
@@ -4183,10 +4195,13 @@
       }
     },
     "5a4cc0b66c30ad65abefa3dec435836e0b838b063dabff12079647a07af51ba9": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-16T12:02:17.221391+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-16T11:47:07.520282+00:00"
+      "result": {
+        "clean_title": "Seychelles U14 vs Comoros U14",
+        "description": "Coverage of Seychelles U14 against Comoros U14.",
+        "raw": "Seychelles U14 vs. Comoros U14"
+      }
     },
     "5a84fff7dfc8fe6a7d944de2f2505c21b797178eb291f33b9a09ab83d9eacc7d": {
       "created_at": "2026-11-18T05:43:28.894756+00:00",
@@ -5458,10 +5473,13 @@
       }
     },
     "796336257156e12542b859e28159e53af756cebade1dd148471dbf25e9aeb64e": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-16T12:02:17.221407+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-16T11:47:07.520282+00:00"
+      "result": {
+        "clean_title": "Seychelles U14 vs Mayotte U14",
+        "description": "Coverage of Seychelles U14 against Mayotte U14.",
+        "raw": "Seychelles U14 vs. Mayotte U14"
+      }
     },
     "79743cddee89bd55e7aa99d00d79c2113b9c608dabff6f91da7301587b7d4c62": {
       "created_at": "2026-11-28T04:57:35.416777+00:00",
@@ -9055,10 +9073,13 @@
       }
     },
     "c85ed78c9b3e975495af417b77c2f99494ac76dd5546403f6ae17d4dff267e09": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-16T12:02:17.221411+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-16T11:47:07.520282+00:00"
+      "result": {
+        "clean_title": "Sharks vs Golden Knights",
+        "description": "Coverage of Sharks against Golden Knights.",
+        "raw": "Sharks @ Golden Knights"
+      }
     },
     "c868a7a05e459f46412d00d6cd76a2fc0beaaea575470ab8d0c9507ba2fc3c89": {
       "created_at": "2026-11-21T14:17:38.344502+00:00",
