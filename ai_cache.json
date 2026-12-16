@@ -544,7 +544,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-16T11:02:22.143364+00:00"
+      "retry_after": "2026-12-16T11:47:07.520282+00:00"
     },
     "0c581188dde03892b1ab760727f01d702a6be2de17c8344bd53949a2c4a4ba76": {
       "created_at": "2026-12-13T05:01:59.405515+00:00",
@@ -1099,7 +1099,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-16T11:02:22.143364+00:00"
+      "retry_after": "2026-12-16T11:47:07.520282+00:00"
     },
     "1bbe8d5c4ef17fbdb0b65d4bc9a48007b9873a9600f3066896c8924c999652ff": {
       "created_at": "2026-12-16T05:02:25.063254+00:00",
@@ -1303,7 +1303,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-16T11:02:22.143364+00:00"
+      "retry_after": "2026-12-16T11:47:07.520282+00:00"
     },
     "1e580fb5cdeb5e5eaddbc6c59f3e8d82aee97a93db2441ee018a9f5aa4eed306": {
       "created_at": "2026-11-20T18:37:11.300320+00:00",
@@ -1759,7 +1759,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-16T11:02:22.143364+00:00"
+      "retry_after": "2026-12-16T11:47:07.520282+00:00"
     },
     "2686907d9c58da4b48c82456d51e5fd67f3e87d99af473074ca3f2c1cde15368": {
       "created_at": "2026-11-25T01:05:11.489083+00:00",
@@ -4186,7 +4186,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-16T11:02:22.143364+00:00"
+      "retry_after": "2026-12-16T11:47:07.520282+00:00"
     },
     "5a84fff7dfc8fe6a7d944de2f2505c21b797178eb291f33b9a09ab83d9eacc7d": {
       "created_at": "2026-11-18T05:43:28.894756+00:00",
@@ -5461,7 +5461,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-16T11:02:22.143364+00:00"
+      "retry_after": "2026-12-16T11:47:07.520282+00:00"
     },
     "79743cddee89bd55e7aa99d00d79c2113b9c608dabff6f91da7301587b7d4c62": {
       "created_at": "2026-11-28T04:57:35.416777+00:00",
@@ -9058,7 +9058,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-16T11:02:22.143364+00:00"
+      "retry_after": "2026-12-16T11:47:07.520282+00:00"
     },
     "c868a7a05e459f46412d00d6cd76a2fc0beaaea575470ab8d0c9507ba2fc3c89": {
       "created_at": "2026-11-21T14:17:38.344502+00:00",
@@ -11744,7 +11744,7 @@
     }
   },
   "provider_cooldowns": {
-    "gemini": "2026-12-16T11:02:22.143364+00:00"
+    "gemini": "2026-12-16T17:32:06.979439+00:00"
   },
   "version": 1
 }
