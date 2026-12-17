@@ -2494,10 +2494,13 @@
       }
     },
     "33b36609625e7eadbde74ff1c5c04f42476733770bab1ad69b98fc147213c6e5": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-17T05:32:01.856789+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-17T05:17:47.298774+00:00"
+      "result": {
+        "clean_title": "Texas Southern @ Minnesota",
+        "description": "Coverage of Texas Southern against Minnesota.",
+        "raw": "Texas Southern @ Minnesota"
+      }
     },
     "33fabf2dce2e5ac772cdbc9364f9c6a7d5e4d965ee09fb0e7d91c7e1a9bd9bc3": {
       "created_at": "2026-11-28T21:53:41.113180+00:00",
@@ -4210,10 +4213,13 @@
       }
     },
     "59d67f8db8fde91171407fff01fe5e415971183eddb18695f2f81add33ae793a": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-17T05:32:01.856782+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-17T05:17:47.298774+00:00"
+      "result": {
+        "clean_title": "Seychelles U14 vs Mayotte U14",
+        "description": "Coverage of Seychelles U14 against Mayotte U14.",
+        "raw": "Seychelles U14 vs. Mayotte U14"
+      }
     },
     "5a117f74482272886bae3a9621faa8bbde873a44ad509404e5eaf4f1a44f4b66": {
       "created_at": "2026-11-21T14:16:53.197649+00:00",
@@ -4495,10 +4501,13 @@
       }
     },
     "61754d435c9c1f539155e40299fc09c490fd303db8351a11f0e3b20417829320": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-17T05:32:01.856755+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-17T05:17:47.298774+00:00"
+      "result": {
+        "clean_title": "Mayotte U14 vs Mauritius U14",
+        "description": "Coverage of Mayotte U14 against Mauritius U14.",
+        "raw": "Mayotte U14 vs. Mauritius U14"
+      }
     },
     "6184a06d1c75b52190db2830a851ad1578c14b69e62716d90055c4c2444da6f8": {
       "created_at": "2026-11-28T21:53:14.345435+00:00",
@@ -5383,10 +5392,13 @@
       }
     },
     "746d8c901e6056e125888cd72b89a73b0e32e0c4f7faef18ad21868483993f10": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-17T05:32:01.856791+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-17T05:17:47.298774+00:00"
+      "result": {
+        "clean_title": "UFC Fight Night - Special Feed",
+        "description": "Coverage of UFC Fight Night - Special Feed.",
+        "raw": "UFC Fight Nigh - Special Feed"
+      }
     },
     "74713acc5d79f0c6be50aa48cc552d96e3807ed6684b8f4b327ab151159c306a": {
       "created_at": "2026-11-28T21:53:17.021609+00:00",
@@ -5470,10 +5482,13 @@
       }
     },
     "7673ffc8d42a1d2df3844f36b0daf161ae83c5604a832c29e74506c11fcfbf65": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-17T05:32:01.856777+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-17T05:17:47.298774+00:00"
+      "result": {
+        "clean_title": "Morehead State @ Tennessee",
+        "description": "Coverage of Morehead State against Tennessee.",
+        "raw": "Morehead State @ Tennessee"
+      }
     },
     "76e81c4cfeb88b63bb36feabdf6c4f18639a182f01ad4691c90e544165e2f160": {
       "created_at": "2026-11-21T15:25:46.310370+00:00",
@@ -6655,10 +6670,13 @@
       }
     },
     "9082e606974b11f95539bae0b3a29fc0fb6b630addc9077b4239163b1715df65": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-17T05:32:01.856774+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-17T05:17:47.298774+00:00"
+      "result": {
+        "clean_title": "Memphis @ Texas",
+        "description": "Coverage of Memphis against Texas.",
+        "raw": "Memphis @ Texas"
+      }
     },
     "90ef628b72e385da0d0f301391878969e8478d7b3e36a6ba8c4c64a5622236d0": {
       "created_at": "2026-11-19T08:10:30.315646+00:00",
@@ -8470,10 +8488,13 @@
       }
     },
     "b8c46e2bbf15e3c435fc11ac2f3594885d1cfc20f7e895f63d868e8993cd45f5": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-17T05:32:01.856787+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-17T05:17:47.298774+00:00"
+      "result": {
+        "clean_title": "Southern @ Oregon",
+        "description": "Coverage of Southern against Oregon.",
+        "raw": "Southern @ Oregon"
+      }
     },
     "b911b0f9506c2d455ec0be3b2492e2bfd1db003f866805522688494ede40e424": {
       "created_at": "2026-11-19T08:10:30.315678+00:00",
@@ -8575,10 +8596,13 @@
       }
     },
     "bb652aea85c8438c64a32c15f25de45b6cc2ed7b632671461ef2a696808ce5c9": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-17T05:32:01.856780+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-17T05:17:47.298774+00:00"
+      "result": {
+        "clean_title": "Seychelles U14 vs Comoros U14",
+        "description": "Coverage of Seychelles U14 against Comoros U14.",
+        "raw": "Seychelles U14 vs. Comoros U14"
+      }
     },
     "bb6a2c9da8718611e08112ac93307f4cc8bf2d0b8f636678507be9ca87dc9fe5": {
       "created_at": "2026-11-22T05:36:25.981172+00:00",
@@ -11074,10 +11098,13 @@
       }
     },
     "ef318aa52eda681f56751b62296d266fc2ffdc4c4f496c71eeaeb3037045671c": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-17T05:32:01.856784+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-17T05:17:47.298774+00:00"
+      "result": {
+        "clean_title": "Sharks @ Golden Knights",
+        "description": "Coverage of Sharks against Golden Knights.",
+        "raw": "Sharks @ Golden Knights"
+      }
     },
     "efb0748a492fa2a999d6cc501a9c377076d362191de8480edb8894e444c2637f": {
       "created_at": "2026-11-28T14:31:23.786717+00:00",
