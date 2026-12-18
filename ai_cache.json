@@ -397,10 +397,13 @@
       }
     },
     "08b8ca113c79b9112d0405cd146edb2e35260ceb8cfe0916c16d24a6f30f13e8": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-18T23:02:43.131972+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-18T22:46:51.132713+00:00"
+      "result": {
+        "clean_title": "Binga FC vs Afrique Football Élite",
+        "description": "Football coverage of Binga FC against Afrique Football Élite.",
+        "raw": "Binga FC vs. Afrique Football Élite"
+      }
     },
     "08fcfd4bed777707dd6dba7282f794a3d3b5f80615be2c1a1a0f0287a6282ae7": {
       "created_at": "2026-12-04T19:54:49.678434+00:00",
@@ -5146,10 +5149,13 @@
       }
     },
     "6de6dcffd29619bc5c9d2b5ef153a07e4d602c0537aeabc2271434e62540f7f5": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-18T23:02:43.131974+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-18T22:46:51.132713+00:00"
+      "result": {
+        "clean_title": "Boca Raton Bowl: UConn vs Florida Atlantic",
+        "description": "Coverage of Boca Raton Bowl: UConn against Florida Atlantic.",
+        "raw": "Boca Raton Bowl: UConn vs. Florida Atlantic"
+      }
     },
     "6e17acd9a50becd3e077b2e6545cebe80aab6d48554f4e3bea1455b0ec709664": {
       "created_at": "2026-12-04T19:54:49.678437+00:00",
@@ -5872,10 +5878,13 @@
       }
     },
     "7ccc060c886ca6fa9a7b0c38fb49163491bcf705ee0d56d857cb0d719abd0c54": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-18T23:02:43.131969+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-18T22:46:51.132713+00:00"
+      "result": {
+        "clean_title": "Ask Fabrizio Romano | Episode 3",
+        "description": "Coverage of Ask Fabrizio Romano | Episode 3.",
+        "raw": "Ask Fabrizio Romano | Episode 3"
+      }
     },
     "7cd17c35824a14a20a3a899424dd64497602f517ff1550ab14426391c2a9eb84": {
       "created_at": "2026-12-10T09:58:44.664579+00:00",
@@ -7408,10 +7417,13 @@
       }
     },
     "9c17a8d6fc8654e5c2c888124e95815f7a86651108544b1aa88cf56b42968daf": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-18T23:02:43.131960+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-18T22:46:51.132713+00:00"
+      "result": {
+        "clean_title": "AS Kondzo vs JU Kintélé",
+        "description": "Coverage of AS Kondzo against JU Kintélé.",
+        "raw": "AS Kondzo vs. JU Kintélé"
+      }
     },
     "9c4a48ecac6464109d112f583b26dea6d4e9063921bea09e984c499da64756bb": {
       "created_at": "2026-11-30T02:57:42.625670+00:00",
@@ -7531,10 +7543,13 @@
       }
     },
     "9e44501da548c628bfed668f8a3d6f1fce05ebcb772bcab168c8345ee4c004e6": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-18T23:02:43.131957+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-18T22:46:51.132713+00:00"
+      "result": {
+        "clean_title": "AS Douanes vs CFFEB",
+        "description": "Coverage of AS Douanes against CFFEB.",
+        "raw": "AS Douanes vs. CFFEB"
+      }
     },
     "9ea03abc29d8239a9c7f99a8584056004dc1ecaa7a5c48ebf6b407e05dbf34d7": {
       "created_at": "2026-11-28T21:53:11.747263+00:00",
@@ -8833,10 +8848,13 @@
       }
     },
     "ba7df8a0041c59b76d4aa8e2172a55699a8b6661edbd6080f172620bdb2288f5": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-18T23:02:43.131967+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-18T22:46:51.132713+00:00"
+      "result": {
+        "clean_title": "Al Hamriyah vs Emirates Club",
+        "description": "Coverage of Al Hamriyah against Emirates Club.",
+        "raw": "Al Hamriyah vs. Emirates Club"
+      }
     },
     "baa27f73826782e455cf7c4c097f9d9f10f368c51d85f3af3504dd3d2c550457": {
       "created_at": "2026-12-18T13:32:01.008414+00:00",
@@ -9802,10 +9820,13 @@
       }
     },
     "ce6da3539b09073e5fea286b5388dbc9c3c717e1517de240878ac498932addc0": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-18T23:02:43.131970+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-18T22:46:51.132713+00:00"
+      "result": {
+        "clean_title": "Bel Air FC vs Foresters FC",
+        "description": "Coverage of Bel Air FC against Foresters FC.",
+        "raw": "Bel Air FC vs. Foresters FC"
+      }
     },
     "ceb1c4548b1b68c9e4697f2c9c35db30c0803ef49a84dd40431fb39622163212": {
       "created_at": "2026-12-18T05:02:15.727510+00:00",
@@ -9970,10 +9991,13 @@
       }
     },
     "d164e3ab76f6710f4d1e74d67171b65ce79dedcde7252491ba61b81e3b1b25a9": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-18T23:02:43.131939+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-18T22:46:51.132713+00:00"
+      "result": {
+        "clean_title": "FC Phoenix 1976 vs San Juan Jabloteh",
+        "description": "Coverage of FC Phoenix 1976 against San Juan Jabloteh.",
+        "raw": "1976 FC Phoenix vs. San Juan Jabloteh"
+      }
     },
     "d1713cb509d41072f9a7497e165fb94508637f6c8bbdec300c5b8ab117152d4d": {
       "created_at": "2026-12-06T18:15:37.751250+00:00",
@@ -10759,10 +10783,13 @@
       }
     },
     "e35b3f257092d3eeff1308cb39ad08a81eb960fbb9fbe8295458b8e97563e0f7": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-18T23:02:43.131962+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-18T22:46:51.132713+00:00"
+      "result": {
+        "clean_title": "AS Otohô vs Étoile du Congo",
+        "description": "Coverage of AS Otohô against Étoile du Congo.",
+        "raw": "AS Otohô vs. Étoile du Congo"
+      }
     },
     "e376698339314897d0337be99195e47861ca4e94421093dfcc240d7582da5154": {
       "created_at": "2026-11-21T14:16:43.497800+00:00",
@@ -11809,10 +11836,13 @@
       }
     },
     "f79a8af2cce281d7c0dd888c8e681219427f0616451a5853820401ddb96a13e1": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-18T23:02:43.131965+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-18T22:46:51.132713+00:00"
+      "result": {
+        "clean_title": "ASKO vs Stade Malien",
+        "description": "Coverage of ASKO against Stade Malien.",
+        "raw": "ASKO vs. Stade Malien"
+      }
     },
     "f7a51c6f3870abed4d2b7eabe0a99d66f13f1c1f5a4358d6c2bc1e4001b4c3f8": {
       "created_at": "2026-11-29T12:34:12.637828+00:00",
