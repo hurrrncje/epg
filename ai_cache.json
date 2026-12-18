@@ -54,6 +54,15 @@
         "raw": "Wild @ Kings"
       }
     },
+    "01568d2234c0c5fe1310270f6e939479b418172bcc2c0277ddf94c5ff09dc96d": {
+      "created_at": "2026-12-18T05:02:15.727504+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Red Wings vs Capitals",
+        "description": "Coverage of Red Wings against Capitals.",
+        "raw": "Red Wings @ Capitals"
+      }
+    },
     "01574dd369db2d0b96b191cc961fed7b747caef2eaba10f09ed244ad1a6112ad": {
       "created_at": "2026-12-13T11:02:19.254826+00:00",
       "kind": "live-title",
@@ -990,6 +999,12 @@
         "raw": "Utah State @ BYU"
       }
     },
+    "17a391018441aef333e44097b32891de65daee759525b98da94af34f0be855f5": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-18T05:17:09.422443+00:00"
+    },
     "17c6b30fb917cc1247649bcf2dec4876de10a4c347dfee004fc5fd47a7d78eab": {
       "created_at": "2026-11-21T15:25:46.310377+00:00",
       "kind": "live-title",
@@ -1456,6 +1471,15 @@
         "clean_title": "Eastern Illinois vs Illinois",
         "description": "Coverage of Eastern Illinois against Illinois.",
         "raw": "Eastern Illinois @ Illinois"
+      }
+    },
+    "1ff4f718f5bc9cabef4b998596d9a21519ed0a32fba65dd36b00c722e9c4ff56": {
+      "created_at": "2026-12-18T05:02:15.727495+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Kingston, Ontario Day 3 Draw 11",
+        "description": "Coverage of Kingston, Ontario Day 3 Draw 11.",
+        "raw": "Kingston, Ontario : Day 3 - Draw 11"
       }
     },
     "201154211c1a34b667f36c3647c09c61cf531db25e4c85003b52e1d99ba488e5": {
@@ -2250,6 +2274,12 @@
         "raw": "Knockout Final - Day 1"
       }
     },
+    "2d60ea32cb760e0368c9ffee06fedf4f2e223ce184cd051adcc8cf60adef68c6": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-18T05:17:09.422443+00:00"
+    },
     "2d6c6e6448421289ec407a5b74652eb7c6a183a6d7dc18c0fae1a8a2801cf316": {
       "created_at": "2026-11-21T07:51:50.725175+00:00",
       "kind": "live-title",
@@ -2411,6 +2441,12 @@
         "description": "Coverage of NC State against North Carolina.",
         "raw": "NC State vs. North Carolina"
       }
+    },
+    "31558962612ad8ccb4a3e2c9dd7af42a718cdaf87e83495befe3857538822463": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-18T05:17:09.422443+00:00"
     },
     "31730cb9cbcc07bad58b3e2d5e2336f09fc88ee9953281410899f401104bdbf4": {
       "created_at": "2026-12-12T12:02:41.616612+00:00",
@@ -3096,6 +3132,15 @@
         "raw": "Fury FC"
       }
     },
+    "4192b1c881aab4596c827d673248afabaae21f209cbf38cc869eac414b972bc8": {
+      "created_at": "2026-12-18T05:02:15.727506+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Stars vs Oilers",
+        "description": "Coverage of Stars against Oilers.",
+        "raw": "Stars @ Oilers"
+      }
+    },
     "41af9700375cd998e7b0c149056330ea58d3528ab6c51c032e0610419e449199": {
       "created_at": "2026-11-25T20:11:14.165415+00:00",
       "kind": "live-title",
@@ -3436,6 +3481,15 @@
         "clean_title": "Chicago Wind vs. Florida Crocs",
         "description": "Coverage of Chicago Wind against Florida Crocs.",
         "raw": "MLTT - Week 8: Chicago Wind vs. Florida Crocs"
+      }
+    },
+    "4bba32ad1ab700fe4d831847e62c64db0aa7dd189c4f3c642d2c9f64b2e43b4f": {
+      "created_at": "2026-12-18T05:02:15.727476+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Kings vs Penguins",
+        "description": "Coverage of Kings against Penguins.",
+        "raw": "Kings @ Penguins"
       }
     },
     "4bd9fa09f4eb027758d3765289592c47df0cc60350e9b58646f80068d50377fd": {
@@ -3942,6 +3996,12 @@
         "raw": "Maple Leafs @ Stars"
       }
     },
+    "5460ff036b486f42c8215521d92dc908d3d927fa37ddb29631169cd8d92b3761": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-18T05:17:09.422443+00:00"
+    },
     "5498b3de9e2161af2e0b5595d0fcf3fbae0d85e23166ae65e09ac0fd599bc007": {
       "created_at": "2026-12-04T11:16:02.198145+00:00",
       "kind": "live-title",
@@ -4337,6 +4397,12 @@
         "description": "Coverage of Kentucky against Indiana.",
         "raw": "Kentucky @ Indiana"
       }
+    },
+    "5c482c74111ce3054c3e59072261164acd6a5aa22775a2ce4465fd0a5e4b682b": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-18T05:17:09.422443+00:00"
     },
     "5c4bd33281bd6a9de6e2181e37183a0a3c2e7b67cc6147fcce2c0c436f9b72d2": {
       "created_at": "2026-12-03T21:49:05.378063+00:00",
@@ -5265,6 +5331,15 @@
         "raw": "Jets @ Blues"
       }
     },
+    "70e2af955312cf19ab0fb53058bba4945b57adc860702a66a05c22ae6016c1f7": {
+      "created_at": "2026-12-18T05:02:15.727500+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Maple Leafs vs Devils",
+        "description": "Coverage of Maple Leafs against Devils.",
+        "raw": "Maple Leafs @ Devils"
+      }
+    },
     "710d061b3c1b0c624c7db2a1f5cab871e0c2812e0d98b2297baecbad73292cf7": {
       "created_at": "2026-11-28T21:53:28.340225+00:00",
       "kind": "live-title",
@@ -5363,6 +5438,12 @@
         "description": "Coverage of Golden Dream FC against LPRC Oilers.",
         "raw": "Golden Dream FC vs. LPRC Oilers"
       }
+    },
+    "72c3556b83d445ac77db82dcdb9b71affc5b6003276775831d4d1b2e64813b17": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-18T05:17:09.422443+00:00"
     },
     "72ee3e80e6213d72112f2de522a598d8b3c16c31076388f53e9724932acd4a50": {
       "created_at": "2026-11-29T20:53:40.197750+00:00",
@@ -6236,6 +6317,12 @@
         "description": "Coverage of Red Lions against FCB Nyasa Big Bullets.",
         "raw": "Red Lions vs. FCB Nyasa Big Bullets"
       }
+    },
+    "86be950e87f871fd09feac46934de31ba874867f61a72ec1e31869bd01919e67": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-18T05:17:09.422443+00:00"
     },
     "86ca674576397521c75816ecd7dff638ac31c5705094a1ec29ef3b9a2a8779af": {
       "created_at": "2026-12-17T05:02:39.554260+00:00",
@@ -7164,6 +7251,12 @@
         "raw": "Ducks @ Kings"
       }
     },
+    "9aa7581eb0ea09f41a3c948c0051017e488f1fb45debf684493f248e74ba42c4": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-18T05:17:09.422443+00:00"
+    },
     "9acd134dfd0b9d9c96d4df4c79cb18a82e28ca9e7b1062db1050f61a982d867f": {
       "created_at": "2026-12-08T16:27:29.476451+00:00",
       "kind": "live-title",
@@ -7191,6 +7284,15 @@
         "raw": "Italy U17 vs. Belgium U17"
       }
     },
+    "9bb4d88c7ee371a48917a672b8d32463088678d670c0f1b794131073a1ec963a": {
+      "created_at": "2026-12-18T05:02:15.727508+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "UFC Fight Night - Special Feed",
+        "description": "Coverage of UFC Fight Night - Special Feed.",
+        "raw": "UFC Fight Nigh - Special Feed"
+      }
+    },
     "9c4a48ecac6464109d112f583b26dea6d4e9063921bea09e984c499da64756bb": {
       "created_at": "2026-11-30T02:57:42.625670+00:00",
       "kind": "live-title",
@@ -7208,6 +7310,12 @@
         "description": "Coverage of Golden Dream FC against Bea Mountain FC.",
         "raw": "Golden Dream FC vs. Bea Mountain FC"
       }
+    },
+    "9cc837ad3821eb8f80207d4a52e61cce2daeab52b54d1362c9fa2dc1c93fdcd4": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-18T05:17:09.422443+00:00"
     },
     "9ce2f7054208108a4e014dcac9aae95023132796fbe4933c5f6485c9f48dbbe9": {
       "created_at": "2026-11-27T22:56:46.958897+00:00",
@@ -8433,6 +8541,12 @@
         "raw": "Vanderbilt @ Ohio State"
       }
     },
+    "b63e083ebf3fbd9e5c80bafee06b3b3ee618345d7e50fd44f0065797be2add61": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-18T05:17:09.422443+00:00"
+    },
     "b7351fdabf639f94c5655867595deb19dd8b6b940b747848eabbfd1f75ecec8d": {
       "created_at": "2026-12-05T11:11:10.402642+00:00",
       "kind": "live-title",
@@ -9171,6 +9285,15 @@
         "raw": "Benavidez vs. Cieslak: Weigh-In"
       }
     },
+    "c722ee07f23d5d54b55045622af78f7ef911cc6da1b3a5d08406686f513464e7": {
+      "created_at": "2026-12-18T05:02:15.727502+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Mount St. Mary's vs Nebraska",
+        "description": "Coverage of Mount St. Mary's against Nebraska.",
+        "raw": "Mount St. Mary's @ Nebraska"
+      }
+    },
     "c7314147bef4c1eb64d7902bf46ddea2a288703575343763ba74f5ab4a3ea85b": {
       "created_at": "2026-11-20T01:52:43.898406+00:00",
       "kind": "live-title",
@@ -9540,6 +9663,15 @@
         "raw": "VT @ MIM, UGA @ SC, UK @ MIZ, STAN @ CAL"
       }
     },
+    "ceb1c4548b1b68c9e4697f2c9c35db30c0803ef49a84dd40431fb39622163212": {
+      "created_at": "2026-12-18T05:02:15.727510+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Women's Volleyball Championship Semifinal: Wisconsin vs Pittsburgh",
+        "description": "Coverage of Women's Volleyball Championship Semifinal: Wisconsin against Pittsburgh.",
+        "raw": "Women's Volleyball Championship - Semifinal: Wisconsin vs. Pittsburgh"
+      }
+    },
     "cf33757bc914b06abbd33adbf5b7809dae32dc56724740dbfe4cc6e6934ae08f": {
       "created_at": "2026-11-20T12:38:45.034183+00:00",
       "kind": "live-title",
@@ -9898,6 +10030,15 @@
         "clean_title": "Chemal FC vs. FC Tevragh-Zeina",
         "description": "Coverage of Chemal FC against FC Tevragh-Zeina.",
         "raw": "Chemal FC vs. FC Tevragh-Zeina"
+      }
+    },
+    "d5c1d0348aba234a9e9a51b8d5e09925d463da522b6d86ce34bb48f158f53651": {
+      "created_at": "2026-12-18T05:02:15.727498+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Kraken vs Blue Jackets",
+        "description": "Coverage of Kraken against Blue Jackets.",
+        "raw": "Kraken @ Blue Jackets"
       }
     },
     "d5e3885e897aaddb933b883154469fd105d58f10c54a76f39b2bb64a900383cb": {
@@ -11935,6 +12076,8 @@
       }
     }
   },
-  "provider_cooldowns": {},
+  "provider_cooldowns": {
+    "gemini": "2026-12-18T11:02:08.958922+00:00"
+  },
   "version": 1
 }
