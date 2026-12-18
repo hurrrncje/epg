@@ -400,7 +400,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-18T17:46:42.510878+00:00"
+      "retry_after": "2026-12-18T18:17:13.606184+00:00"
     },
     "08fcfd4bed777707dd6dba7282f794a3d3b5f80615be2c1a1a0f0287a6282ae7": {
       "created_at": "2026-12-04T19:54:49.678434+00:00",
@@ -643,15 +643,6 @@
         "clean_title": "Soro vs Liddard",
         "description": "Coverage of Soro against Liddard.",
         "raw": "Soro v Liddard"
-      }
-    },
-    "0d699430850c907de071805eca3cdeb1fa8c9828d88025c4611093ef110d6bf4": {
-      "created_at": "2026-11-18T17:38:00.283999+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Inter Moengotapoe vs. Inter Wanica",
-        "description": "Coverage of Inter Moengotapoe against Inter Wanica.",
-        "raw": "Inter Moengotapoe vs. Inter Wanica"
       }
     },
     "0d9a99eb66bf7b54a29d473b3fbc24cdc11646ebffc41852a72a849c54dd4d87": {
@@ -1183,15 +1174,6 @@
         "clean_title": "Montenegro U17 vs Chile U17",
         "description": "Coverage of Montenegro U17 against Chile U17.",
         "raw": "Montenegro U17 vs. Chile U17"
-      }
-    },
-    "1aacb69df8b88a5e803c3efe60304940a93c11b44c38772186684d42be9cb1c7": {
-      "created_at": "2026-11-18T17:38:00.284004+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "KFF Mitrovica vs. KFF Kosova",
-        "description": "Coverage of KFF Mitrovica against KFF Kosova.",
-        "raw": "KFF Mitrovica vs. KFF Kosova"
       }
     },
     "1ba9e2bc59ab1b9e9d9ee39bf51616456b8b16f9786446c1bec448279552aad1": {
@@ -2247,15 +2229,6 @@
         "raw": "Rutgers @ Indiana"
       }
     },
-    "2d22dd28cceaa44e63fd0f42e63e45c9815de9ea991433f16e449411530e8d95": {
-      "created_at": "2026-11-18T17:38:00.284013+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Ole Miss vs Ohio State",
-        "description": "Coverage of Ole Miss against Ohio State.",
-        "raw": "Ole Miss @ Ohio State"
-      }
-    },
     "2d28805620cb913569a69d659c1f83cb4bf322fbeec39085c0ac849341fdf533": {
       "created_at": "2026-12-12T14:02:21.869761+00:00",
       "kind": "live-title",
@@ -3091,15 +3064,6 @@
         "clean_title": "Mississippi State @ Marquette",
         "description": "Coverage of Mississippi State against Marquette.",
         "raw": "Mississippi State @ Marquette"
-      }
-    },
-    "3fb678e00839781285ea81fb777cd4ba608b9ed84de5b68c2a1f5178dc7aef57": {
-      "created_at": "2026-11-18T17:38:00.283996+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "IU Indy vs Penn State",
-        "description": "Coverage of IU Indy against Penn State.",
-        "raw": "IU Indy @ Penn State"
       }
     },
     "3ff09ff043ca64c0a53e0b71139b3d39d0dc2c4318ddf855443e69c20a819ac6": {
@@ -5212,7 +5176,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-18T17:46:42.510878+00:00"
+      "retry_after": "2026-12-18T18:17:13.606184+00:00"
     },
     "6e17acd9a50becd3e077b2e6545cebe80aab6d48554f4e3bea1455b0ec709664": {
       "created_at": "2026-12-04T19:54:49.678437+00:00",
@@ -5947,7 +5911,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-18T17:46:42.510878+00:00"
+      "retry_after": "2026-12-18T18:17:13.606184+00:00"
     },
     "7cd17c35824a14a20a3a899424dd64497602f517ff1550ab14426391c2a9eb84": {
       "created_at": "2026-12-10T09:58:44.664579+00:00",
@@ -6172,15 +6136,6 @@
         "clean_title": "Ngozi City vs Olympic Star",
         "description": "Coverage of Ngozi City against Olympic Star.",
         "raw": "Ngozi City vs. Olympic Star"
-      }
-    },
-    "818ec0fea615b3b315ece9243418d69a307893b39592a3e2d3f66036b983b9cb": {
-      "created_at": "2026-11-18T17:38:00.284012+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Nouakchott Académie vs FC Nzidane",
-        "description": "Coverage of Nouakchott Académie against FC Nzidane.",
-        "raw": "Nouakchott Académie vs. FC Nzidane"
       }
     },
     "81b87ec7ace158429c2a67c9049274f2b4e5ad18f5c99e9f92cee758425ac796": {
@@ -6586,15 +6541,6 @@
         "clean_title": "Lightning vs Blues",
         "description": "Coverage of Lightning against Blues.",
         "raw": "Lightning @ Blues"
-      }
-    },
-    "886c0b9647df0d4ef1333dbaec545c8d8281eb51d5f6847f7242ce72ca9de914": {
-      "created_at": "2026-11-18T17:38:00.284006+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "KS Kastrioti vs. Eagle FA",
-        "description": "Coverage of KS Kastrioti against Eagle FA.",
-        "raw": "KS Kastrioti vs. Eagle FA"
       }
     },
     "887881179368df3e22dc17f73c7920e6275c6fd9f7f5b903c7eae9fd337094d2": {
@@ -7528,7 +7474,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-18T17:46:42.510878+00:00"
+      "retry_after": "2026-12-18T18:17:13.606184+00:00"
     },
     "9c4a48ecac6464109d112f583b26dea6d4e9063921bea09e984c499da64756bb": {
       "created_at": "2026-11-30T02:57:42.625670+00:00",
@@ -7537,15 +7483,6 @@
         "clean_title": "Puerto Rico vs. Uruguay",
         "description": "Coverage of Puerto Rico against Uruguay.",
         "raw": "Puerto Rico vs. Uruguay"
-      }
-    },
-    "9ca9b02e6a9ab7803270378128ac3665f0875286ffde25c2c3a941f6cf169209": {
-      "created_at": "2026-11-18T17:38:00.283979+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Golden Dream FC vs. Bea Mountain FC",
-        "description": "Coverage of Golden Dream FC against Bea Mountain FC.",
-        "raw": "Golden Dream FC vs. Bea Mountain FC"
       }
     },
     "9cc837ad3821eb8f80207d4a52e61cce2daeab52b54d1362c9fa2dc1c93fdcd4": {
@@ -7660,7 +7597,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-18T17:46:42.510878+00:00"
+      "retry_after": "2026-12-18T18:17:13.606184+00:00"
     },
     "9ea03abc29d8239a9c7f99a8584056004dc1ecaa7a5c48ebf6b407e05dbf34d7": {
       "created_at": "2026-11-28T21:53:11.747263+00:00",
@@ -8188,7 +8125,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-18T17:46:44.856384+00:00"
+      "retry_after": "2026-12-18T18:17:13.881669+00:00"
     },
     "a9bccccae19ee374176af4479735702d87fa18c064ed180375573b912c1cd971": {
       "created_at": "2026-11-21T14:16:53.197651+00:00",
@@ -8215,15 +8152,6 @@
         "clean_title": "South Shields vs Scarborough",
         "description": "Coverage of South Shields against Scarborough.",
         "raw": "South Shields vs. Scarborough"
-      }
-    },
-    "a9fb0c3964027050252c36c1e62fcf655817c8807e968c847331fc689cb48170": {
-      "created_at": "2026-11-18T17:38:00.284008+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Kansas vs Minnesota",
-        "description": "Coverage of Kansas against Minnesota.",
-        "raw": "Kansas @ Minnesota"
       }
     },
     "ab7616cc5328c4bb0b6be7ecfeadf10da6027c416d6b1ae8c67c3c734b2c65a8": {
@@ -8977,7 +8905,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-18T17:46:42.510878+00:00"
+      "retry_after": "2026-12-18T18:17:13.606184+00:00"
     },
     "baa27f73826782e455cf7c4c097f9d9f10f368c51d85f3af3504dd3d2c550457": {
       "created_at": "2026-12-18T13:32:01.008414+00:00",
@@ -9681,15 +9609,6 @@
         "raw": "Charleston Classic: Dayton vs. Utah"
       }
     },
-    "c8c810e648d406d29feb7469a0953884ce144a8794ffedb54ff5f5a1b99ec4bd": {
-      "created_at": "2026-11-18T17:38:00.284010+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Knockout Semi-Final Day 2",
-        "description": "Coverage of Knockout Semi-Final Day 2.",
-        "raw": "Knockout Semi-Final - Day 2"
-      }
-    },
     "c8d9dd2cc970b66d2c4ea3a56c8069ac53f7ccc97d655e25196c4d1e9c40bd7d": {
       "created_at": "2026-12-13T11:01:57.086065+00:00",
       "kind": "live-title",
@@ -9955,7 +9874,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-18T17:46:42.510878+00:00"
+      "retry_after": "2026-12-18T18:17:13.606184+00:00"
     },
     "ceb1c4548b1b68c9e4697f2c9c35db30c0803ef49a84dd40431fb39622163212": {
       "created_at": "2026-12-18T05:02:15.727510+00:00",
@@ -10123,7 +10042,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-18T17:46:42.510878+00:00"
+      "retry_after": "2026-12-18T18:17:13.606184+00:00"
     },
     "d1713cb509d41072f9a7497e165fb94508637f6c8bbdec300c5b8ab117152d4d": {
       "created_at": "2026-12-06T18:15:37.751250+00:00",
@@ -10557,15 +10476,6 @@
         "raw": "Top Level Pro 25 Thanksgiving Throwdown"
       }
     },
-    "db74527ddd35378154d2ed4d6624fedc7c9665a44bdbc9aee43864ce88071cd8": {
-      "created_at": "2026-11-18T17:38:00.284001+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Jones vs Pettus",
-        "description": "Coverage of Jones against Pettus.",
-        "raw": "Jones vs. Pettus: Press Conference"
-      }
-    },
     "db7c961a2107b43e74908014d9ec7f3c1ff5cbfe7611578613725821b7869297": {
       "created_at": "2026-11-22T05:36:53.443949+00:00",
       "kind": "live-title",
@@ -10921,7 +10831,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-18T17:46:42.510878+00:00"
+      "retry_after": "2026-12-18T18:17:13.606184+00:00"
     },
     "e376698339314897d0337be99195e47861ca4e94421093dfcc240d7582da5154": {
       "created_at": "2026-11-21T14:16:43.497800+00:00",
@@ -11971,7 +11881,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-18T17:46:42.510878+00:00"
+      "retry_after": "2026-12-18T18:17:13.606184+00:00"
     },
     "f7a51c6f3870abed4d2b7eabe0a99d66f13f1c1f5a4358d6c2bc1e4001b4c3f8": {
       "created_at": "2026-11-29T12:34:12.637828+00:00",
