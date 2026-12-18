@@ -400,7 +400,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-18T18:17:13.606184+00:00"
+      "retry_after": "2026-12-18T18:47:22.899967+00:00"
     },
     "08fcfd4bed777707dd6dba7282f794a3d3b5f80615be2c1a1a0f0287a6282ae7": {
       "created_at": "2026-12-04T19:54:49.678434+00:00",
@@ -940,15 +940,6 @@
         "clean_title": "KS Kastrioti vs KF Sopoti",
         "description": "Coverage of KS Kastrioti against KF Sopoti.",
         "raw": "KS Kastrioti vs. KF Sopoti"
-      }
-    },
-    "156ae8e1a1351c4be5ba40a3bdd219ed68ddef9f936c47f1028c6c3e0a5f6af5": {
-      "created_at": "2026-11-18T18:30:03.534433+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Sydney, Nova Scotia - Day 2, Draw 7",
-        "description": "Coverage of Sydney, Nova Scotia - Day 2, Draw 7.",
-        "raw": "Sydney, Nova Scotia - Day 2, Draw 7"
       }
     },
     "159a58b2fe797df89077eca2ea9d9e0bdfa24919bc9a94fa92f927c1eb7c1102": {
@@ -2562,15 +2553,6 @@
         "raw": "Senators @ Hurricanes"
       }
     },
-    "34708a9c777513cb064faca89cc2a06a8358461d569a61ee054fe977e8d5509d": {
-      "created_at": "2026-11-18T18:30:03.534426+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Paynesville vs FC Fassell",
-        "description": "Coverage of Paynesville against FC Fassell.",
-        "raw": "Paynesville FC vs. FC Fassell"
-      }
-    },
     "34918e0c7dd1674627e79981c7555c4e27c06791f6b4bf8bd2847cafd8f7d232": {
       "created_at": "2026-12-17T16:01:51.487239+00:00",
       "kind": "live-title",
@@ -2668,15 +2650,6 @@
         "clean_title": "China vs Nicaragua",
         "description": "Coverage of China against Nicaragua.",
         "raw": "China vs. Nicaragua"
-      }
-    },
-    "36d062147b1a3d1a1c2f079509c39c02186266995c0cae86ad50b8a99b6bd7e2": {
-      "created_at": "2026-11-18T18:30:03.534429+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "South Dakota vs. Nebraska",
-        "description": "Coverage of South Dakota against Nebraska.",
-        "raw": "South Dakota @ Nebraska"
       }
     },
     "36db1a188c53acb1859f965da4b4214179e99bfa4c7a7e3c02330f78e32d8da9": {
@@ -5176,7 +5149,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-18T18:17:13.606184+00:00"
+      "retry_after": "2026-12-18T18:47:22.899967+00:00"
     },
     "6e17acd9a50becd3e077b2e6545cebe80aab6d48554f4e3bea1455b0ec709664": {
       "created_at": "2026-12-04T19:54:49.678437+00:00",
@@ -5185,15 +5158,6 @@
         "clean_title": "Hyrox London - Elite 15 Women Doubles",
         "description": "Coverage of Hyrox London - Elite 15 Women Doubles.",
         "raw": "Hyrox London - Day 2 - Elite 15 Women Doubles"
-      }
-    },
-    "6e3374518fc4266bd2943a1958459e60e1b2f9c0dc0a4b971a8af3ac898ff7bf": {
-      "created_at": "2026-11-18T18:30:03.534439+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "UConn vs. Arizona",
-        "description": "Coverage of UConn against Arizona.",
-        "raw": "UConn @ Arizona"
       }
     },
     "6e34b5178e191a23e78aae872a8bf63ea86aaae4bfb9d5234c347f3fc60abc51": {
@@ -5911,7 +5875,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-18T18:17:13.606184+00:00"
+      "retry_after": "2026-12-18T18:47:22.899967+00:00"
     },
     "7cd17c35824a14a20a3a899424dd64497602f517ff1550ab14426391c2a9eb84": {
       "created_at": "2026-12-10T09:58:44.664579+00:00",
@@ -6118,15 +6082,6 @@
         "clean_title": "Petchdej vs Petchsam Nahyan",
         "description": "Coverage of Petchdej against Petchsam Nahyan.",
         "raw": "RWS: Petchdej vs. \"Petchsam\" Nahyan"
-      }
-    },
-    "811bb6b4b44b6f6a2c77b6eef3eb47d2426c972b1e80f656c2294b879b1139a4": {
-      "created_at": "2026-11-18T18:30:03.534409+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Pro Padel League Las Vegas - Day 1",
-        "description": "Coverage of Pro Padel League Las Vegas - Day 1.",
-        "raw": "PPL MGM Las Vegas - Day 1"
       }
     },
     "8148e35a59c3ce9ac45bc27f9d5398883ebcd753c2b16ad53b6bd79eacfcca92": {
@@ -6487,15 +6442,6 @@
         "clean_title": "Qatar U17 vs Panama U17",
         "description": "Coverage of Qatar U17 against Panama U17.",
         "raw": "Qatar U17 vs. Panama U17 (Including Opening Ceremony)"
-      }
-    },
-    "87a2fee2eb2246eab5195a5eeb8351db629a165c6f60940f05724e54f59e76e8": {
-      "created_at": "2026-11-18T18:30:03.534435+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Sydney, Nova Scotia - Day 2, Draw 8",
-        "description": "Coverage of Sydney, Nova Scotia - Day 2, Draw 8.",
-        "raw": "Sydney, Nova Scotia - Day 2, Draw 8"
       }
     },
     "87a83034ebdd6102c0618e880a8789ac894873f8addf54a31099abcca016e690": {
@@ -7155,15 +7101,6 @@
         "raw": "Wild @ Flames"
       }
     },
-    "96271a7ebfd40d91c9f20c5c5467eab1b50742eb7a36f1c3ad57e99e782b6221": {
-      "created_at": "2026-11-18T18:30:03.534431+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Sydney, Nova Scotia - Day 2, Draw 6",
-        "description": "Coverage of Sydney, Nova Scotia - Day 2, Draw 6.",
-        "raw": "Sydney, Nova Scotia - Day 2, Draw 6"
-      }
-    },
     "96322b6a9c637e0e77a9f1986ea1b898424fd9698091973815e332cc50af00b2": {
       "created_at": "2026-12-13T12:31:45.691763+00:00",
       "kind": "live-title",
@@ -7474,7 +7411,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-18T18:17:13.606184+00:00"
+      "retry_after": "2026-12-18T18:47:22.899967+00:00"
     },
     "9c4a48ecac6464109d112f583b26dea6d4e9063921bea09e984c499da64756bb": {
       "created_at": "2026-11-30T02:57:42.625670+00:00",
@@ -7597,7 +7534,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-18T18:17:13.606184+00:00"
+      "retry_after": "2026-12-18T18:47:22.899967+00:00"
     },
     "9ea03abc29d8239a9c7f99a8584056004dc1ecaa7a5c48ebf6b407e05dbf34d7": {
       "created_at": "2026-11-28T21:53:11.747263+00:00",
@@ -8125,7 +8062,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-18T18:17:13.881669+00:00"
+      "retry_after": "2026-12-18T18:47:23.133255+00:00"
     },
     "a9bccccae19ee374176af4479735702d87fa18c064ed180375573b912c1cd971": {
       "created_at": "2026-11-21T14:16:53.197651+00:00",
@@ -8550,15 +8487,6 @@
         "raw": "Lazio vs. Roma"
       }
     },
-    "b2fed70bc182fc2ba6b18bb074587739e85776aa2f645322d44c297fc608bf4a": {
-      "created_at": "2026-11-18T18:30:03.534437+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Teachers FC vs Teachers Young Strikers",
-        "description": "Coverage of Teachers FC against Teachers Young Strikers.",
-        "raw": "Teachers FC vs. Teachers Young Strikers"
-      }
-    },
     "b31ed4e62b55be21aefd1b41cace2b0e053f41ef3519bd956abeb8b569f81c12": {
       "created_at": "2026-11-21T14:16:27.554642+00:00",
       "kind": "live-title",
@@ -8905,7 +8833,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-18T18:17:13.606184+00:00"
+      "retry_after": "2026-12-18T18:47:22.899967+00:00"
     },
     "baa27f73826782e455cf7c4c097f9d9f10f368c51d85f3af3504dd3d2c550457": {
       "created_at": "2026-12-18T13:32:01.008414+00:00",
@@ -9874,7 +9802,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-18T18:17:13.606184+00:00"
+      "retry_after": "2026-12-18T18:47:22.899967+00:00"
     },
     "ceb1c4548b1b68c9e4697f2c9c35db30c0803ef49a84dd40431fb39622163212": {
       "created_at": "2026-12-18T05:02:15.727510+00:00",
@@ -10042,7 +9970,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-18T18:17:13.606184+00:00"
+      "retry_after": "2026-12-18T18:47:22.899967+00:00"
     },
     "d1713cb509d41072f9a7497e165fb94508637f6c8bbdec300c5b8ab117152d4d": {
       "created_at": "2026-12-06T18:15:37.751250+00:00",
@@ -10831,7 +10759,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-18T18:17:13.606184+00:00"
+      "retry_after": "2026-12-18T18:47:22.899967+00:00"
     },
     "e376698339314897d0337be99195e47861ca4e94421093dfcc240d7582da5154": {
       "created_at": "2026-11-21T14:16:43.497800+00:00",
@@ -11881,7 +11809,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-18T18:17:13.606184+00:00"
+      "retry_after": "2026-12-18T18:47:22.899967+00:00"
     },
     "f7a51c6f3870abed4d2b7eabe0a99d66f13f1c1f5a4358d6c2bc1e4001b4c3f8": {
       "created_at": "2026-11-29T12:34:12.637828+00:00",
