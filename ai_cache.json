@@ -181,7 +181,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-19T14:31:58.689140+00:00"
+      "retry_after": "2026-12-19T14:53:21.081993+00:00"
     },
     "04371164fb471e337902bbd19233c0c7118b53ab398ae62944d471654f09ba04": {
       "created_at": "2026-11-20T18:37:11.300358+00:00",
@@ -682,7 +682,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-19T14:31:58.689140+00:00"
+      "retry_after": "2026-12-19T14:53:21.081993+00:00"
     },
     "0d9a99eb66bf7b54a29d473b3fbc24cdc11646ebffc41852a72a849c54dd4d87": {
       "created_at": "2026-11-27T22:56:46.958892+00:00",
@@ -1085,6 +1085,12 @@
         "description": "Coverage of Oklahoma State against Arizona State.",
         "raw": "Oklahoma State @ Arizona State"
       }
+    },
+    "175d85baab23ccf6c936f36c2110f4fda4ae2e95f31edf17e68ce10e42b228d8": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-19T14:53:21.951186+00:00"
     },
     "1794d4232cde7ef4ba4e10d847936e45696aed23b7bd1d2a4c7e9381a9dcf300": {
       "created_at": "2026-12-10T09:58:44.664581+00:00",
@@ -2130,6 +2136,12 @@
         "raw": "Memphis @ Texas"
       }
     },
+    "287ca10a0e610b218158ddf761ee31bc771034e41ba01ab93849274339b3b23a": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-19T14:53:21.951186+00:00"
+    },
     "28ebc25a170ef17202dc2e829e66db89f5ae1a6f3da75aa9d4f967be89781889": {
       "created_at": "2026-11-28T14:31:23.786702+00:00",
       "kind": "live-title",
@@ -2246,6 +2258,12 @@
         "description": "Coverage of VT against MIM, AZN vs KSU, UGA vs SC, UK vs MIZ.",
         "raw": "VT @ MIM, AZN @ KSU, UGA @ SC, UK @ MIZ"
       }
+    },
+    "2a8d43af132daa9e1113aad188ea0cd91d243a9a59e2710a2f73f6a8f2ac649c": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-19T14:53:21.951186+00:00"
     },
     "2af299d8e92c558a485ea11a13f30f90a6f3d525fd47492bc10b57d4f038be01": {
       "created_at": "2026-11-24T16:23:55.945457+00:00",
@@ -2842,7 +2860,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-19T14:31:58.689140+00:00"
+      "retry_after": "2026-12-19T14:53:21.081993+00:00"
     },
     "37ece5bae3d0d6307a8beb7dd8495212c963a004591d92f044ac38acc86dc8a1": {
       "created_at": "2026-12-12T11:47:08.001060+00:00",
@@ -3529,7 +3547,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-19T14:31:58.689140+00:00"
+      "retry_after": "2026-12-19T14:53:21.081993+00:00"
     },
     "46f814787e3982de9aec81a988996e7ebcf3d6414fcd58eac5dbf7618ec6ff16": {
       "created_at": "2026-11-29T12:34:12.637833+00:00",
@@ -3575,6 +3593,12 @@
         "description": "Coverage of Texas Tech against Baylor.",
         "raw": "Texas Tech @ Baylor"
       }
+    },
+    "488cdbc4f88a52234af811766b8c9dd98db685da966352c63905dac312723501": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-19T14:53:21.951186+00:00"
     },
     "48b488a3bc7c23e951921c574b4a8d8190220aaf5c72656aef8d1b57ee3fd223": {
       "created_at": "2026-12-18T14:01:57.212186+00:00",
@@ -5221,7 +5245,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-19T14:31:58.689140+00:00"
+      "retry_after": "2026-12-19T14:53:21.081993+00:00"
     },
     "68f61bc8bee7f1b22e02be984ab5c747b8415af2ea60179fd7a208b4ec89c32f": {
       "created_at": "2026-12-13T11:01:57.086062+00:00",
@@ -5869,6 +5893,15 @@
         "clean_title": "Oklahoma vs Missouri",
         "description": "Coverage of Oklahoma against Missouri.",
         "raw": "Oklahoma @ Missouri"
+      }
+    },
+    "7486eceb1a577c679f4ade6a16bb2f07949cbee535f12899173249d1b4455b63": {
+      "created_at": "2026-12-19T14:38:25.540819+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Young Buffaloes vs Nsingizini Hotspurs",
+        "description": "Coverage of Young Buffaloes against Nsingizini Hotspurs.",
+        "raw": "Young Buffaloes FC vs. Nsingizini Hotspurs FC"
       }
     },
     "74ad54203543e4b18e44b5ade27411f286081a5b37adbbc0d8cf91dc71161668": {
@@ -6916,7 +6949,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-19T14:31:58.689140+00:00"
+      "retry_after": "2026-12-19T14:53:21.081993+00:00"
     },
     "8a86062348f6c6618bc5a606f0a0314b23279484f314cf8dc1d8982a005f1d19": {
       "created_at": "2026-12-16T10:02:12.398579+00:00",
@@ -8640,6 +8673,12 @@
         "raw": "NRL 360: 2027 Draw"
       }
     },
+    "ac8d29c9029b4bb422bdb513166d4e8d70900ff7ead690d899bbd612e2c165d8": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-19T14:53:21.951186+00:00"
+    },
     "aca76288e57290a978dbf2650964522e4d467e06ea25adda5324089c48d6fb4d": {
       "created_at": "2026-11-21T05:35:11.812301+00:00",
       "kind": "live-title",
@@ -9417,6 +9456,12 @@
         "raw": "ASPAC FC vs. Buffles FC"
       }
     },
+    "bd5ef570b319167bf862d3ab75c6d994419338094028f30b062cb020ea81983d": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-19T14:53:21.951186+00:00"
+    },
     "bd5f40ff8972b3e52fc32a69f53b2b306dcc0ae94f9e313f7e79596e1335c52f": {
       "created_at": "2026-12-19T13:31:59.702817+00:00",
       "kind": "live-title",
@@ -10079,6 +10124,12 @@
         "description": "Coverage of Legierski against Buchinger.",
         "raw": "OKTAGON 98: Legierski vs. Buchinger"
       }
+    },
+    "c91145db660bfd123f8cbf6f8203fc9846f2f294ae243a5d53ebc86ceda7f3d9": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-19T14:53:21.951186+00:00"
     },
     "c9367a8b113968d6bd050778b92bafb378969d7cac3337be0b75696d7fffdadb": {
       "created_at": "2026-11-28T21:53:09.745794+00:00",
@@ -11004,6 +11055,12 @@
         "raw": "Zimbabwe U17 vs. Eswatini U17"
       }
     },
+    "dac1769f62b1cc0ab42a1e27458399080348e0932403e91863b2298339655865": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-19T14:53:21.951186+00:00"
+    },
     "dafbefab8bbfa1c5e49bf80fb25f86d76ecc195563c97658b55e76bb8c4d4bfc": {
       "created_at": "2026-12-13T10:32:18.642226+00:00",
       "kind": "live-title",
@@ -11518,7 +11575,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-19T14:31:58.689140+00:00"
+      "retry_after": "2026-12-19T14:53:21.081993+00:00"
     },
     "e4fbe2ce6e14b71c62297b70958d8985e0784304d4b93c1ac3b2961e3a1e70f5": {
       "created_at": "2026-12-18T14:01:57.212163+00:00",
@@ -11731,7 +11788,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-19T14:31:58.689140+00:00"
+      "retry_after": "2026-12-19T14:53:21.081993+00:00"
     },
     "e86973d39b7169af274ce9eb775accea3c8f594af2036bd655d94845cd597584": {
       "created_at": "2026-12-12T12:02:17.029633+00:00",
@@ -11867,6 +11924,12 @@
         "description": "Coverage of Red Wings against Capitals.",
         "raw": "Red Wings @ Capitals"
       }
+    },
+    "ea448586bd2721c973e767be7d850c5b00eed1c9a1f5155a6f824b70ad4eec44": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-19T14:53:21.951186+00:00"
     },
     "ea60329acdfd599be3bf637a6fcbaa1b7a70900007691910833e02ab5a7f7386": {
       "created_at": "2026-12-14T15:02:46.049075+00:00",
@@ -12016,7 +12079,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-19T14:31:58.689140+00:00"
+      "retry_after": "2026-12-19T14:53:21.081993+00:00"
     },
     "ed21f6a2988fae7d5f5d6e497069e10d66dc7e88cf75e7d913ff94fdfd990407": {
       "failed": true,
@@ -12104,6 +12167,12 @@
         "description": "Coverage of Sharks against Golden Knights.",
         "raw": "Sharks @ Golden Knights"
       }
+    },
+    "ef976ac9c30fe570bb7a02b53f3c3195f68c1889ee1580f08b69c031cde5a8c9": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-19T14:53:21.951186+00:00"
     },
     "efb0748a492fa2a999d6cc501a9c377076d362191de8480edb8894e444c2637f": {
       "created_at": "2026-11-28T14:31:23.786717+00:00",
@@ -12226,7 +12295,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-19T14:31:58.689140+00:00"
+      "retry_after": "2026-12-19T14:53:21.081993+00:00"
     },
     "f1e1e9b3b2d6efef44a6b4d89a25874fab450488df364795bdd8f1c1fd420765": {
       "created_at": "2026-12-19T14:31:43.053317+00:00",
@@ -12687,6 +12756,15 @@
         "raw": "Bills @ Packers (Spanish Broadcast)"
       }
     },
+    "f91df92e8460c4b1db56562d94511b31318c796625592b6f17d6a5389a5fdf61": {
+      "created_at": "2026-12-19T14:38:25.540803+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Worthing vs Gateshead",
+        "description": "Coverage of Worthing against Gateshead.",
+        "raw": "Worthing vs. Gateshead"
+      }
+    },
     "f965ab9dde53571a0771a66066b735bb5aa047ac76592ba5797d99f56dd39a22": {
       "created_at": "2026-11-25T10:30:02.497372+00:00",
       "kind": "live-title",
@@ -13058,8 +13136,7 @@
     }
   },
   "provider_cooldowns": {
-    "gemini": "2026-12-19T19:31:53.155697+00:00",
-    "groq": "2026-12-19T14:31:58.689140+00:00"
+    "gemini": "2026-12-19T19:31:53.155697+00:00"
   },
   "version": 1
 }
