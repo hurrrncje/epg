@@ -10,10 +10,13 @@
       }
     },
     "003a12ecc6a4987f365939a97d5b4e6517e9d824ff86e66c77fcadebbe7ed530": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-19T17:31:53.924876+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-19T17:17:18.026710+00:00"
+      "result": {
+        "clean_title": "Altrincham vs. Boreham Wood",
+        "description": "Coverage of Altrincham against Boreham Wood.",
+        "raw": "Altrincham vs. Boreham Wood"
+      }
     },
     "0041ba40c7d071e8f719911278a60409f862c6dac7ee6e3e064b4465d2750ef6": {
       "created_at": "2026-12-16T08:01:55.897761+00:00",
@@ -394,10 +397,13 @@
       }
     },
     "0880c6443da49d5b460fda04e1d308c27b555dc316268ba81360ca830e8792bd": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-19T17:31:53.924870+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-19T17:17:18.026710+00:00"
+      "result": {
+        "clean_title": "AS FAR vs. Fath US",
+        "description": "Coverage of AS FAR against Fath US.",
+        "raw": "AS FAR vs. Fath US"
+      }
     },
     "0887f273c828daacab6b65fd8bdd226941e315aab619a827b026dffef3a2de1f": {
       "created_at": "2026-12-18T14:01:57.212184+00:00",
@@ -427,10 +433,13 @@
       }
     },
     "0907f61496632791dc65d83886c28dd39ed66928e03d048ecdd1b37cf13366de": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-19T17:31:53.924874+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-19T17:17:18.026710+00:00"
+      "result": {
+        "clean_title": "Al Ansar vs. Nejmeh SC",
+        "description": "Coverage of Al Ansar against Nejmeh SC.",
+        "raw": "Al Ansar vs. Nejmeh SC"
+      }
     },
     "094f20ad3e6456efbd7b64cb758de4b6b3867bf19c8ebadb89c58877b9fb5b1e": {
       "created_at": "2026-11-24T16:23:55.945448+00:00",
@@ -526,7 +535,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-19T17:17:18.667748+00:00"
+      "retry_after": "2026-12-19T17:46:54.597356+00:00"
     },
     "0b3d5b75964534224651d3e5f3370933e495445ea833dace1727baf35b3c8572": {
       "created_at": "2026-12-13T12:31:45.691741+00:00",
@@ -916,10 +925,13 @@
       }
     },
     "133fae242c4dac9851472c9c23ba3146ee9afb45a0b9f6c9d4f4a339500f99b3": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-19T17:31:53.924864+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-19T17:17:18.026710+00:00"
+      "result": {
+        "clean_title": "AEW Worlds End 2026",
+        "description": "Coverage of AEW Worlds End 2026.",
+        "raw": "AEW Worlds End 2026 | Buy-In"
+      }
     },
     "1349afdba2cefb4942fe8ceebb00ca2e8c19fc26ea520befc37e7ce2f9a22dc1": {
       "created_at": "2026-11-25T20:11:14.165403+00:00",
@@ -1069,7 +1081,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-19T17:17:21.451575+00:00"
+      "retry_after": "2026-12-19T17:46:55.220941+00:00"
     },
     "1794d4232cde7ef4ba4e10d847936e45696aed23b7bd1d2a4c7e9381a9dcf300": {
       "created_at": "2026-12-10T09:58:44.664581+00:00",
@@ -1756,10 +1768,13 @@
       }
     },
     "22630a1c8d77210228810e0d0489f5986b3bccbb00cf9e36509d2d36b5dca5c6": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-19T17:31:53.924868+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-19T17:17:18.026710+00:00"
+      "result": {
+        "clean_title": "AS BNG vs. Red Stars",
+        "description": "Coverage of AS BNG against Red Stars.",
+        "raw": "AS BNG vs. Red Stars"
+      }
     },
     "22deef6a8097ef3522f633aad73e740e3aa6635e5b8b2b4cbf56be2a083ccd4e": {
       "created_at": "2026-12-15T14:02:20.057113+00:00",
@@ -1807,10 +1822,13 @@
       }
     },
     "240f3741d9bf196186e3e22711ccb4731113d4aa244eb3cd6cfbab80d53dd640": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-19T17:31:53.924861+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-19T17:17:18.026710+00:00"
+      "result": {
+        "clean_title": "AEW Worlds End 2026",
+        "description": "Coverage of AEW Worlds End 2026.",
+        "raw": "AEW Worlds End 2026"
+      }
     },
     "2444fb7cbde971e803db30f83be171c0776dc5d4d52490d67753d96cf5d8a4d7": {
       "created_at": "2026-11-28T21:53:11.747273+00:00",
@@ -1849,10 +1867,13 @@
       }
     },
     "2525f5ab21d4c6371ef127dd806da6f9add8a1c9461fb070eac0cee9abbcc5a1": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-19T17:31:53.924872+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-19T17:17:18.026710+00:00"
+      "result": {
+        "clean_title": "AS Vegas vs. Diables Noirs",
+        "description": "Coverage of AS Vegas against Diables Noirs.",
+        "raw": "AS Vegas vs. Diables Noirs"
+      }
     },
     "2552394a0266e38e9a08ef0add89cb270df03217850b9fe82cee7b8231e5b266": {
       "created_at": "2026-11-21T14:17:17.573057+00:00",
@@ -2092,7 +2113,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-19T17:17:21.451575+00:00"
+      "retry_after": "2026-12-19T17:46:55.220941+00:00"
     },
     "28ebc25a170ef17202dc2e829e66db89f5ae1a6f3da75aa9d4f967be89781889": {
       "created_at": "2026-11-28T14:31:23.786702+00:00",
@@ -2215,7 +2236,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-19T17:17:21.451575+00:00"
+      "retry_after": "2026-12-19T17:46:55.220941+00:00"
     },
     "2af299d8e92c558a485ea11a13f30f90a6f3d525fd47492bc10b57d4f038be01": {
       "created_at": "2026-11-24T16:23:55.945457+00:00",
@@ -2401,7 +2422,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-19T17:17:18.667748+00:00"
+      "retry_after": "2026-12-19T17:46:54.597356+00:00"
     },
     "2e31ba67460e0865514581e11ac3a75374d45b4446ab92baa201c45f896c8ea8": {
       "created_at": "2026-12-16T08:01:55.897766+00:00",
@@ -3532,7 +3553,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-19T17:17:21.451575+00:00"
+      "retry_after": "2026-12-19T17:46:55.220941+00:00"
     },
     "48b488a3bc7c23e951921c574b4a8d8190220aaf5c72656aef8d1b57ee3fd223": {
       "created_at": "2026-12-18T14:01:57.212186+00:00",
@@ -3823,10 +3844,13 @@
       }
     },
     "4e15ebeda9b5bcf72c0305fb0bbd57ef75a2873505b154fb1ed87524d2e900b9": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-19T17:31:53.924845+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-19T17:17:18.026710+00:00"
+      "result": {
+        "clean_title": "2-Plateaux FC vs. Lys FC Sassandra",
+        "description": "Coverage of 2-Plateaux FC against Lys FC Sassandra.",
+        "raw": "2-Plateaux FC vs. Lys FC Sassandra"
+      }
     },
     "4e3c1cc7a526fc349703e2ecd2d490b243128311c2ca08e6e2d43672cb16a633": {
       "created_at": "2026-12-13T11:32:03.347812+00:00",
@@ -4588,7 +4612,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-19T17:17:18.667748+00:00"
+      "retry_after": "2026-12-19T17:46:54.597356+00:00"
     },
     "5b6eec38896937f6361e0f9d95d441572e7133a160f29bf2f032218634c7c19e": {
       "created_at": "2026-11-29T20:54:13.703628+00:00",
@@ -5098,7 +5122,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-19T17:17:18.667748+00:00"
+      "retry_after": "2026-12-19T17:46:54.597356+00:00"
     },
     "6780251b3a9509847bfca5f52297e35ea85495dff1afc33fd69705132bec4119": {
       "created_at": "2026-11-27T14:19:55.229562+00:00",
@@ -7183,7 +7207,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-19T17:17:18.667748+00:00"
+      "retry_after": "2026-12-19T17:46:54.597356+00:00"
     },
     "92882211d79160b31b550a153b62eac46e348d6526754d36393033ffa17fb269": {
       "created_at": "2026-12-18T15:01:57.939170+00:00",
@@ -7765,7 +7789,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-19T17:17:18.667748+00:00"
+      "retry_after": "2026-12-19T17:46:54.597356+00:00"
     },
     "9db8e38a23e4b7cc886bca7447919b6dfac0a78de4710f3f67a105ce295cb946": {
       "created_at": "2026-12-03T21:49:14.593434+00:00",
@@ -8491,7 +8515,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-19T17:17:21.451575+00:00"
+      "retry_after": "2026-12-19T17:46:55.220941+00:00"
     },
     "aca76288e57290a978dbf2650964522e4d467e06ea25adda5324089c48d6fb4d": {
       "created_at": "2026-11-21T05:35:11.812301+00:00",
@@ -8830,7 +8854,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-19T17:17:18.667748+00:00"
+      "retry_after": "2026-12-19T17:46:54.597356+00:00"
     },
     "b3ade997908fc999ba7a606c7b5aa0672e1435fdf3f8fcbbf67f363e3e8584bf": {
       "created_at": "2026-12-13T11:02:19.254836+00:00",
@@ -9250,7 +9274,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-19T17:17:21.451575+00:00"
+      "retry_after": "2026-12-19T17:46:55.220941+00:00"
     },
     "bd5f40ff8972b3e52fc32a69f53b2b306dcc0ae94f9e313f7e79596e1335c52f": {
       "created_at": "2026-12-19T13:31:59.702817+00:00",
@@ -9406,10 +9430,13 @@
       }
     },
     "c01cf13973b70744895fac8dce8f552df33782032b85fc3d5e3e1157e68a6870": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-19T17:31:53.924879+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-19T17:17:18.026710+00:00"
+      "result": {
+        "clean_title": "Arizona vs. Arkansas",
+        "description": "Coverage of Arizona against Arkansas.",
+        "raw": "Arizona vs. Arkansas"
+      }
     },
     "c0659a90295464445a920a3fb6e5ed0d592bf871316bdc55c0d3443a209db124": {
       "created_at": "2026-12-15T14:01:59.164460+00:00",
@@ -9901,7 +9928,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-19T17:17:21.451575+00:00"
+      "retry_after": "2026-12-19T17:46:55.220941+00:00"
     },
     "c9367a8b113968d6bd050778b92bafb378969d7cac3337be0b75696d7fffdadb": {
       "created_at": "2026-11-28T21:53:09.745794+00:00",
@@ -9916,7 +9943,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-19T17:17:18.667748+00:00"
+      "retry_after": "2026-12-19T17:46:54.597356+00:00"
     },
     "c9d6e4db65cc3b0fa573272ed57963cc11dfd1f4802d1279c2406a45b7cb7bbd": {
       "created_at": "2026-11-30T02:57:42.625689+00:00",
@@ -10387,10 +10414,13 @@
       }
     },
     "d192c7aeee6a6b740ad4540a84e261363df11263147087ae1cca9da2b5a7eafb": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-19T17:31:53.924881+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-19T17:17:18.026710+00:00"
+      "result": {
+        "clean_title": "Bantu FC vs. Matlama FC",
+        "description": "Coverage of Bantu FC against Matlama FC.",
+        "raw": "Bantu FC vs. Matlama FC"
+      }
     },
     "d1bfad8431b5f7f5a89b60fa3151b0718415fcbb5e16be63fa51d20ec80e9f23": {
       "created_at": "2026-12-04T08:29:20.683013+00:00",
@@ -10810,7 +10840,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-19T17:17:21.451575+00:00"
+      "retry_after": "2026-12-19T17:46:55.220941+00:00"
     },
     "dafbefab8bbfa1c5e49bf80fb25f86d76ecc195563c97658b55e76bb8c4d4bfc": {
       "created_at": "2026-12-13T10:32:18.642226+00:00",
@@ -11266,7 +11296,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-19T17:17:18.667748+00:00"
+      "retry_after": "2026-12-19T17:46:54.597356+00:00"
     },
     "e3ef28597790cb0f8956563ad4d2282ba5d7b0b5a1afb6b47c214e2e6400d02d": {
       "created_at": "2026-12-19T05:02:06.841491+00:00",
@@ -11686,7 +11716,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-19T17:17:21.451575+00:00"
+      "retry_after": "2026-12-19T17:46:55.220941+00:00"
     },
     "ea60329acdfd599be3bf637a6fcbaa1b7a70900007691910833e02ab5a7f7386": {
       "created_at": "2026-12-14T15:02:46.049075+00:00",
@@ -11845,7 +11875,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-19T17:17:18.667748+00:00"
+      "retry_after": "2026-12-19T17:46:54.597356+00:00"
     },
     "ed3b3f71eb45b6d016a5e5da34ee016bcde9cfa37712dd1a85fe7dad8ece7399": {
       "created_at": "2026-12-06T09:28:16.278114+00:00",
@@ -11932,7 +11962,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-19T17:17:21.451575+00:00"
+      "retry_after": "2026-12-19T17:46:55.220941+00:00"
     },
     "efb0748a492fa2a999d6cc501a9c377076d362191de8480edb8894e444c2637f": {
       "created_at": "2026-11-28T14:31:23.786717+00:00",
