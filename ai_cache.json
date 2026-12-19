@@ -658,10 +658,13 @@
       }
     },
     "0da5a895b555ced7e046a2db2cc57517442f251ff355f90517413464c4e87d50": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-19T07:02:01.103491+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-19T06:47:19.073340+00:00"
+      "result": {
+        "clean_title": "Cacace vs Ball",
+        "description": "Coverage of Cacace against Ball.",
+        "raw": "/2pm Cacace v Ball"
+      }
     },
     "0de38af26e627e802bfc0baa6651103a0a74c31ceef1b5c73bb6b105fd59cc2b": {
       "created_at": "2026-12-12T14:02:21.869756+00:00",
@@ -1042,10 +1045,13 @@
       }
     },
     "17deb6a9fa73e9b11b2253a6f39513a8433fe113696ecffd7b7c44f7bbbb2800": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-19T07:02:01.103518+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-19T06:47:19.073340+00:00"
+      "result": {
+        "clean_title": "Haney vs Paro",
+        "description": "Coverage of Haney against Paro.",
+        "raw": "Haney v Paro"
+      }
     },
     "17fce0ae1b17df89974fae0645dcf945bcdbb52bf4421bad13cad48410f8db35": {
       "created_at": "2026-11-20T13:55:04.539526+00:00",
@@ -1453,10 +1459,13 @@
       }
     },
     "1f13a532094a73be3f8eca9e20c3ab7d1f569d574876013d3b93fb5d9881e34c": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-19T07:02:01.103514+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-19T06:47:19.073340+00:00"
+      "result": {
+        "clean_title": "FSC 39",
+        "description": "Coverage of FSC 39.",
+        "raw": "FSC 39"
+      }
     },
     "1f430ac00e665111300ddfe3d059233ea5c36d97ed89235117d8aa2f69b18c84": {
       "created_at": "2026-12-12T12:02:17.029643+00:00",
@@ -3142,10 +3151,13 @@
       }
     },
     "406835f3364a61dbeefb18c8f9cd147b75856a8bb526fda1f592990767e748a2": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-19T07:02:01.103511+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-19T06:47:19.073340+00:00"
+      "result": {
+        "clean_title": "Nelson vs Montgomery",
+        "description": "Coverage of Nelson against Montgomery.",
+        "raw": "BKB 63 Nelson v Montgomery"
+      }
     },
     "40759927655387a5f02478ba487a8759d0d0ab69a65649fbb70993220f041ac2": {
       "created_at": "2026-11-22T05:36:53.443953+00:00",
@@ -7729,10 +7741,13 @@
       }
     },
     "9fa2afd9315407386edf499096e90ebbd0db7c4feac104352f0e6331cc7cd1dd": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-19T07:02:01.103519+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-19T06:47:19.073340+00:00"
+      "result": {
+        "clean_title": "Khyzhniak vs Kongolo",
+        "description": "Coverage of Khyzhniak against Kongolo.",
+        "raw": "Khyzhniak v Kongolo"
+      }
     },
     "9fa56de7bbd2da1410ac289411963c1d8f5174474e2c0442757815723a1b8dd1": {
       "created_at": "2026-12-12T12:02:41.616617+00:00",
@@ -9175,10 +9190,13 @@
       }
     },
     "bf58deb26baef1f1b0fac3021d1746e3d2a3aa2f09ea8b6000951e4c83bb43a9": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-19T07:02:01.103517+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-19T06:47:19.073340+00:00"
+      "result": {
+        "clean_title": "GCW Highest In The Room",
+        "description": "Coverage of GCW Highest In The Room.",
+        "raw": "GCW Highest In The Room"
+      }
     },
     "bf88d6f4b865cc0a3e5e6fe2bb27d8019fc7ed76f316c8da123f469929fa1e7d": {
       "created_at": "2026-12-08T16:28:01.293654+00:00",
@@ -9613,10 +9631,13 @@
       }
     },
     "c78dfffeb19d65e04f8e806ad12d3e1d6c6f696881424f9a6bfda9c1583b589d": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-19T07:02:01.103512+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-19T06:47:19.073340+00:00"
+      "result": {
+        "clean_title": "Cage Fury FC 163",
+        "description": "Coverage of Cage Fury FC 163.",
+        "raw": "Cage Fury FC 163"
+      }
     },
     "c7c8c6c32527579c08303571a251d5d23dd876e67f277079a5045998996b21b8": {
       "created_at": "2026-11-30T14:26:50.467223+00:00",
@@ -10429,10 +10450,13 @@
       }
     },
     "d72928a385ae55b348f4bccb8db6a7bb64fc1b916b699a7e3de0ba85f833023a": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-19T07:02:01.103522+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-19T06:47:19.073340+00:00"
+      "result": {
+        "clean_title": "Haney vs Paro",
+        "description": "Coverage of Haney against Paro.",
+        "raw": "Prelims Haney v Pario"
+      }
     },
     "d77b290864d460b20fca3f6cc17d231e0f75c29211be1cd22b09c324fa2339ef": {
       "created_at": "2026-12-16T10:31:56.782104+00:00",
@@ -10966,10 +10990,13 @@
       }
     },
     "e3801c05bf823e43f6d1253432cc66cdbf6a85846eae897a98eb59b24061e1c2": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-19T07:02:06.419735+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-19T06:32:26.215755+00:00"
+      "result": {
+        "clean_title": "RAF 16: Chimaev vs. Evans",
+        "description": "Coverage of RAF 16: Chimaev against Evans.",
+        "raw": "RAF 16 Chimaev v Evans"
+      }
     },
     "e3a0287a7a95275a0eebeeead3bed05d527008a1182df2e7e0c2fbbce480ecc1": {
       "created_at": "2026-12-12T11:10:58.791978+00:00",
@@ -11647,10 +11674,13 @@
       }
     },
     "efbc1c787fc56cbd0e62b0ccaf00289b5bc54a29287908cbc46985c827750fa4": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-19T07:02:01.103508+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-19T06:47:19.073340+00:00"
+      "result": {
+        "clean_title": "AEW Worlds End",
+        "description": "Coverage of AEW Worlds End.",
+        "raw": "AEW Worlds End"
+      }
     },
     "f026fe076736a3a70bd04432d04ef4fec3ceeb8fcf1bae5824ad8eec5dd320ba": {
       "created_at": "2026-11-20T05:40:59.837963+00:00",
@@ -12265,10 +12295,13 @@
       }
     },
     "fba11ff241b1f93e9b8e1e0a72a1816a6c12bb27ed10cd1c70e724f58910e9c0": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-19T07:02:01.103521+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-19T06:47:19.073340+00:00"
+      "result": {
+        "clean_title": "Pancrase 369",
+        "description": "Coverage of Pancrase 369.",
+        "raw": "Pancrase 369"
+      }
     },
     "fbbf9ef608c43ebe035e9c1290f6ea8b8b66d125f46227c49ddc58c794dea58a": {
       "created_at": "2026-11-19T16:43:26.683145+00:00",
@@ -12524,8 +12557,7 @@
     }
   },
   "provider_cooldowns": {
-    "gemini": "2026-12-19T11:01:59.349659+00:00",
-    "groq": "2026-12-19T06:32:26.215755+00:00"
+    "gemini": "2026-12-19T11:01:59.349659+00:00"
   },
   "version": 1
 }
