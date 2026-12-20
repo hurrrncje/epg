@@ -531,12 +531,6 @@
         "raw": "US Forces Armées vs. FocuSport FC"
       }
     },
-    "0add5fc8d144fcebf25946a2676c88ae68143c1ab1d89ff17939616e81385c8f": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-12-19T23:46:57.307216+00:00"
-    },
     "0b3d5b75964534224651d3e5f3370933e495445ea833dace1727baf35b3c8572": {
       "created_at": "2026-12-13T12:31:45.691741+00:00",
       "kind": "live-title",
@@ -1076,12 +1070,6 @@
         "description": "Coverage of Oklahoma State against Arizona State.",
         "raw": "Oklahoma State @ Arizona State"
       }
-    },
-    "175d85baab23ccf6c936f36c2110f4fda4ae2e95f31edf17e68ce10e42b228d8": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-12-19T23:46:58.069450+00:00"
     },
     "1794d4232cde7ef4ba4e10d847936e45696aed23b7bd1d2a4c7e9381a9dcf300": {
       "created_at": "2026-12-10T09:58:44.664581+00:00",
@@ -2109,12 +2097,6 @@
         "raw": "Memphis @ Texas"
       }
     },
-    "287ca10a0e610b218158ddf761ee31bc771034e41ba01ab93849274339b3b23a": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-12-19T23:46:58.069450+00:00"
-    },
     "28ebc25a170ef17202dc2e829e66db89f5ae1a6f3da75aa9d4f967be89781889": {
       "created_at": "2026-11-28T14:31:23.786702+00:00",
       "kind": "live-title",
@@ -2231,12 +2213,6 @@
         "description": "Coverage of VT against MIM, AZN vs KSU, UGA vs SC, UK vs MIZ.",
         "raw": "VT @ MIM, AZN @ KSU, UGA @ SC, UK @ MIZ"
       }
-    },
-    "2a8d43af132daa9e1113aad188ea0cd91d243a9a59e2710a2f73f6a8f2ac649c": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-12-19T23:46:58.069450+00:00"
     },
     "2af299d8e92c558a485ea11a13f30f90a6f3d525fd47492bc10b57d4f038be01": {
       "created_at": "2026-11-24T16:23:55.945457+00:00",
@@ -2417,12 +2393,6 @@
         "description": "Coverage of AS Pompier against Nouakchott Academie.",
         "raw": "AS Pompier vs. Nouakchott Academie"
       }
-    },
-    "2e2155d6774a391cb9e09ce2e5ca7067fed228e7e8ead03a958fff04cc011a1b": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-12-19T23:46:57.307216+00:00"
     },
     "2e31ba67460e0865514581e11ac3a75374d45b4446ab92baa201c45f896c8ea8": {
       "created_at": "2026-12-16T08:01:55.897766+00:00",
@@ -3549,12 +3519,6 @@
         "raw": "Texas Tech @ Baylor"
       }
     },
-    "488cdbc4f88a52234af811766b8c9dd98db685da966352c63905dac312723501": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-12-19T23:46:58.069450+00:00"
-    },
     "48b488a3bc7c23e951921c574b4a8d8190220aaf5c72656aef8d1b57ee3fd223": {
       "created_at": "2026-12-18T14:01:57.212186+00:00",
       "kind": "live-title",
@@ -4608,12 +4572,6 @@
         "raw": "Final: 1st Leg | Deportivo Lara vs. Barquisimeto SC"
       }
     },
-    "5b6e8b32175dbbd64d51627a63e460683339e8258753177f3a593a04bd5523e0": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-12-19T23:46:57.307216+00:00"
-    },
     "5b6eec38896937f6361e0f9d95d441572e7133a160f29bf2f032218634c7c19e": {
       "created_at": "2026-11-29T20:54:13.703628+00:00",
       "kind": "live-title",
@@ -5122,7 +5080,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-19T23:46:57.307216+00:00"
+      "retry_after": "2026-12-20T00:17:43.383706+00:00"
     },
     "6780251b3a9509847bfca5f52297e35ea85495dff1afc33fd69705132bec4119": {
       "created_at": "2026-11-27T14:19:55.229562+00:00",
@@ -7203,12 +7161,6 @@
         "raw": "New Mexico @ Wyoming"
       }
     },
-    "9284de1957c3f9a3fdb58167ef1c01935f51be79938903f3a35aa55e3cd8c0f9": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-12-19T23:46:57.307216+00:00"
-    },
     "92882211d79160b31b550a153b62eac46e348d6526754d36393033ffa17fb269": {
       "created_at": "2026-12-18T15:01:57.939170+00:00",
       "kind": "live-title",
@@ -7789,7 +7741,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-19T23:46:57.307216+00:00"
+      "retry_after": "2026-12-20T00:17:43.383706+00:00"
     },
     "9db8e38a23e4b7cc886bca7447919b6dfac0a78de4710f3f67a105ce295cb946": {
       "created_at": "2026-12-03T21:49:14.593434+00:00",
@@ -8515,7 +8467,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-19T23:46:58.069450+00:00"
+      "retry_after": "2026-12-20T00:17:43.383706+00:00"
     },
     "aca76288e57290a978dbf2650964522e4d467e06ea25adda5324089c48d6fb4d": {
       "created_at": "2026-11-21T05:35:11.812301+00:00",
@@ -8849,12 +8801,6 @@
         "description": "Coverage of Thor Mini O's.",
         "raw": "Thor Mini Os Gatorback"
       }
-    },
-    "b3553d0e55af1df1362222e4e4e28d10baf05e9abcaed61e1aca2753abeb8a6d": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-12-19T23:46:57.307216+00:00"
     },
     "b3ade997908fc999ba7a606c7b5aa0672e1435fdf3f8fcbbf67f363e3e8584bf": {
       "created_at": "2026-12-13T11:02:19.254836+00:00",
@@ -9269,12 +9215,6 @@
         "description": "Coverage of ASPAC FC against Buffles FC.",
         "raw": "ASPAC FC vs. Buffles FC"
       }
-    },
-    "bd5ef570b319167bf862d3ab75c6d994419338094028f30b062cb020ea81983d": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-12-19T23:46:58.069450+00:00"
     },
     "bd5f40ff8972b3e52fc32a69f53b2b306dcc0ae94f9e313f7e79596e1335c52f": {
       "created_at": "2026-12-19T13:31:59.702817+00:00",
@@ -9928,7 +9868,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-19T23:46:58.069450+00:00"
+      "retry_after": "2026-12-20T00:17:43.383706+00:00"
     },
     "c9367a8b113968d6bd050778b92bafb378969d7cac3337be0b75696d7fffdadb": {
       "created_at": "2026-11-28T21:53:09.745794+00:00",
@@ -9938,12 +9878,6 @@
         "description": "Coverage of FC Nathaly's against ASP.",
         "raw": "FC Nathaly's vs. ASP"
       }
-    },
-    "c9bebe5c3b4f7d75f0228444d05a4ee8a7270ee122db4e3829cb8af7bff13b25": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-12-19T23:46:57.307216+00:00"
     },
     "c9d6e4db65cc3b0fa573272ed57963cc11dfd1f4802d1279c2406a45b7cb7bbd": {
       "created_at": "2026-11-30T02:57:42.625689+00:00",
@@ -10840,7 +10774,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-19T23:46:58.069450+00:00"
+      "retry_after": "2026-12-20T00:17:43.383706+00:00"
     },
     "dafbefab8bbfa1c5e49bf80fb25f86d76ecc195563c97658b55e76bb8c4d4bfc": {
       "created_at": "2026-12-13T10:32:18.642226+00:00",
@@ -11292,12 +11226,6 @@
         "raw": "Sabres @ Canucks"
       }
     },
-    "e3ddfb7e4cd0ee2daffd7c6a8d5a4968c5a3da8b4af37a6e362f947fb0bb0d31": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-12-19T23:46:57.307216+00:00"
-    },
     "e3ef28597790cb0f8956563ad4d2282ba5d7b0b5a1afb6b47c214e2e6400d02d": {
       "created_at": "2026-12-19T05:02:06.841491+00:00",
       "kind": "live-title",
@@ -11712,12 +11640,6 @@
         "raw": "Red Wings @ Capitals"
       }
     },
-    "ea448586bd2721c973e767be7d850c5b00eed1c9a1f5155a6f824b70ad4eec44": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-12-19T23:46:58.069450+00:00"
-    },
     "ea60329acdfd599be3bf637a6fcbaa1b7a70900007691910833e02ab5a7f7386": {
       "created_at": "2026-12-14T15:02:46.049075+00:00",
       "kind": "live-title",
@@ -11871,12 +11793,6 @@
         "raw": "Seahawks @ Eagles"
       }
     },
-    "ed21f6a2988fae7d5f5d6e497069e10d66dc7e88cf75e7d913ff94fdfd990407": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-12-19T23:46:57.307216+00:00"
-    },
     "ed3b3f71eb45b6d016a5e5da34ee016bcde9cfa37712dd1a85fe7dad8ece7399": {
       "created_at": "2026-12-06T09:28:16.278114+00:00",
       "kind": "live-title",
@@ -11957,12 +11873,6 @@
         "description": "Coverage of Sharks against Golden Knights.",
         "raw": "Sharks @ Golden Knights"
       }
-    },
-    "ef976ac9c30fe570bb7a02b53f3c3195f68c1889ee1580f08b69c031cde5a8c9": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-12-19T23:46:58.069450+00:00"
     },
     "efb0748a492fa2a999d6cc501a9c377076d362191de8480edb8894e444c2637f": {
       "created_at": "2026-11-28T14:31:23.786717+00:00",
