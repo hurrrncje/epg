@@ -100,10 +100,13 @@
       }
     },
     "0245fd7b875bf8f265152c3341d532352d9b567a679049dfd43f44c806cf52fb": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T15:32:08.347054+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T15:17:48.756927+00:00"
+      "result": {
+        "clean_title": "Road to Sharjah GP of Sharjah Race",
+        "description": "Coverage of Road to Sharjah GP of Sharjah Race.",
+        "raw": "Road to Sharjah GP of Sharjah: Race"
+      }
     },
     "0258a537ef4ca68baf17727436b9579958794d7148f3c0730e7e03a880b6bed2": {
       "created_at": "2026-11-26T13:08:47.773212+00:00",
@@ -433,7 +436,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T15:17:47.598810+00:00"
+      "retry_after": "2026-12-20T15:47:00.127891+00:00"
     },
     "08b8ca113c79b9112d0405cd146edb2e35260ceb8cfe0916c16d24a6f30f13e8": {
       "created_at": "2026-12-18T23:02:43.131972+00:00",
@@ -925,7 +928,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T15:17:46.990124+00:00"
+      "retry_after": "2026-12-20T15:46:59.486944+00:00"
     },
     "1285801457424ca45dfe558400d03779bc508659027f0dda0b473ce758f7f8d8": {
       "created_at": "2026-12-19T14:01:59.582575+00:00",
@@ -3304,10 +3307,13 @@
       }
     },
     "41829d84beb041209d44e220e7e075013397ad7af04ab3a88614e3f06cd58a84": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T15:32:08.347019+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T15:17:48.756927+00:00"
+      "result": {
+        "clean_title": "Paris vs Dijon",
+        "description": "Coverage of Paris against Dijon.",
+        "raw": "Paris vs. Dijon"
+      }
     },
     "4192b1c881aab4596c827d673248afabaae21f209cbf38cc869eac414b972bc8": {
       "created_at": "2026-12-18T05:02:15.727506+00:00",
@@ -3412,7 +3418,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T15:17:46.990124+00:00"
+      "retry_after": "2026-12-20T15:46:59.486944+00:00"
     },
     "43c3e6548d291bcef014b871a8e1649d3c92227ae7037fe0241431f9f550d786": {
       "created_at": "2026-11-21T07:52:04.205387+00:00",
@@ -4228,7 +4234,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T15:17:46.990124+00:00"
+      "retry_after": "2026-12-20T15:46:59.486944+00:00"
     },
     "53b53433f600c1ad0a6888d7c1e4f4d6a9d3ccbb83886051e8262b1853a2c52d": {
       "created_at": "2026-11-23T11:32:25.825761+00:00",
@@ -4564,10 +4570,13 @@
       }
     },
     "5a20bd778abb5d0fe95043339f06c4a534b07ea56de1a9ee6323c6c1aa266cf4": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T15:32:08.347044+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T15:17:48.756927+00:00"
+      "result": {
+        "clean_title": "Rangers vs Islanders",
+        "description": "Coverage of Rangers against Islanders.",
+        "raw": "Rangers @ Islanders"
+      }
     },
     "5a4cc0b66c30ad65abefa3dec435836e0b838b063dabff12079647a07af51ba9": {
       "created_at": "2026-12-16T12:02:17.221391+00:00",
@@ -4588,10 +4597,13 @@
       }
     },
     "5a637f630c7cf6b869b7b2279dff94f893706fc314f36de50414817d9d63fe6b": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T15:32:08.347048+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T15:17:48.756927+00:00"
+      "result": {
+        "clean_title": "RedZone Week 15",
+        "description": "Coverage of RedZone Week 15.",
+        "raw": "RedZone - Week 15"
+      }
     },
     "5a935601dd4280bf807d2d171f65e837c031479d3b0766f8e674cf4ee00b7d7e": {
       "created_at": "2026-11-27T22:56:52.123853+00:00",
@@ -4999,10 +5011,13 @@
       }
     },
     "634da34e000549f779db47e0242ad20326e9724729934c6c07aed5ad903b81be": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T15:32:08.347042+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T15:17:48.756927+00:00"
+      "result": {
+        "clean_title": "RS Berkane vs US Touarga",
+        "description": "Coverage of RS Berkane against US Touarga.",
+        "raw": "RS Berkane vs. US Touarga"
+      }
     },
     "6360223fedde2f01d66d453b0bbcaf379723324228a7cbc5377025a2e3e3559e": {
       "created_at": "2026-11-29T12:34:12.637829+00:00",
@@ -5926,7 +5941,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T15:17:47.598810+00:00"
+      "retry_after": "2026-12-20T15:47:00.127891+00:00"
     },
     "7538d45b78333f800c9b6de9eff5321ee340d800837ca4e161445867654a3c85": {
       "created_at": "2026-12-18T13:32:01.008426+00:00",
@@ -6175,7 +6190,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T15:17:47.598810+00:00"
+      "retry_after": "2026-12-20T15:47:00.127891+00:00"
     },
     "7a40933ce3b2226683fd87f83732dcfbcd2cac1c31d34bf99d8e13416ceec85e": {
       "created_at": "2026-11-22T05:36:53.443921+00:00",
@@ -6667,7 +6682,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T15:17:46.990124+00:00"
+      "retry_after": "2026-12-20T15:46:59.486944+00:00"
     },
     "840d95be2bbb59cbfea13140462114287d684aac507f838c26c205176f4fb412": {
       "created_at": "2026-12-06T18:15:37.751244+00:00",
@@ -6769,10 +6784,13 @@
       }
     },
     "85c15d0792c857e6899d8bfc23c60c140377746a19198440491f3bb9d5d85b7a": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T15:32:01.424129+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T15:17:48.184146+00:00"
+      "result": {
+        "clean_title": "Lions vs Vikings (Spanish Broadcast)",
+        "description": "Coverage of Lions against Vikings (Spanish Broadcast).",
+        "raw": "Lions @ Vikings (Spanish Broadcast)"
+      }
     },
     "86214658152c61a706e032010a112a9d870dd46ab9c74b4485589be7e8ae796d": {
       "created_at": "2026-12-17T05:02:39.554265+00:00",
@@ -6859,7 +6877,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T15:17:47.598810+00:00"
+      "retry_after": "2026-12-20T15:47:00.127891+00:00"
     },
     "87a83034ebdd6102c0618e880a8789ac894873f8addf54a31099abcca016e690": {
       "created_at": "2026-11-27T22:56:52.123842+00:00",
@@ -6928,7 +6946,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T15:17:47.598810+00:00"
+      "retry_after": "2026-12-20T15:47:00.127891+00:00"
     },
     "89267b310276137ec5bf7a442794ee9262f2ff3eb8a36cb7cbd4d2103cf31079": {
       "created_at": "2026-12-20T13:47:26.190716+00:00",
@@ -7120,10 +7138,13 @@
       }
     },
     "8c567e99d328b326ebb1cd96331bf87069ada0c1dfb58c600276360a7966c154": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T15:32:08.347035+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T15:17:48.756927+00:00"
+      "result": {
+        "clean_title": "Portland State vs Oregon",
+        "description": "Coverage of Portland State against Oregon.",
+        "raw": "Portland State @ Oregon"
+      }
     },
     "8c730c9bbe3a8c46730e9ce7c11f2f2547533b23be9d4e545e3420f76ae52fc9": {
       "created_at": "2026-12-15T05:02:06.737973+00:00",
@@ -7171,10 +7192,13 @@
       }
     },
     "8d308a8374e362093427b992aa79642bcf812d61bf573d231f03078d9bdd1ed7": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T15:32:01.424125+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T15:17:48.184146+00:00"
+      "result": {
+        "clean_title": "Lightning vs Red Wings",
+        "description": "Coverage of Lightning against Red Wings.",
+        "raw": "Lightning @ Red Wings"
+      }
     },
     "8d5044f3d3b4d54149696cee18e3d67ef8327cf80b0138f52fc85064cb1f890d": {
       "created_at": "2026-12-12T14:02:21.869719+00:00",
@@ -7375,10 +7399,13 @@
       }
     },
     "927eb1578ec2f8464d5f4b99d040e1f69a47c3becdc7a05d86c5f28576432218": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T15:32:01.424131+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T15:17:48.184146+00:00"
+      "result": {
+        "clean_title": "Lions vs Vikings (U.S., French, German, Japanese or Portuguese Game Commentary)",
+        "description": "Coverage of Lions against Vikings (U.S., French, German, Japanese or Portuguese Game Commentary).",
+        "raw": "Lions @ Vikings (U.S., French, German, Japanese or Portuguese Game Commentary)"
+      }
     },
     "92882211d79160b31b550a153b62eac46e348d6526754d36393033ffa17fb269": {
       "created_at": "2026-12-18T15:01:57.939170+00:00",
@@ -7507,10 +7534,13 @@
       }
     },
     "9514b51ff74f0b4c535a73e1635acd3add3880a5ae0ca184a61e89056ae8e536": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T15:32:01.424127+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T15:17:48.184146+00:00"
+      "result": {
+        "clean_title": "Lions vs Vikings",
+        "description": "Coverage of Lions against Vikings.",
+        "raw": "Lions @ Vikings"
+      }
     },
     "952e32525f50274bc9da32466be2a67041e8b32021b598a4170fb9db814d63fa": {
       "created_at": "2026-12-18T17:31:44.581606+00:00",
@@ -7864,10 +7894,13 @@
       }
     },
     "9ae7cf05f7d3ff6e46f0df217e40b847d0291e9eb1848ef1d564dc5f6546797e": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T15:32:01.424135+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T15:17:48.184146+00:00"
+      "result": {
+        "clean_title": "Manchester Basketball vs Newcastle Eagles",
+        "description": "Basketball coverage of Manchester Basketball against Newcastle Eagles.",
+        "raw": "Manchester Basketball vs. Newcastle Eagles"
+      }
     },
     "9b5d467393e6015bdbc315e10269f940f35ac438e8c81191214c40c12bbb8afc": {
       "created_at": "2026-12-08T20:51:43.594318+00:00",
@@ -8728,7 +8761,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T15:17:47.598810+00:00"
+      "retry_after": "2026-12-20T15:47:00.127891+00:00"
     },
     "aca76288e57290a978dbf2650964522e4d467e06ea25adda5324089c48d6fb4d": {
       "created_at": "2026-11-21T05:35:11.812301+00:00",
@@ -8977,7 +9010,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T15:17:47.598810+00:00"
+      "retry_after": "2026-12-20T15:47:00.127891+00:00"
     },
     "b182ff51dcda7b973558d647ea9071ea0f40cec844982f87a5061d75140c54ae": {
       "created_at": "2026-12-10T09:58:44.664551+00:00",
@@ -9352,7 +9385,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T15:17:47.598810+00:00"
+      "retry_after": "2026-12-20T15:47:00.127891+00:00"
     },
     "b9826b2ae12aba36277594092e673e95cfe3432508bf40ec693c832358ccbf22": {
       "created_at": "2026-12-12T12:02:21.178301+00:00",
@@ -9367,7 +9400,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T15:17:47.598810+00:00"
+      "retry_after": "2026-12-20T15:47:00.127891+00:00"
     },
     "b9ae7442143eab544d7d34c4ed638524390c72733428d34dba9fa51d945275b7": {
       "created_at": "2026-11-30T14:26:37.773172+00:00",
@@ -9460,10 +9493,13 @@
       }
     },
     "bc5eba2e04e41d1d6df21697f67c34a7488cd8e13df044896485fe6f168d47b1": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T15:32:08.347052+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T15:17:48.756927+00:00"
+      "result": {
+        "clean_title": "Reyer Venezia vs Olimpia Milano",
+        "description": "Coverage of Reyer Venezia against Olimpia Milano.",
+        "raw": "Reyer Venezia vs. Olimpia Milano"
+      }
     },
     "bc9052f637ea7150ad77b589b9f242887bfcc4d98f53d6c036196a127afddc51": {
       "created_at": "2026-12-13T10:32:06.768722+00:00",
@@ -9703,7 +9739,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T15:17:46.990124+00:00"
+      "retry_after": "2026-12-20T15:46:59.486944+00:00"
     },
     "c1468d9b882b929ba07c427f58ca48f74ecadd7347d104d50d0f2d1dbe92be1e": {
       "created_at": "2026-12-17T16:01:51.487243+00:00",
@@ -10012,16 +10048,19 @@
       }
     },
     "c6a4459a27d627ea7d032c151c3bcba1fc02456c4cd8780093d8d40b133f60b8": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T15:32:08.347046+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T15:17:48.756927+00:00"
+      "result": {
+        "clean_title": "Ravens vs Steelers",
+        "description": "Coverage of Ravens against Steelers.",
+        "raw": "Ravens @ Steelers"
+      }
     },
     "c6c1a7286da6a8e7c6b827071a4a18d1bc24bdae332e9d91b1a186f0c5061de9": {
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T15:17:46.990124+00:00"
+      "retry_after": "2026-12-20T15:46:59.486944+00:00"
     },
     "c6ce367085df77aef677b0d7179d5536d01a47a8c9cb535f8dbe4f001ef51008": {
       "created_at": "2026-12-05T11:10:47.095353+00:00",
@@ -10303,10 +10342,13 @@
       }
     },
     "cb843a39ab230cf78a1eb807d5865c6601ef738e21b6c53e0cc6238709f8777a": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T15:32:01.424133+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T15:17:48.184146+00:00"
+      "result": {
+        "clean_title": "Liverpool vs Bristol Flyers",
+        "description": "Coverage of Liverpool against Bristol Flyers.",
+        "raw": "Liverpool vs. Bristol Flyers"
+      }
     },
     "cba1de49ed07ede8b0a1dbf03a492870290160fff7ec8148408c1a27678f36e1": {
       "created_at": "2026-11-27T22:56:52.123849+00:00",
@@ -10834,7 +10876,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T15:17:46.990124+00:00"
+      "retry_after": "2026-12-20T15:46:59.486944+00:00"
     },
     "d476fb4de192f45c82dad7191e5ae2f21f756d21f67460f00b137441911ae249": {
       "created_at": "2026-12-19T05:02:04.421997+00:00",
@@ -11620,10 +11662,13 @@
       }
     },
     "e50a133b76a4b47b9f1967329229827966585a02f89703bc741f1f5f515b9e96": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T15:32:01.424103+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T15:17:48.184146+00:00"
+      "result": {
+        "clean_title": "Le Mans vs Limoges",
+        "description": "Coverage of Le Mans against Limoges.",
+        "raw": "Le Mans vs. Limoges"
+      }
     },
     "e54023a8946fa2c8ca74b53cdfce87864d6b2979ed1efea5637a8974c22b068e": {
       "created_at": "2026-11-22T05:36:34.912620+00:00",
@@ -11635,10 +11680,13 @@
       }
     },
     "e5899f84c22bc1819ab048f36ddda6c029340c72ee7d08673af787aa1cb2681b": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T15:32:01.424138+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T15:17:48.184146+00:00"
+      "result": {
+        "clean_title": "Manresa vs Girona",
+        "description": "Coverage of Manresa against Girona.",
+        "raw": "Manresa vs. Girona"
+      }
     },
     "e5c29250b66d02610076de975edc76a66d819c2d00786575171b07e4fa63ecd5": {
       "created_at": "2026-12-04T19:54:41.136726+00:00",
@@ -11743,7 +11791,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T15:17:46.990124+00:00"
+      "retry_after": "2026-12-20T15:46:59.486944+00:00"
     },
     "e795a59de38328e2e25b4e45b8fe54219b64844dfc43ad1a5977800b506c6c40": {
       "created_at": "2026-12-13T11:31:59.864277+00:00",
@@ -11830,7 +11878,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T15:17:46.990124+00:00"
+      "retry_after": "2026-12-20T15:46:59.486944+00:00"
     },
     "e86973d39b7169af274ce9eb775accea3c8f594af2036bd655d94845cd597584": {
       "created_at": "2026-12-12T12:02:17.029633+00:00",
@@ -12187,7 +12235,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T15:17:46.990124+00:00"
+      "retry_after": "2026-12-20T15:46:59.486944+00:00"
     },
     "efb0748a492fa2a999d6cc501a9c377076d362191de8480edb8894e444c2637f": {
       "created_at": "2026-11-28T14:31:23.786717+00:00",
@@ -12346,7 +12394,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T15:17:47.598810+00:00"
+      "retry_after": "2026-12-20T15:47:00.127891+00:00"
     },
     "f28513df103dd337d840bc4b2718c962d06721b22fc0902f677d4b8432c82f9d": {
       "created_at": "2026-12-14T15:02:47.707325+00:00",
@@ -12619,10 +12667,13 @@
       }
     },
     "f73bd883e97785440e551ec0b51ced9ecd395537acbc027d8021eace93c25f45": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T15:32:08.347050+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T15:17:48.756927+00:00"
+      "result": {
+        "clean_title": "Reggiana vs Virtus Bologna",
+        "description": "Coverage of Reggiana against Virtus Bologna.",
+        "raw": "Reggiana vs. Virtus Bologna"
+      }
     },
     "f74792e4ace117e69fb2f5e00b5e7f688927216f8c91bfee702bd520e423ef52": {
       "created_at": "2026-12-04T11:16:02.198157+00:00",
@@ -13003,10 +13054,13 @@
       }
     },
     "fde6396c1b5547aaa8824424aabb3602af5073be00a8aabebc15e775b2e34e01": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T15:32:01.424122+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T15:17:48.184146+00:00"
+      "result": {
+        "clean_title": "Leicester Riders vs Cheshire Phoenix",
+        "description": "Coverage of Leicester Riders against Cheshire Phoenix.",
+        "raw": "Leicester Riders vs. Cheshire Phoenix"
+      }
     },
     "fe1556c884e0b9078df0168fdfdc78e8fe65cf51353bbc78e341e0cd025875d8": {
       "created_at": "2026-12-19T14:01:59.582586+00:00",
@@ -13108,10 +13162,13 @@
       }
     },
     "fef1d97834dbb1fff466993653d65fa873e1fbdd9ea6be080031365551d01e6f": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T15:32:08.347039+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T15:17:48.756927+00:00"
+      "result": {
+        "clean_title": "Predators vs Devils",
+        "description": "Coverage of Predators against Devils.",
+        "raw": "Predators @ Devils"
+      }
     },
     "ff0a59f9113844292a2d0f7a9ceb6d1317be853c0123848f8b2d7d49966e4f45": {
       "created_at": "2026-12-20T13:32:21.384569+00:00",
@@ -13123,10 +13180,13 @@
       }
     },
     "ff28a1a74595b990e6665d630741ad6bbc559df35e7314c0649acd14833d143d": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T15:32:01.424119+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T15:17:48.184146+00:00"
+      "result": {
+        "clean_title": "Leader Foor Academie vs FC OSA",
+        "description": "Coverage of Leader Foor Academie against FC OSA.",
+        "raw": "Leader Foor Academie vs. FC OSA"
+      }
     },
     "ff552e87f9796a5d4cbcf5e7b06a13558e13c5d7e868b96c8e898aa34cd25f97": {
       "created_at": "2026-12-15T06:32:23.866051+00:00",
