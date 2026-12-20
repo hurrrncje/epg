@@ -5077,10 +5077,13 @@
       }
     },
     "6771ad9545e6cdb2a206ef6b763c78e002de019c000a255ffe9f262cc07aff85": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T00:32:33.484025+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T00:17:43.383706+00:00"
+      "result": {
+        "clean_title": "Blues at Capitals",
+        "description": "Coverage of Blues at Capitals.",
+        "raw": "Blues @ Capitals"
+      }
     },
     "6780251b3a9509847bfca5f52297e35ea85495dff1afc33fd69705132bec4119": {
       "created_at": "2026-11-27T14:19:55.229562+00:00",
@@ -7738,10 +7741,13 @@
       }
     },
     "9db4a4e9610d40260ca851a7fa63ad66f6e65e009b9c288b517b8328ba5a963b": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T00:32:33.484005+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T00:17:43.383706+00:00"
+      "result": {
+        "clean_title": "Bears at Bills",
+        "description": "Coverage of Bears at Bills.",
+        "raw": "Bears @ Bills"
+      }
     },
     "9db8e38a23e4b7cc886bca7447919b6dfac0a78de4710f3f67a105ce295cb946": {
       "created_at": "2026-12-03T21:49:14.593434+00:00",
@@ -8464,10 +8470,13 @@
       }
     },
     "ac8d29c9029b4bb422bdb513166d4e8d70900ff7ead690d899bbd612e2c165d8": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T00:32:33.484029+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T00:17:43.383706+00:00"
+      "result": {
+        "clean_title": "Stars at Jets",
+        "description": "Coverage of Stars at Jets.",
+        "raw": "Stars @ Jets"
+      }
     },
     "aca76288e57290a978dbf2650964522e4d467e06ea25adda5324089c48d6fb4d": {
       "created_at": "2026-11-21T05:35:11.812301+00:00",
@@ -9865,10 +9874,13 @@
       }
     },
     "c91145db660bfd123f8cbf6f8203fc9846f2f294ae243a5d53ebc86ceda7f3d9": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T00:32:33.484035+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T00:17:43.383706+00:00"
+      "result": {
+        "clean_title": "Washington at Baylor",
+        "description": "Coverage of Washington at Baylor.",
+        "raw": "Washington @ Baylor"
+      }
     },
     "c9367a8b113968d6bd050778b92bafb378969d7cac3337be0b75696d7fffdadb": {
       "created_at": "2026-11-28T21:53:09.745794+00:00",
@@ -10771,10 +10783,13 @@
       }
     },
     "dac1769f62b1cc0ab42a1e27458399080348e0932403e91863b2298339655865": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T00:32:33.484032+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T00:17:43.383706+00:00"
+      "result": {
+        "clean_title": "Villanova at Creighton",
+        "description": "Coverage of Villanova at Creighton.",
+        "raw": "Villanova @ Creighton"
+      }
     },
     "dafbefab8bbfa1c5e49bf80fb25f86d76ecc195563c97658b55e76bb8c4d4bfc": {
       "created_at": "2026-12-13T10:32:18.642226+00:00",
