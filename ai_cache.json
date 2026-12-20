@@ -387,15 +387,6 @@
         "raw": "AZN @ KSU, UGA @ SC, UK @ MIZ, PITT @ LOU"
       }
     },
-    "07f9d510cbef768573a3f1fa7b618a4d9a0a8ca1fa4fb5784902b92d76abb1a7": {
-      "created_at": "2026-11-20T06:37:15.185470+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "BKFC Fight Night Richardson vs Oxendine",
-        "description": "Coverage of BKFC Fight Night Richardson against Oxendine.",
-        "raw": "BKFC Fight Night Richardson v Oxendine"
-      }
-    },
     "0880c6443da49d5b460fda04e1d308c27b555dc316268ba81360ca830e8792bd": {
       "created_at": "2026-12-19T17:31:53.924870+00:00",
       "kind": "live-title",
@@ -745,15 +736,6 @@
         "clean_title": "Utah State vs BYU",
         "description": "Coverage of Utah State against BYU.",
         "raw": "Utah State @ BYU"
-      }
-    },
-    "0e9aff1e8f9d6979400193e744d6df98f4cdbba4c09d0134adcda65e76c18684": {
-      "created_at": "2026-11-20T06:37:15.185496+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Ducks vs Avalanche",
-        "description": "Coverage of Ducks against Avalanche.",
-        "raw": "Ducks @ Avalanche"
       }
     },
     "0ebf726d798687261fe01934fd9591e98516e35b9b95325f969b7502ad5abc08": {
@@ -1582,15 +1564,6 @@
         "clean_title": "Parma vs Fiorentina",
         "description": "Coverage of Parma against Fiorentina.",
         "raw": "Parma vs. Fiorentina"
-      }
-    },
-    "1ff12197f64b67f41e9add634eec7ca7afac89a474a776e6b67696829bd8e5d1": {
-      "created_at": "2026-11-20T06:37:15.185499+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Eastern Illinois vs Illinois",
-        "description": "Coverage of Eastern Illinois against Illinois.",
-        "raw": "Eastern Illinois @ Illinois"
       }
     },
     "1ff4f718f5bc9cabef4b998596d9a21519ed0a32fba65dd36b00c722e9c4ff56": {
@@ -3580,15 +3553,6 @@
         "clean_title": "New Orleans Saints @ Cincinnati Bengals, Baltimore Ravens @ Houston Texans, New York Jets @ Miami Dolphins, RedZone",
         "description": "Coverage of New Orleans Saints against Cincinnati Bengals, Baltimore Ravens @ Houston Texans, New York Jets @ Miami Dolphins, RedZone.",
         "raw": "NO @ CIN, BAL @ HOU, NYJ @ MIA, RedZone"
-      }
-    },
-    "48cd6c1e97d84038457c091c5431e1c8ff3919c109c376fc7ce9d8579589e13e": {
-      "created_at": "2026-11-20T06:37:15.185507+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Islanders vs Jets",
-        "description": "Coverage of Islanders against Jets.",
-        "raw": "Islanders @ Jets"
       }
     },
     "48ced99eb18cc64ff094da0ae88b258c0541ebe431b31ba2cd228e963a632c67": {
@@ -5841,15 +5805,6 @@
         "raw": "RC Kadiogo vs. Majestic FC"
       }
     },
-    "7461912143d4a5e7f7e0fcac41637b46059f324806e198c898a79e24f8116c8c": {
-      "created_at": "2026-11-20T06:37:15.185501+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "FC 334 Gane vs Hokit",
-        "description": "Coverage of FC 334 Gane against Hokit.",
-        "raw": "FC 334 Gane v Hokit - Special Feed"
-      }
-    },
     "746d8c901e6056e125888cd72b89a73b0e32e0c4f7faef18ad21868483993f10": {
       "created_at": "2026-12-17T05:32:01.856791+00:00",
       "kind": "live-title",
@@ -6136,15 +6091,6 @@
         "clean_title": "Club Brugge vs. Westerlo",
         "description": "Coverage of Club Brugge against Westerlo.",
         "raw": "Club Brugge vs. Westerlo"
-      }
-    },
-    "7a3b4e3ee4393a444b03b9a43e1c92c796f5f79ffebdd25452318c83620ed599": {
-      "created_at": "2026-11-20T06:37:15.185505+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Influencer Fight Night Butterbean vs Campbell",
-        "description": "Coverage of Influencer Fight Night Butterbean against Campbell.",
-        "raw": "Influencer Fight Night Butterbean v Campbell"
       }
     },
     "7a40933ce3b2226683fd87f83732dcfbcd2cac1c31d34bf99d8e13416ceec85e": {
@@ -7063,15 +7009,6 @@
         "clean_title": "Players Era 16 - Alabama vs. Baylor",
         "description": "Coverage of Players Era 16 - Alabama against Baylor.",
         "raw": "Players Era 16 - Alabama vs. Baylor"
-      }
-    },
-    "8d3cbf215939f59ca2a53369e49dbecef64384965f33b18592bb3b9aa11aeb9e": {
-      "created_at": "2026-11-20T06:37:15.185491+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Colts vs Texans",
-        "description": "Coverage of Colts against Texans.",
-        "raw": "Colts @ Texans (Spanish Broadcast)"
       }
     },
     "8d5044f3d3b4d54149696cee18e3d67ef8327cf80b0138f52fc85064cb1f890d": {
@@ -8298,15 +8235,6 @@
         "raw": "Oktagon 99 Aras v Flores"
       }
     },
-    "a5f1f99cf8b6b7047c7926a122208126abe7c92cb07e391e52ace229c1cd0280": {
-      "created_at": "2026-11-20T06:37:15.185503+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Fury Challenger Series 18",
-        "description": "Coverage of Fury Challenger Series 18.",
-        "raw": "Fury Challenger Series 18"
-      }
-    },
     "a60bd7e76d3ad81c74ad2c7f131346148a03f1cb5555ddc657cbce63dd302b1b": {
       "created_at": "2026-12-09T17:16:52.161448+00:00",
       "kind": "live-title",
@@ -8971,15 +8899,6 @@
         "clean_title": "College GameDay - Dec 18",
         "description": "Coverage of College GameDay - Dec 18.",
         "raw": "College GameDay - Dec 18"
-      }
-    },
-    "b46bb0fc4112f588ce834a3c695cb53b0a18e9d99876f1a9f25ff28b27e0f993": {
-      "created_at": "2026-11-20T06:37:15.185486+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Colts vs Texans",
-        "description": "Coverage of Colts against Texans.",
-        "raw": "Colts @ Texans (Prime Vision with Next Gen Stats)"
       }
     },
     "b47e9d21d3b259bb79fd9cf6eeb71aab64a80c94a605e67163ad7931c076fbd7": {
@@ -10591,15 +10510,6 @@
         "clean_title": "Panthers vs. Maple Leafs",
         "description": "Coverage of Panthers against Maple Leafs.",
         "raw": "Panthers @ Maple Leafs"
-      }
-    },
-    "d35c677cba739877133a8c8f6907cd00a746c7656c033f477a0a0baa82b96be4": {
-      "created_at": "2026-11-20T06:37:15.185494+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Colts vs Texans",
-        "description": "Coverage of Colts against Texans.",
-        "raw": "Colts @ Texans (US., French, German, Japanese, Portuguese Game Commentary Available)"
       }
     },
     "d394652c1def97a776cb769427d09cf4387d3537925bebb0d489cd814be708b3": {
