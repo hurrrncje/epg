@@ -297,6 +297,12 @@
         "raw": "Henry vs. Collard"
       }
     },
+    "0659972e355e63dd31b8df6cbea8df8637b788f7e85a9e77754885850d51bf3c": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-20T05:02:53.651444+00:00"
+    },
     "06720df24416d3bc3c09252fc44343f9af6717dc0c570f48ce6fa9c052e7955e": {
       "created_at": "2026-11-29T12:34:08.806880+00:00",
       "kind": "live-title",
@@ -520,6 +526,15 @@
         "clean_title": "US Forces Armées vs. FocuSport FC",
         "description": "Coverage of US Forces Armées against FocuSport FC.",
         "raw": "US Forces Armées vs. FocuSport FC"
+      }
+    },
+    "0afa13795936fbc88ce5d74d88756bd205709a31efef410948c230561bae0bc3": {
+      "created_at": "2026-12-20T05:02:42.556135+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "AEW Worlds End",
+        "description": "Coverage of AEW Worlds End.",
+        "raw": "AEW Worlds End"
       }
     },
     "0b3d5b75964534224651d3e5f3370933e495445ea833dace1727baf35b3c8572": {
@@ -828,6 +843,12 @@
         "raw": "Kraken @ Predators"
       }
     },
+    "10eb7caa3804cfb30f59de9487df65b07a8f4c3cede12798fd21e449977d510c": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-20T05:02:53.651444+00:00"
+    },
     "116763bc92bfdd79a2191429884655e3811c674672a0b9b68d070af4463919f8": {
       "created_at": "2026-12-19T05:02:06.841490+00:00",
       "kind": "live-title",
@@ -953,6 +974,12 @@
         "description": "Coverage of Bubali against Nacional.",
         "raw": "Bubali vs. Nacional"
       }
+    },
+    "144bedfba9f58ef8d1b7bbfda0b3076bceca86b676ef0640268850f87def4af4": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-20T05:02:53.651444+00:00"
     },
     "1484dd88f68c75970d64caf6ab0bddca80d227781725ab44462ba9521b275cee": {
       "created_at": "2026-11-27T22:56:46.958883+00:00",
@@ -1168,6 +1195,21 @@
         "clean_title": "Ports Authority FC vs Western United FC",
         "description": "Coverage of Ports Authority FC against Western United FC.",
         "raw": "Ports Authority FC vs. Western United FC"
+      }
+    },
+    "194e1c52be95cae5ca3fd2f5f6964de6b4af276525a4af26c65eb3534057c7ab": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-20T05:02:53.651444+00:00"
+    },
+    "195bbbc36f391e7f37ccad006ce8ecea46f2aa8301b25c161cd0bc13d2f7061a": {
+      "created_at": "2026-12-20T05:02:42.556140+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "BKB 63 Nelson vs Montgomery",
+        "description": "Coverage of BKB 63 Nelson against Montgomery.",
+        "raw": "BKB 63 Nelson v Montgomery"
       }
     },
     "197a2092c2cf2147cc5a115297d5e4c189f6ef995de0bc0654f21f2c01073494": {
@@ -1863,6 +1905,15 @@
         "raw": "Kentucky @ Missouri"
       }
     },
+    "2554851228ef356542979f501e34fae3a9c0d3d5435d66590715a0b11521ea3b": {
+      "created_at": "2026-12-20T05:02:42.556148+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "GCW Highest In The Room",
+        "description": "Coverage of GCW Highest In The Room.",
+        "raw": "GCW Highest In The Room"
+      }
+    },
     "2583a12495ed72e41aa76974887912a9d710f2ba9e5cc458acb4a81d8fff177d": {
       "created_at": "2026-11-26T13:08:33.122777+00:00",
       "kind": "live-title",
@@ -1924,6 +1975,15 @@
         "clean_title": "Steelers vs. Jaguars",
         "description": "Coverage of Steelers against Jaguars.",
         "raw": "Steelers @ Jaguars"
+      }
+    },
+    "265473a18eb9af32e0e55df86c8bfc05ce952a758987409fa584ee5cbd8f0629": {
+      "created_at": "2026-12-20T05:02:42.556141+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Bears vs Bills",
+        "description": "Coverage of Bears against Bills.",
+        "raw": "Bears @ Bills"
       }
     },
     "265f09f61ccf6e3e5e7b3ab200b6ac73c108cbea20627ed59c8c7c03d2e44383": {
@@ -2456,6 +2516,12 @@
         "description": "Coverage of Rangers against Hurricanes.",
         "raw": "Rangers @ Hurricanes"
       }
+    },
+    "2fa9f70cdf3028ff38b491056e9b43189c437bd47f2cb7f95b3c310987ff9ae2": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-20T05:02:53.651444+00:00"
     },
     "300e41938542298430bc02634fa95732af87c4be6c10e2f061fadd318bf42ea9": {
       "created_at": "2026-12-08T16:28:01.293660+00:00",
@@ -4536,6 +4602,15 @@
         "raw": "BKFC Fight Night Myrtle Beach: Richardson vs. Oxendine"
       }
     },
+    "5ab8ac14dd0aa7faf4d64815991f5da5f40b9bd3bf827d0d750641a213367d62": {
+      "created_at": "2026-12-20T05:02:42.556143+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Blues vs Capitals",
+        "description": "Coverage of Blues against Capitals.",
+        "raw": "Blues @ Capitals"
+      }
+    },
     "5b27a5c4d2310f4b705082416eeed3722da4a4b35288aa9b22552d9bc2d180eb": {
       "created_at": "2026-11-28T21:53:09.745799+00:00",
       "kind": "live-title",
@@ -4562,6 +4637,12 @@
         "description": "Coverage of SC against CLEM, USC vs UCLA, GT vs UGA, CNC vs BYU.",
         "raw": "SC @ CLEM, USC @ UCLA, GT @ UGA, CNC @ BYU"
       }
+    },
+    "5bab35019d67fede44f38780bb8b5f013e0540ddb896d19ec60e571d07dfbaea": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-20T05:02:53.651444+00:00"
     },
     "5c227bd62571762b450a73ea1ef0e7fd977d14c7b7e180ae6b0dbd865db0f56f": {
       "created_at": "2026-12-03T21:49:14.593440+00:00",
@@ -4959,6 +5040,15 @@
         "raw": "Chile vs. Dominican Republic"
       }
     },
+    "649dd280cca678f56066422302149c8c38f16dceedc6df49bb66703d6c80d034": {
+      "created_at": "2026-12-20T05:02:42.556137+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "AEW Worlds End 2026",
+        "description": "Coverage of AEW Worlds End 2026.",
+        "raw": "AEW Worlds End 2026"
+      }
+    },
     "64aefccf5323c312bc5c92e3b38ba1f7f60cb4598ca0cc2396caf0a014f48536": {
       "created_at": "2026-12-11T21:25:07.904619+00:00",
       "kind": "live-title",
@@ -4985,6 +5075,12 @@
         "description": "Coverage of Central FC against Point Fortin Civic.",
         "raw": "Central FC vs. Point Fortin Civic"
       }
+    },
+    "65e8f79c60d7d09a68fffce7140e4dbf68d03c7aecad16ac8e56b6312746f210": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-20T05:02:53.651444+00:00"
     },
     "65ee3e1c3275f5aae6e8917c06f5734a0b751fa55a213965bd6b6801b51b55a5": {
       "created_at": "2026-11-29T12:34:08.806874+00:00",
@@ -5164,6 +5260,15 @@
         "clean_title": "Oilers vs. Lightning",
         "description": "Coverage of Oilers against Lightning.",
         "raw": "Oilers @ Lightning"
+      }
+    },
+    "69a417f702c42af41ffa7e31084c397fb3dc77f03417b92d5e148c51a12edd56": {
+      "created_at": "2026-12-20T05:02:42.556147+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Canadiens vs Wild",
+        "description": "Coverage of Canadiens against Wild.",
+        "raw": "Canadiens @ Wild"
       }
     },
     "69fdb68e37b3da437b65bd70c6ad77753ad406dedc90d20d815efa08ea0ed9df": {
@@ -6039,6 +6144,12 @@
         "raw": "AEW Saturday Tailgate Brawl"
       }
     },
+    "7a938ca0b6348a350c53832f11ce2de5f94725ce7cb689f0478cfb7df017ca93": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-20T05:02:53.651444+00:00"
+    },
     "7a9bb217dd2a4d5e93a368e141304e7153a400c8bcdf2ac2e3222defcd442580": {
       "created_at": "2026-12-04T19:54:41.136729+00:00",
       "kind": "live-title",
@@ -6604,6 +6715,15 @@
         "clean_title": "Red Lions vs FCB Nyasa Big Bullets",
         "description": "Coverage of Red Lions against FCB Nyasa Big Bullets.",
         "raw": "Red Lions vs. FCB Nyasa Big Bullets"
+      }
+    },
+    "8678a05402b2c45089994d35b10f0ba64647869c60b54ea5ef596188dc41627a": {
+      "created_at": "2026-12-20T05:02:42.556144+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Texas Tech vs Miami",
+        "description": "Coverage of Texas Tech against Miami.",
+        "raw": "CFP First Round: Texas Tech @ Miami"
       }
     },
     "86be950e87f871fd09feac46934de31ba874867f61a72ec1e31869bd01919e67": {
@@ -8019,6 +8139,12 @@
         "raw": "4 Cyl Nationals Cherokee"
       }
     },
+    "a38e556701e9253d0316b56d7c8ae3622d22df6d0ea10edd19859814a060d500": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-20T05:02:53.651444+00:00"
+    },
     "a39b9d26388a5a359875bfd8c064f1857263f2b866aa3d1724c4252887e0ae60": {
       "created_at": "2026-12-13T11:32:03.347817+00:00",
       "kind": "live-title",
@@ -9359,6 +9485,12 @@
         "description": "Coverage of AS Kayes against CS Bamako.",
         "raw": "AS Kayes vs. CS Bamako"
       }
+    },
+    "c0ac329a2f3268df9fa55908b8457ffb2b8b32b8bf0b7cf7ca29d72273a078df": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-20T05:02:53.651444+00:00"
     },
     "c0e9a5c16aa33d854ece2f656e7e7d23e2be910539420cc765006c9c9a8ac590": {
       "created_at": "2026-12-12T12:32:04.233804+00:00",
@@ -11826,6 +11958,15 @@
         "raw": "APR WFC vs. Police WFC"
       }
     },
+    "ee3a70fe6a523f674d8006bc927002004457f1e9f2ad675ff5adbe1f1a1bb98a": {
+      "created_at": "2026-12-20T05:02:42.556146+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Cage Fury FC 163",
+        "description": "Coverage of Cage Fury FC 163.",
+        "raw": "Cage Fury FC 163"
+      }
+    },
     "eee28db106ab631168aa3d661ff019c821a2dcf1f243bfd23535dfd0bbe905de": {
       "created_at": "2026-11-21T05:35:11.812310+00:00",
       "kind": "live-title",
@@ -11896,6 +12037,15 @@
         "clean_title": "Dick Vitale Invitational: West Virginia vs North Carolina",
         "description": "Coverage of Dick Vitale Invitational: West Virginia against North Carolina.",
         "raw": "Dick Vitale Invitational: West Virginia vs. North Carolina"
+      }
+    },
+    "f09ad72f4a1373401813d88398ad8444910bc4db6ad0db1dc48b0a4d1dfb7423": {
+      "created_at": "2026-12-20T05:02:42.556117+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "AEW Saturday Tailgate Brawl",
+        "description": "Coverage of AEW Saturday Tailgate Brawl.",
+        "raw": "AEW Saturday Tailgate Brawl"
       }
     },
     "f0ad38b3526a7d0b0c1674020014390c339e3526e4b0019d5010b12b14bb41eb": {
@@ -12781,6 +12931,9 @@
       }
     }
   },
-  "provider_cooldowns": {},
+  "provider_cooldowns": {
+    "gemini": "2026-12-20T11:02:34.522323+00:00",
+    "groq": "2026-12-20T05:02:53.651444+00:00"
+  },
   "version": 1
 }
