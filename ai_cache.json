@@ -198,15 +198,6 @@
         "raw": "San Marino Academy U22 vs. Murata"
       }
     },
-    "04371164fb471e337902bbd19233c0c7118b53ab398ae62944d471654f09ba04": {
-      "created_at": "2026-11-20T18:37:11.300358+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Sydney, Nova Scotia - Day 4 - Draw 15",
-        "description": "Coverage of Sydney, Nova Scotia - Day 4 - Draw 15.",
-        "raw": "Sydney, Nova Scotia - Day 4 - Draw 15"
-      }
-    },
     "045684fb8f32d3fec808424a52fc5e20304a5cf257a5761dc943107710ee7041": {
       "created_at": "2026-11-30T14:26:37.773165+00:00",
       "kind": "live-title",
@@ -436,7 +427,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T18:47:54.962330+00:00"
+      "retry_after": "2026-12-20T19:04:51.735930+00:00"
     },
     "08b8ca113c79b9112d0405cd146edb2e35260ceb8cfe0916c16d24a6f30f13e8": {
       "created_at": "2026-12-18T23:02:43.131972+00:00",
@@ -490,15 +481,6 @@
         "clean_title": "Spain U17 vs Fiji U17",
         "description": "Coverage of Spain U17 against Fiji U17.",
         "raw": "Spain U17 vs. Fiji U17"
-      }
-    },
-    "09b1be5fd15ffcd2f5df68dc893a358f511ba3218d6c2b11963c254b98d68873": {
-      "created_at": "2026-11-20T18:37:11.300362+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "UAE President's Cup",
-        "description": "Coverage of UAE President's Cup.",
-        "raw": "UAE President Cup"
       }
     },
     "09d9fce4382c25c0522fe898b80df95a5fa3f83e7ab883525d82d08a7f68004e": {
@@ -928,7 +910,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T18:47:54.284018+00:00"
+      "retry_after": "2026-12-20T19:04:51.210813+00:00"
     },
     "1285801457424ca45dfe558400d03779bc508659027f0dda0b473ce758f7f8d8": {
       "created_at": "2026-12-19T14:01:59.582575+00:00",
@@ -1027,15 +1009,6 @@
         "clean_title": "Costa Rica U17 vs Brazil U17",
         "description": "Coverage of Costa Rica U17 against Brazil U17.",
         "raw": "Costa Rica U17 vs. Brazil U17"
-      }
-    },
-    "1491299f227c9b6c40b9af6f707b7dcdd13782c7f5edcbeafb33f96c1578979e": {
-      "created_at": "2026-11-20T18:36:59.266890+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Bullom Stars FC vs Wusum Stars FC",
-        "description": "Coverage of Bullom Stars FC against Wusum Stars FC.",
-        "raw": "Bullom Stars FC vs. Wusum Stars FC"
       }
     },
     "14b20362b7a5d72998f5d46b4ecd91d80360f31b1dba8fd730301bfa1d6232a2": {
@@ -1515,15 +1488,6 @@
         "raw": "Southern @ Oregon"
       }
     },
-    "1e580fb5cdeb5e5eaddbc6c59f3e8d82aee97a93db2441ee018a9f5aa4eed306": {
-      "created_at": "2026-11-20T18:37:11.300320+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Spain U17 vs China PR U17",
-        "description": "Coverage of Spain U17 against China PR U17.",
-        "raw": "Spain U17 vs. China PR U17"
-      }
-    },
     "1e74fc7300639c8a85377ba2ca1e0e28a68ee4157962b5df86e27c4b54c63c83": {
       "created_at": "2026-11-30T14:26:36.033910+00:00",
       "kind": "live-title",
@@ -1873,15 +1837,6 @@
         "clean_title": "Islanders vs. Flyers",
         "description": "Coverage of Islanders against Flyers.",
         "raw": "Islanders @ Flyers"
-      }
-    },
-    "2464a2c3c6ae234afceb96bfaa48624e9ab05a29daa39ab6ada69f63f8eebb38": {
-      "created_at": "2026-11-20T18:36:59.266900+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Chorale Roanne vs Limoges",
-        "description": "Coverage of Chorale Roanne against Limoges.",
-        "raw": "Chorale Roanne vs. Limoges"
       }
     },
     "24a113f2b4017ad423925b5e4557aeb19e1b3218379833b0b8f234bdbe4f211e": {
@@ -2748,15 +2703,6 @@
         "raw": "JCSA Board of Directors Cup"
       }
     },
-    "34fdea7f30e252a7d5c91b10113291560637a99ae6033317c55c4f3549edb083": {
-      "created_at": "2026-11-20T18:36:59.266887+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Bristol Flyers vs Cheshire Phoenix",
-        "description": "Coverage of Bristol Flyers against Cheshire Phoenix.",
-        "raw": "Bristol Flyers vs. Cheshire Phoenix"
-      }
-    },
     "356dddd4b86de51a064c740dd34dff85eb4f06a6c42e924818b348b1e587bd31": {
       "created_at": "2026-12-19T14:02:37.334049+00:00",
       "kind": "live-title",
@@ -3061,15 +3007,6 @@
         "clean_title": "Lara vs Tszyu",
         "description": "Coverage of Lara against Tszyu.",
         "raw": "Lara vs. Tszyu"
-      }
-    },
-    "3c0590fe6a3acbda26da8479956b4682b2a35c1c14ef4f5f7ad6812dec6f083c": {
-      "created_at": "2026-11-20T18:36:59.266898+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Charleston Classic: Oklahoma State vs Minnesota",
-        "description": "Coverage of Charleston Classic: Oklahoma State against Minnesota.",
-        "raw": "Charleston Classic: Oklahoma State vs. Minnesota"
       }
     },
     "3c09420e270572e4ea61d1dd781871f2cd708d4ed3317de3ee0ee4054194e14c": {
@@ -3418,7 +3355,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T18:47:54.284018+00:00"
+      "retry_after": "2026-12-20T19:04:51.210813+00:00"
     },
     "43c3e6548d291bcef014b871a8e1649d3c92227ae7037fe0241431f9f550d786": {
       "created_at": "2026-11-21T07:52:04.205387+00:00",
@@ -4234,7 +4171,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T18:47:54.284018+00:00"
+      "retry_after": "2026-12-20T19:04:51.210813+00:00"
     },
     "53b53433f600c1ad0a6888d7c1e4f4d6a9d3ccbb83886051e8262b1853a2c52d": {
       "created_at": "2026-11-23T11:32:25.825761+00:00",
@@ -4405,15 +4342,6 @@
         "clean_title": "Dallas Stars vs Seattle Kraken",
         "description": "Coverage of Dallas Stars against Seattle Kraken.",
         "raw": "Stars @ Kraken"
-      }
-    },
-    "56891313134fb3bfb86ed3cda789339060581faa9ef86a86e6c023aa8c0eddf5": {
-      "created_at": "2026-11-20T18:36:59.266864+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Belgium U17 vs Vietnam U17",
-        "description": "Coverage of Belgium U17 against Vietnam U17.",
-        "raw": "Belgium U17 vs. Vietnam U17"
       }
     },
     "56f2887c84885074401c0e8c97799bdb5c60e2bdaaafc90bd7be8f19db9f4c2d": {
@@ -4972,15 +4900,6 @@
         "clean_title": "Blue Jackets vs Hurricanes",
         "description": "Coverage of Blue Jackets against Hurricanes.",
         "raw": "Blue Jackets @ Hurricanes"
-      }
-    },
-    "62dc1985fe8fcdbdf49403cef2730001337eb0c5315abaf4f90072ae5093e1f7": {
-      "created_at": "2026-11-20T18:36:59.266896+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Charleston Classic: Northwestern vs Virginia Tech",
-        "description": "Coverage of Charleston Classic: Northwestern against Virginia Tech.",
-        "raw": "Charleston Classic: Northwestern vs. Virginia Tech"
       }
     },
     "62fd5cd4a576332c227e701d7f2bda008b2fc8f5458d22e9002c371dcd7367a4": {
@@ -5941,7 +5860,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T18:47:54.962330+00:00"
+      "retry_after": "2026-12-20T19:04:51.735930+00:00"
     },
     "7538d45b78333f800c9b6de9eff5321ee340d800837ca4e161445867654a3c85": {
       "created_at": "2026-12-18T13:32:01.008426+00:00",
@@ -6190,7 +6109,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T18:47:54.962330+00:00"
+      "retry_after": "2026-12-20T19:04:51.735930+00:00"
     },
     "7a40933ce3b2226683fd87f83732dcfbcd2cac1c31d34bf99d8e13416ceec85e": {
       "created_at": "2026-11-22T05:36:53.443921+00:00",
@@ -6280,15 +6199,6 @@
         "clean_title": "Oman Club vs Sur",
         "description": "Coverage of Oman Club against Sur.",
         "raw": "Oman Club vs. Sur"
-      }
-    },
-    "7cb9993e1444fa073590b2cee3ddaafd56846b9343df37125e97807de04f8961": {
-      "created_at": "2026-11-20T18:37:11.300351+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Stanford vs Washington",
-        "description": "Coverage of Stanford against Washington.",
-        "raw": "Stanford @ Washington"
       }
     },
     "7ccc060c886ca6fa9a7b0c38fb49163491bcf705ee0d56d857cb0d719abd0c54": {
@@ -6570,15 +6480,6 @@
         "raw": "Ports Authority FC vs. Bai Bureh Warriors FC"
       }
     },
-    "826716829a6f925896abae1b68d90b9f88269ddd3a624e86a59d185260f82dbb": {
-      "created_at": "2026-11-20T18:37:11.300364+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Union Berlin vs Leverkusen",
-        "description": "Coverage of Union Berlin against Leverkusen.",
-        "raw": "Union Berlin vs. Leverkusen"
-      }
-    },
     "8283150c4ba4eacbb5d8d8f4daa7d9fa33bfe2cbb31144991588a3b3dc4c02a9": {
       "created_at": "2026-12-04T08:29:20.683033+00:00",
       "kind": "live-title",
@@ -6682,7 +6583,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T18:47:54.284018+00:00"
+      "retry_after": "2026-12-20T19:04:51.210813+00:00"
     },
     "840d95be2bbb59cbfea13140462114287d684aac507f838c26c205176f4fb412": {
       "created_at": "2026-12-06T18:15:37.751244+00:00",
@@ -6877,7 +6778,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T18:47:54.962330+00:00"
+      "retry_after": "2026-12-20T19:04:51.735930+00:00"
     },
     "87a83034ebdd6102c0618e880a8789ac894873f8addf54a31099abcca016e690": {
       "created_at": "2026-11-27T22:56:52.123842+00:00",
@@ -6946,7 +6847,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T18:47:54.962330+00:00"
+      "retry_after": "2026-12-20T19:04:51.735930+00:00"
     },
     "89267b310276137ec5bf7a442794ee9262f2ff3eb8a36cb7cbd4d2103cf31079": {
       "created_at": "2026-12-20T13:47:26.190716+00:00",
@@ -7099,15 +7000,6 @@
         "clean_title": "Cage Warriors 216",
         "description": "Coverage of Cage Warriors 216.",
         "raw": "1:30/3:30pm Cage Warriors 216"
-      }
-    },
-    "8bfc4b5d1f962aefa726d5e2277a69189674df00cc55bbaaacbab4059dc61a55": {
-      "created_at": "2026-11-20T18:37:11.300355+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Sydney, Nova Scotia - Day 4 - Draw 14",
-        "description": "Coverage of Sydney, Nova Scotia - Day 4 - Draw 14.",
-        "raw": "Sydney, Nova Scotia - Day 4 - Draw 14"
       }
     },
     "8c066dc8425bdc7eb772583daabe4ac9b0171f66f4d8e40146155100753d8efb": {
@@ -8127,15 +8019,6 @@
         "raw": "Jordan vs. New Zealand"
       }
     },
-    "9f03641a40cf78f1295a74caf6f66ba65fd8b0ed34c29bae06c8395c92f5fe42": {
-      "created_at": "2026-11-20T18:36:59.266884+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Bowling Green @ Toledo",
-        "description": "Coverage of Bowling Green against Toledo.",
-        "raw": "Bowling Green @ Toledo"
-      }
-    },
     "9f72bd9abc032bcfadcf0903bf1eec1074cc5e5431574baed1332b89bbf6d68a": {
       "created_at": "2026-12-13T11:01:57.086060+00:00",
       "kind": "live-title",
@@ -8179,15 +8062,6 @@
         "clean_title": "Strasbourg vs Gravelines-Dunkerque",
         "description": "Coverage of Strasbourg against Gravelines-Dunkerque.",
         "raw": "Strasbourg vs. Gravelines-Dunkerque"
-      }
-    },
-    "9fbdeac47868413f25bec716348ec7f37859542f0a4febec4609526ee1a6a2ac": {
-      "created_at": "2026-11-20T18:36:59.266892+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Bumamuru vs Inter Star",
-        "description": "Coverage of Bumamuru against Inter Star.",
-        "raw": "Bumamuru vs. Inter Star"
       }
     },
     "9fdc165bc23f9fd7e66267e634a80fe21b8a2e1cead4a06ab29b6623d371e778": {
@@ -8431,24 +8305,6 @@
         "clean_title": "Haney vs Paro Press Conference",
         "description": "Press conference covering Haney vs Paro.",
         "raw": "Haney vs. Paro: Press Conference"
-      }
-    },
-    "a54f36551283f3531d65cecd107f63fcd571b6fa6c93c21bb756b3d6d664d287": {
-      "created_at": "2026-11-20T18:36:59.266880+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Bigman FC vs Bandari FC",
-        "description": "Coverage of Bigman FC against Bandari FC.",
-        "raw": "Bigman FC vs. Bandari FC"
-      }
-    },
-    "a57930581584fadb9b2d82ca67d6ac7fe29fd0d489eb154c92466a202a55e384": {
-      "created_at": "2026-11-20T18:37:11.300366+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Verona - GCL Super Cup Semi Final",
-        "description": "Coverage of Verona - GCL Super Cup Semi Final.",
-        "raw": "Verona - GCL Super Cup Semi Final"
       }
     },
     "a59c71cb1eb7cdc3cfd3e4a8b58f7b397dfefe062caf3c694d95fbc5dead82f8": {
@@ -8761,7 +8617,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T18:47:54.962330+00:00"
+      "retry_after": "2026-12-20T19:04:51.735930+00:00"
     },
     "aca76288e57290a978dbf2650964522e4d467e06ea25adda5324089c48d6fb4d": {
       "created_at": "2026-11-21T05:35:11.812301+00:00",
@@ -9010,7 +8866,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T18:47:54.962330+00:00"
+      "retry_after": "2026-12-20T19:04:51.735930+00:00"
     },
     "b182ff51dcda7b973558d647ea9071ea0f40cec844982f87a5061d75140c54ae": {
       "created_at": "2026-12-10T09:58:44.664551+00:00",
@@ -9385,7 +9241,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T18:47:54.962330+00:00"
+      "retry_after": "2026-12-20T19:04:51.735930+00:00"
     },
     "b9826b2ae12aba36277594092e673e95cfe3432508bf40ec693c832358ccbf22": {
       "created_at": "2026-12-12T12:02:21.178301+00:00",
@@ -9400,7 +9256,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T18:47:54.962330+00:00"
+      "retry_after": "2026-12-20T19:04:51.735930+00:00"
     },
     "b9ae7442143eab544d7d34c4ed638524390c72733428d34dba9fa51d945275b7": {
       "created_at": "2026-11-30T14:26:37.773172+00:00",
@@ -9739,7 +9595,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T18:47:54.284018+00:00"
+      "retry_after": "2026-12-20T19:04:51.210813+00:00"
     },
     "c1468d9b882b929ba07c427f58ca48f74ecadd7347d104d50d0f2d1dbe92be1e": {
       "created_at": "2026-12-17T16:01:51.487243+00:00",
@@ -10060,7 +9916,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T18:47:54.284018+00:00"
+      "retry_after": "2026-12-20T19:04:51.210813+00:00"
     },
     "c6ce367085df77aef677b0d7179d5536d01a47a8c9cb535f8dbe4f001ef51008": {
       "created_at": "2026-12-05T11:10:47.095353+00:00",
@@ -10168,15 +10024,6 @@
         "clean_title": "PPL MGM Las Vegas - Day 4 - Play offs",
         "description": "Coverage of PPL MGM Las Vegas - Day 4 - Play offs.",
         "raw": "PPL MGM Las Vegas - Day 4 - Play offs"
-      }
-    },
-    "c89456e185fe69f5a0f3692ee512351948989666b3e8c7ac754a7fb1ad8d0ff7": {
-      "created_at": "2026-11-20T18:36:59.266894+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Charleston Classic: Dayton vs Utah",
-        "description": "Coverage of Charleston Classic: Dayton against Utah.",
-        "raw": "Charleston Classic: Dayton vs. Utah"
       }
     },
     "c8d9dd2cc970b66d2c4ea3a56c8069ac53f7ccc97d655e25196c4d1e9c40bd7d": {
@@ -10876,7 +10723,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T18:47:54.284018+00:00"
+      "retry_after": "2026-12-20T19:04:51.210813+00:00"
     },
     "d476fb4de192f45c82dad7191e5ae2f21f756d21f67460f00b137441911ae249": {
       "created_at": "2026-12-19T05:02:04.421997+00:00",
@@ -11791,7 +11638,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T18:47:54.284018+00:00"
+      "retry_after": "2026-12-20T19:04:51.210813+00:00"
     },
     "e795a59de38328e2e25b4e45b8fe54219b64844dfc43ad1a5977800b506c6c40": {
       "created_at": "2026-12-13T11:31:59.864277+00:00",
@@ -11878,7 +11725,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T18:47:54.284018+00:00"
+      "retry_after": "2026-12-20T19:04:51.210813+00:00"
     },
     "e86973d39b7169af274ce9eb775accea3c8f594af2036bd655d94845cd597584": {
       "created_at": "2026-12-12T12:02:17.029633+00:00",
@@ -12235,7 +12082,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T18:47:54.284018+00:00"
+      "retry_after": "2026-12-20T19:04:51.210813+00:00"
     },
     "efb0748a492fa2a999d6cc501a9c377076d362191de8480edb8894e444c2637f": {
       "created_at": "2026-11-28T14:31:23.786717+00:00",
@@ -12394,7 +12241,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T18:47:54.962330+00:00"
+      "retry_after": "2026-12-20T19:04:51.735930+00:00"
     },
     "f28513df103dd337d840bc4b2718c962d06721b22fc0902f677d4b8432c82f9d": {
       "created_at": "2026-12-14T15:02:47.707325+00:00",
@@ -12466,15 +12313,6 @@
         "clean_title": "SK Slavia Praha ERA NBK vs. Surne Bilbao",
         "description": "Coverage of SK Slavia Praha ERA NBK against Surne Bilbao.",
         "raw": "SK Slavia Praha ERA NBK vs. Surne Bilbao"
-      }
-    },
-    "f388b63e06447103b1894d6f74c202fa8e3983a85339f462c948cc7c3805676c": {
-      "created_at": "2026-11-20T18:37:11.300360+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Sydney, Nova Scotia - Day 4 - Draw 16",
-        "description": "Coverage of Sydney, Nova Scotia - Day 4 - Draw 16.",
-        "raw": "Sydney, Nova Scotia - Day 4 - Draw 16"
       }
     },
     "f39795e54ae00530891f52fd263a06e25556d49db2e717964b65c78d0a361819": {
