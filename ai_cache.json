@@ -298,10 +298,13 @@
       }
     },
     "0659972e355e63dd31b8df6cbea8df8637b788f7e85a9e77754885850d51bf3c": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T05:32:03.258878+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T05:02:53.651444+00:00"
+      "result": {
+        "clean_title": "Stars vs Jets",
+        "description": "Coverage of Stars against Jets.",
+        "raw": "Stars @ Jets"
+      }
     },
     "06720df24416d3bc3c09252fc44343f9af6717dc0c570f48ce6fa9c052e7955e": {
       "created_at": "2026-11-29T12:34:08.806880+00:00",
@@ -844,10 +847,13 @@
       }
     },
     "10eb7caa3804cfb30f59de9487df65b07a8f4c3cede12798fd21e449977d510c": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T05:32:03.258868+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T05:02:53.651444+00:00"
+      "result": {
+        "clean_title": "Kings vs Blue Jackets",
+        "description": "Coverage of Kings against Blue Jackets.",
+        "raw": "Kings @ Blue Jackets"
+      }
     },
     "116763bc92bfdd79a2191429884655e3811c674672a0b9b68d070af4463919f8": {
       "created_at": "2026-12-19T05:02:06.841490+00:00",
@@ -976,10 +982,13 @@
       }
     },
     "144bedfba9f58ef8d1b7bbfda0b3076bceca86b676ef0640268850f87def4af4": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T05:32:03.258877+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T05:02:53.651444+00:00"
+      "result": {
+        "clean_title": "Sharks vs Canucks",
+        "description": "Coverage of Sharks against Canucks.",
+        "raw": "Sharks @ Canucks"
+      }
     },
     "1484dd88f68c75970d64caf6ab0bddca80d227781725ab44462ba9521b275cee": {
       "created_at": "2026-11-27T22:56:46.958883+00:00",
@@ -1198,10 +1207,13 @@
       }
     },
     "194e1c52be95cae5ca3fd2f5f6964de6b4af276525a4af26c65eb3534057c7ab": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T05:32:03.258847+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T05:02:53.651444+00:00"
+      "result": {
+        "clean_title": "Devin Haney vs Liam Paro",
+        "description": "Coverage of Devin Haney against Liam Paro.",
+        "raw": "Haney v Paro"
+      }
     },
     "195bbbc36f391e7f37ccad006ce8ecea46f2aa8301b25c161cd0bc13d2f7061a": {
       "created_at": "2026-12-20T05:02:42.556140+00:00",
@@ -2518,10 +2530,13 @@
       }
     },
     "2fa9f70cdf3028ff38b491056e9b43189c437bd47f2cb7f95b3c310987ff9ae2": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T05:32:03.258870+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T05:02:53.651444+00:00"
+      "result": {
+        "clean_title": "KIOTI Players' Cup Day 5 – Men’s & Women’s Semi-Finals",
+        "description": "Coverage of KIOTI Players' Cup Day 5 – Men’s & Women’s Semi-Finals.",
+        "raw": "Kingston, Ontario : Day 5 - Men’s & Women’s Semi-Finals"
+      }
     },
     "300e41938542298430bc02634fa95732af87c4be6c10e2f061fadd318bf42ea9": {
       "created_at": "2026-12-08T16:28:01.293660+00:00",
@@ -2827,6 +2842,15 @@
         "clean_title": "China vs Nicaragua",
         "description": "Coverage of China against Nicaragua.",
         "raw": "China vs. Nicaragua"
+      }
+    },
+    "36d847aafd88e0f106644f0ad3a88b4d317b73603057711e79751b0433272676": {
+      "created_at": "2026-12-20T05:32:04.763534+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Washington at Baylor",
+        "description": "Coverage of Washington at Baylor.",
+        "raw": "Washington @ Baylor"
       }
     },
     "36db1a188c53acb1859f965da4b4214179e99bfa4c7a7e3c02330f78e32d8da9": {
@@ -4639,10 +4663,13 @@
       }
     },
     "5bab35019d67fede44f38780bb8b5f013e0540ddb896d19ec60e571d07dfbaea": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T05:32:03.258874+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T05:02:53.651444+00:00"
+      "result": {
+        "clean_title": "Pancrase 369",
+        "description": "Coverage of Pancrase 369.",
+        "raw": "Pancrase 369"
+      }
     },
     "5c227bd62571762b450a73ea1ef0e7fd977d14c7b7e180ae6b0dbd865db0f56f": {
       "created_at": "2026-12-03T21:49:14.593440+00:00",
@@ -5077,10 +5104,13 @@
       }
     },
     "65e8f79c60d7d09a68fffce7140e4dbf68d03c7aecad16ac8e56b6312746f210": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T05:32:03.258880+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T05:02:53.651444+00:00"
+      "result": {
+        "clean_title": "UFC Fight Night - Special Feed",
+        "description": "Coverage of UFC Fight Night - Special Feed.",
+        "raw": "UFC Fight Nigh - Special Feed"
+      }
     },
     "65ee3e1c3275f5aae6e8917c06f5734a0b751fa55a213965bd6b6801b51b55a5": {
       "created_at": "2026-11-29T12:34:08.806874+00:00",
@@ -6145,10 +6175,13 @@
       }
     },
     "7a938ca0b6348a350c53832f11ce2de5f94725ce7cb689f0478cfb7df017ca93": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T05:32:03.258876+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T05:02:53.651444+00:00"
+      "result": {
+        "clean_title": "RAF 16: Khamzat Chimaev vs Rashad Evans",
+        "description": "Coverage of RAF 16: Khamzat Chimaev against Rashad Evans.",
+        "raw": "RAF 16 Chimaev v Evans"
+      }
     },
     "7a9bb217dd2a4d5e93a368e141304e7153a400c8bcdf2ac2e3222defcd442580": {
       "created_at": "2026-12-04T19:54:41.136729+00:00",
@@ -8140,10 +8173,13 @@
       }
     },
     "a38e556701e9253d0316b56d7c8ae3622d22df6d0ea10edd19859814a060d500": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T05:32:03.258865+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T05:02:53.651444+00:00"
+      "result": {
+        "clean_title": "Devin Haney vs Liam Paro",
+        "description": "Coverage of Devin Haney against Liam Paro.",
+        "raw": "Haney vs. Paro"
+      }
     },
     "a39b9d26388a5a359875bfd8c064f1857263f2b866aa3d1724c4252887e0ae60": {
       "created_at": "2026-12-13T11:32:03.347817+00:00",
@@ -8647,6 +8683,15 @@
         "clean_title": "Al Ansar FC vs Al Mabarrah SC",
         "description": "Coverage of Al Ansar FC against Al Mabarrah SC.",
         "raw": "Al Ansar FC vs. Al Mabarrah SC"
+      }
+    },
+    "af012a57922c5c418dc9251cf44a56bd20ef4c9cff384c8e93049e9cac0abb8f": {
+      "created_at": "2026-12-20T05:32:04.763517+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Villanova at Creighton",
+        "description": "Coverage of Villanova at Creighton.",
+        "raw": "Villanova @ Creighton"
       }
     },
     "af05072673ee365c1a785ccc2155957cb448c53c7f14d00bfaf2e5b5e004dcea": {
@@ -9487,10 +9532,13 @@
       }
     },
     "c0ac329a2f3268df9fa55908b8457ffb2b8b32b8bf0b7cf7ca29d72273a078df": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T05:32:03.258872+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T05:02:53.651444+00:00"
+      "result": {
+        "clean_title": "Lightning vs Maple Leafs",
+        "description": "Coverage of Lightning against Maple Leafs.",
+        "raw": "Lightning @ Maple Leafs"
+      }
     },
     "c0e9a5c16aa33d854ece2f656e7e7d23e2be910539420cc765006c9c9a8ac590": {
       "created_at": "2026-12-12T12:32:04.233804+00:00",
@@ -12932,8 +12980,7 @@
     }
   },
   "provider_cooldowns": {
-    "gemini": "2026-12-20T11:02:34.522323+00:00",
-    "groq": "2026-12-20T05:02:53.651444+00:00"
+    "gemini": "2026-12-20T11:02:34.522323+00:00"
   },
   "version": 1
 }
