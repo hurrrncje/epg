@@ -2034,6 +2034,15 @@
         "raw": "Canucks @ Kings"
       }
     },
+    "26b4bb4bf1833777807c1072e5f9cc7dc20790da84a3ce06ed97ca19443959cb": {
+      "created_at": "2026-12-20T06:32:09.173003+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "GCW For All The Dogs",
+        "description": "Coverage of GCW For All The Dogs.",
+        "raw": "GCW For All The Dogs"
+      }
+    },
     "26e4260959b503169a1bbbf22124458aff2a783514d8180bb4f957e450fe68ab": {
       "created_at": "2026-12-15T14:01:59.164494+00:00",
       "kind": "live-title",
@@ -3877,6 +3886,15 @@
         "clean_title": "Charleroi vs Genk",
         "description": "Coverage of Charleroi against Genk.",
         "raw": "Charleroi vs. Genk"
+      }
+    },
+    "4e5035397c5d0ce4432e5131052e193370d6d1a7ad15f91bcd2afbd363771880": {
+      "created_at": "2026-12-20T06:32:09.172986+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Ignacio Bahamondes vs. Colby Covington",
+        "description": "Coverage of Ignacio Bahamondes against Colby Covington.",
+        "raw": "Bahamondes v Covington"
       }
     },
     "4e505dd9d7cb7f88d6ecf3aa580c79c271841f7e24b189f567c25b0564a20298": {
