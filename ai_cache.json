@@ -424,10 +424,13 @@
       }
     },
     "08b150698fda0653c25a22eca804c311aa0ee20e0f81b907ce7f0ee32e0fe0f6": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T23:31:40.748984+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T23:05:10.406094+00:00"
+      "result": {
+        "clean_title": "FC Halifax Town vs Solihull Moors",
+        "description": "Coverage of FC Halifax Town against Solihull Moors.",
+        "raw": "FC Halifax Town vs. Solihull Moors"
+      }
     },
     "08b8ca113c79b9112d0405cd146edb2e35260ceb8cfe0916c16d24a6f30f13e8": {
       "created_at": "2026-12-18T23:02:43.131972+00:00",
@@ -910,7 +913,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T23:05:09.645992+00:00"
+      "retry_after": "2026-12-20T23:46:38.763072+00:00"
     },
     "1285801457424ca45dfe558400d03779bc508659027f0dda0b473ce758f7f8d8": {
       "created_at": "2026-12-19T14:01:59.582575+00:00",
@@ -3355,7 +3358,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T23:05:09.645992+00:00"
+      "retry_after": "2026-12-20T23:46:38.763072+00:00"
     },
     "43c3e6548d291bcef014b871a8e1649d3c92227ae7037fe0241431f9f550d786": {
       "created_at": "2026-11-21T07:52:04.205387+00:00",
@@ -4171,7 +4174,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T23:05:09.645992+00:00"
+      "retry_after": "2026-12-20T23:46:38.763072+00:00"
     },
     "53b53433f600c1ad0a6888d7c1e4f4d6a9d3ccbb83886051e8262b1853a2c52d": {
       "created_at": "2026-11-23T11:32:25.825761+00:00",
@@ -5857,10 +5860,13 @@
       }
     },
     "75389e3c41340dcf4f76811ddbf79072c2533170d34eb1bcbb37b790e5cf2da0": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T23:31:40.748972+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T23:05:10.406094+00:00"
+      "result": {
+        "clean_title": "Indianapolis Colts @ Tennessee Titans",
+        "description": "Coverage of Indianapolis Colts against Tennessee Titans.",
+        "raw": "Colts @ Titans"
+      }
     },
     "7538d45b78333f800c9b6de9eff5321ee340d800837ca4e161445867654a3c85": {
       "created_at": "2026-12-18T13:32:01.008426+00:00",
@@ -6106,10 +6112,13 @@
       }
     },
     "7a355f00b6a40f893091430e5019b1cdcd3b85b9d1cca47c5beccc039759cf56": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T23:31:40.748967+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T23:05:10.406094+00:00"
+      "result": {
+        "clean_title": "California Golden Bears vs Nebraska Cornhuskers",
+        "description": "Coverage of California Golden Bears against Nebraska Cornhuskers.",
+        "raw": "California vs. Nebraska"
+      }
     },
     "7a40933ce3b2226683fd87f83732dcfbcd2cac1c31d34bf99d8e13416ceec85e": {
       "created_at": "2026-11-22T05:36:53.443921+00:00",
@@ -6583,7 +6592,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T23:05:09.645992+00:00"
+      "retry_after": "2026-12-20T23:46:38.763072+00:00"
     },
     "840d95be2bbb59cbfea13140462114287d684aac507f838c26c205176f4fb412": {
       "created_at": "2026-12-06T18:15:37.751244+00:00",
@@ -6775,10 +6784,13 @@
       }
     },
     "87891e5bf6226ac79cb7cd935fe33c7326b185a2500f0a7bf8059f99d17b1e1b": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T23:31:40.748970+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T23:05:10.406094+00:00"
+      "result": {
+        "clean_title": "Carlisle United vs Aldershot Town",
+        "description": "Coverage of Carlisle United against Aldershot Town.",
+        "raw": "Carlisle vs. Aldershot"
+      }
     },
     "87a83034ebdd6102c0618e880a8789ac894873f8addf54a31099abcca016e690": {
       "created_at": "2026-11-27T22:56:52.123842+00:00",
@@ -6844,10 +6856,13 @@
       }
     },
     "88f36eb5518ac698e5c2e2f6e3c16b2458856e081a75a4af0e44440156f78a86": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T23:31:40.748975+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T23:05:10.406094+00:00"
+      "result": {
+        "clean_title": "Dallas Cowboys @ Los Angeles Rams",
+        "description": "Coverage of Dallas Cowboys against Los Angeles Rams.",
+        "raw": "Cowboys @ Rams"
+      }
     },
     "89267b310276137ec5bf7a442794ee9262f2ff3eb8a36cb7cbd4d2103cf31079": {
       "created_at": "2026-12-20T13:47:26.190716+00:00",
@@ -8614,10 +8629,13 @@
       }
     },
     "aca73a74b4b4ef831ce46ea4d0fdf6139c65826e2696b9d4b0764f2dc4d7da5d": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T23:31:40.748949+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T23:05:10.406094+00:00"
+      "result": {
+        "clean_title": "Cincinnati Bengals @ Carolina Panthers, New Orleans Saints @ Tampa Bay Buccaneers, Jacksonville Jaguars @ Houston Texans, Indianapolis Colts @ Tennessee Titans",
+        "description": "Coverage of Cincinnati Bengals against Carolina Panthers, New Orleans Saints @ Tampa Bay Buccaneers, Jacksonville Jaguars @ Houston Texans, Indianapolis Colts @ Tennessee Titans.",
+        "raw": "CIN @ CAR, NO @ TB, JAX @ HOU, IND @ TEN"
+      }
     },
     "aca76288e57290a978dbf2650964522e4d467e06ea25adda5324089c48d6fb4d": {
       "created_at": "2026-11-21T05:35:11.812301+00:00",
@@ -8863,10 +8881,13 @@
       }
     },
     "b1762f4c54920b94bca777442d5ed26a3a8d06c55f7c31dca8303fe8ce20b9de": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T23:31:40.748981+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T23:05:10.406094+00:00"
+      "result": {
+        "clean_title": "Esenler vs Beşiktaş",
+        "description": "Coverage of Esenler against Beşiktaş.",
+        "raw": "Esenler vs. Beşiktaş"
+      }
     },
     "b182ff51dcda7b973558d647ea9071ea0f40cec844982f87a5061d75140c54ae": {
       "created_at": "2026-12-10T09:58:44.664551+00:00",
@@ -9238,10 +9259,13 @@
       }
     },
     "b97063f54f24c74cb8208cf8c8a6705d9a6fa41052b130c5ea92ef29f639f0d9": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T23:31:40.748979+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T23:05:10.406094+00:00"
+      "result": {
+        "clean_title": "Anaheim Ducks @ Edmonton Oilers",
+        "description": "Coverage of Anaheim Ducks against Edmonton Oilers.",
+        "raw": "Ducks @ Oilers"
+      }
     },
     "b9826b2ae12aba36277594092e673e95cfe3432508bf40ec693c832358ccbf22": {
       "created_at": "2026-12-12T12:02:21.178301+00:00",
@@ -9253,10 +9277,13 @@
       }
     },
     "b98e8b16096e3d6d603cd9f463d1631e51ee8ba2ee58ab39140fbc96202af1fa": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T23:31:40.748977+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T23:05:10.406094+00:00"
+      "result": {
+        "clean_title": "Miami Dolphins @ Green Bay Packers",
+        "description": "Coverage of Miami Dolphins against Green Bay Packers.",
+        "raw": "Dolphins @ Packers"
+      }
     },
     "b9ae7442143eab544d7d34c4ed638524390c72733428d34dba9fa51d945275b7": {
       "created_at": "2026-11-30T14:26:37.773172+00:00",
@@ -9595,7 +9622,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T23:05:09.645992+00:00"
+      "retry_after": "2026-12-20T23:46:38.763072+00:00"
     },
     "c1468d9b882b929ba07c427f58ca48f74ecadd7347d104d50d0f2d1dbe92be1e": {
       "created_at": "2026-12-17T16:01:51.487243+00:00",
@@ -9916,7 +9943,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T23:05:09.645992+00:00"
+      "retry_after": "2026-12-20T23:46:38.763072+00:00"
     },
     "c6ce367085df77aef677b0d7179d5536d01a47a8c9cb535f8dbe4f001ef51008": {
       "created_at": "2026-12-05T11:10:47.095353+00:00",
@@ -10723,7 +10750,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T23:05:09.645992+00:00"
+      "retry_after": "2026-12-20T23:46:38.763072+00:00"
     },
     "d476fb4de192f45c82dad7191e5ae2f21f756d21f67460f00b137441911ae249": {
       "created_at": "2026-12-19T05:02:04.421997+00:00",
@@ -11638,7 +11665,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T23:05:09.645992+00:00"
+      "retry_after": "2026-12-20T23:46:38.763072+00:00"
     },
     "e795a59de38328e2e25b4e45b8fe54219b64844dfc43ad1a5977800b506c6c40": {
       "created_at": "2026-12-13T11:31:59.864277+00:00",
@@ -11725,7 +11752,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T23:05:09.645992+00:00"
+      "retry_after": "2026-12-20T23:46:38.763072+00:00"
     },
     "e86973d39b7169af274ce9eb775accea3c8f594af2036bd655d94845cd597584": {
       "created_at": "2026-12-12T12:02:17.029633+00:00",
@@ -12082,7 +12109,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-20T23:05:09.645992+00:00"
+      "retry_after": "2026-12-20T23:46:38.763072+00:00"
     },
     "efb0748a492fa2a999d6cc501a9c377076d362191de8480edb8894e444c2637f": {
       "created_at": "2026-11-28T14:31:23.786717+00:00",
@@ -12238,10 +12265,13 @@
       }
     },
     "f25f5d82c11d7651c80f0619e3b7a8b16546825fd7116d98f57d64a102cd0884": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-20T23:31:40.748982+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-20T23:05:10.406094+00:00"
+      "result": {
+        "clean_title": "Espoir FC vs Djèffa FC",
+        "description": "Coverage of Espoir FC against Djèffa FC.",
+        "raw": "Espoir FC vs. Djèffa FC"
+      }
     },
     "f28513df103dd337d840bc4b2718c962d06721b22fc0902f677d4b8432c82f9d": {
       "created_at": "2026-12-14T15:02:47.707325+00:00",
