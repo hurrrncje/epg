@@ -270,15 +270,6 @@
         "raw": "EFC 140: Manyamala vs. Santos"
       }
     },
-    "05a8b0ea6e3fd2751c1074c8a0a65ab39909ef4f37974ac0d6705b2af221652d": {
-      "created_at": "2026-11-20T12:38:45.034179+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "BKFC Fight Night Myrtle Beach: Richardson vs Oxendine",
-        "description": "Coverage of BKFC Fight Night Myrtle Beach: Richardson against Oxendine.",
-        "raw": "BKFC Fight Night Myrtle Beach: Richardson vs. Oxendine"
-      }
-    },
     "0621eafadf8427b95f770d9d2f10e946fad1776d4aa6eca1a0ea2d618aa48788": {
       "created_at": "2026-11-28T21:53:11.747265+00:00",
       "kind": "live-title",
@@ -1134,15 +1125,6 @@
         "raw": "Jets @ Blues"
       }
     },
-    "18ac5c05bc7a66fb4081edf7110ac7f1c6ee97c16ed83f9ee61911ac8c65da8c": {
-      "created_at": "2026-11-20T12:38:50.625980+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Salitas FC vs AS Sonabel",
-        "description": "Coverage of Salitas FC against AS Sonabel.",
-        "raw": "Salitas FC vs. AS Sonabel"
-      }
-    },
     "18b27e6427bf0c6e8b22116c81e0222f9df568033d65faea8ab59bd339e38f7d": {
       "created_at": "2026-12-04T19:54:49.678427+00:00",
       "kind": "live-title",
@@ -1240,15 +1222,6 @@
         "clean_title": "Capitals vs Avalanche",
         "description": "Coverage of Capitals against Avalanche.",
         "raw": "Capitals @ Avalanche"
-      }
-    },
-    "1a43e986022d3fda1086be6ce887d9f48f89afd30451ce1619082b37f1075a18": {
-      "created_at": "2026-11-20T12:38:45.034165+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "ASKO vs Onze Créateurs",
-        "description": "Coverage of ASKO against Onze Créateurs.",
-        "raw": "ASKO vs. Onze Créateurs"
       }
     },
     "1a573942221e918d8344c0e1b2c4296cf89a1d41d5f4a82bb09434e28764784d": {
@@ -2889,15 +2862,6 @@
         "raw": "GLORY Collision 10"
       }
     },
-    "398b72fcc54a6aca4153d8f40dbbe42a8a91b5b2747027727f75dde279f107ff": {
-      "created_at": "2026-11-20T12:38:50.625985+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Sheffield Sharks vs London Lions",
-        "description": "Coverage of Sheffield Sharks against London Lions.",
-        "raw": "Sheffield Sharks vs. London Lions"
-      }
-    },
     "39be0ae58242163b3ab7945e591e00c22daa2b93532746555b3b183c8953aa01": {
       "created_at": "2026-11-30T14:26:36.033918+00:00",
       "kind": "live-title",
@@ -2914,15 +2878,6 @@
         "clean_title": "ASC Police vs Nouakchott Académie",
         "description": "Coverage of ASC Police against Nouakchott Académie.",
         "raw": "ASC Police vs. Nouakchott Académie"
-      }
-    },
-    "39d971fe56256c2b4aab4a7a3600ebc3b7e6d08063341226d9c2b8fff9adf9f8": {
-      "created_at": "2026-11-20T12:38:50.625978+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Pamplemousses vs Rivière du Rempart",
-        "description": "Coverage of Pamplemousses against Rivière du Rempart.",
-        "raw": "Pamplemousses vs. Rivière du Rempart"
       }
     },
     "39e1b00f82b5d697f2099f013cb94fe29a27b753074534970fa719cf94e966a1": {
@@ -3058,15 +3013,6 @@
         "clean_title": "Indiana vs BYU",
         "description": "Coverage of Indiana against BYU.",
         "raw": "CFP First Round: Indiana @ BYU"
-      }
-    },
-    "3e18c90e032e55e474387132321bd07d8bcfcfa989ad6ad8b632099c269cc620": {
-      "created_at": "2026-11-20T12:38:50.625982+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Senegal U17 vs Croatia U17",
-        "description": "Coverage of Senegal U17 against Croatia U17.",
-        "raw": "Senegal U17 vs. Croatia U17"
       }
     },
     "3e48fe6608aabd3df80ddc88ffa7db2e91c890e32fde49b9497bc6486bf4524a": {
@@ -3942,15 +3888,6 @@
         "raw": "HOU @ WAS, TEN @ DET, NO @ CAR, RedZone"
       }
     },
-    "5019ac013be35a376ed5627e9561b1ea672fcfbe224797c38ab784f6553074a2": {
-      "created_at": "2026-11-20T12:38:50.625987+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Southend vs Boreham Wood",
-        "description": "Coverage of Southend against Boreham Wood.",
-        "raw": "Southend vs. Boreham Wood"
-      }
-    },
     "505e17ca81236e561af36391b18e406a4be3ae392c318708ef14e19afc1fa2d5": {
       "created_at": "2026-12-09T17:16:52.161444+00:00",
       "kind": "live-title",
@@ -3994,15 +3931,6 @@
         "clean_title": "Homosha Shenga vs. Addis Ketema",
         "description": "Coverage of Homosha Shenga against Addis Ketema.",
         "raw": "Homosha Shenga vs. Addis Ketema"
-      }
-    },
-    "50fd3f3c812d8d7089834d60d864d57f9a80d67911d6f7fd2cefd587880c5292": {
-      "created_at": "2026-11-20T12:38:50.625970+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "PPL MGM Las Vegas - Day 3 - Session 2",
-        "description": "Coverage of PPL MGM Las Vegas - Day 3 - Session 2.",
-        "raw": "PPL MGM Las Vegas - Day 3 - Session 2"
       }
     },
     "516d01e47e078aacc902d69600b453cee4dad4999e6b151043816e48e757c5a4": {
@@ -5211,15 +5139,6 @@
         "raw": "Georgia Tech @ Georgia"
       }
     },
-    "6b430c6ed0f222e5b33d69510c2948bba68c75f30b60c6706a85eeacbe62537b": {
-      "created_at": "2026-11-20T12:38:45.034157+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "AS Armée vs Nouakchott Kings",
-        "description": "Coverage of AS Armée against Nouakchott Kings.",
-        "raw": "AS Armée vs. Nouakchott Kings"
-      }
-    },
     "6b5d25123752e85885ad6c1f93035e037c0f705b2155b012fd6afcfbb65b5e4c": {
       "created_at": "2026-11-21T15:25:41.697011+00:00",
       "kind": "live-title",
@@ -5263,15 +5182,6 @@
         "clean_title": "Michigan vs Rutgers",
         "description": "Coverage of Michigan against Rutgers.",
         "raw": "Michigan @ Rutgers"
-      }
-    },
-    "6bee3ddd37bbca2cdd7cc7f067aa3d8087fe8dc09298bf368110093b7f996f7e": {
-      "created_at": "2026-11-20T12:38:45.034136+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "AF Elbasani vs FC Dinamo",
-        "description": "Coverage of AF Elbasani against FC Dinamo.",
-        "raw": "AF Elbasani vs. FC Dinamo"
       }
     },
     "6c0bcead8e39cc58daebefd91912a0eb026732a38761614af919b18e22840f1d": {
@@ -5614,15 +5524,6 @@
         "clean_title": "Penn State vs Michigan State",
         "description": "Coverage of Penn State against Michigan State.",
         "raw": "Penn State @ Michigan State"
-      }
-    },
-    "71ba0d6d7ae69b54ff8a194545cf11bf8bc5090504b7a8df3a3861b00ae7527e": {
-      "created_at": "2026-11-20T12:38:45.034162+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "ASC Police vs AS Pompier",
-        "description": "Coverage of ASC Police against AS Pompier.",
-        "raw": "ASC Police vs. AS Pompier"
       }
     },
     "71bffac03d4dfcdb3bc211b57f675cc791239f9dd1c997ec393e535bfb251938": {
@@ -6075,15 +5976,6 @@
         "raw": "AEW Saturday Tailgate Brawl"
       }
     },
-    "7b74b1c3a85e37e0ceb7f008e2ad2607ebd4c3bf169e257f4999bbd0677ac3c3": {
-      "created_at": "2026-11-20T12:38:45.034176+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Al Orouba vs Bidiyah",
-        "description": "Coverage of Al Orouba against Bidiyah.",
-        "raw": "Al Orouba vs. Bidiyah"
-      }
-    },
     "7bafdc629272159391a5c12ddd9a0eb09561c5faa06e49aac86859081ef3ca01": {
       "created_at": "2026-12-13T06:02:17.252224+00:00",
       "kind": "live-title",
@@ -6325,15 +6217,6 @@
         "clean_title": "Gent vs Sint-Truiden",
         "description": "Coverage of Gent against Sint-Truiden.",
         "raw": "Gent vs. Sint-Truiden"
-      }
-    },
-    "805face092be14d6f571c7b5d3a55fd4c09be2ced7c07a1ecb93b43b8100b607": {
-      "created_at": "2026-11-20T12:38:50.625973+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "PPL MGM Las Vegas - Day 3 - Session 3",
-        "description": "Coverage of PPL MGM Las Vegas - Day 3 - Session 3.",
-        "raw": "PPL MGM Las Vegas - Day 3 - Session 3"
       }
     },
     "80fdadda0798b3f24521964174c6e2bf66b9eea23514f598c9424326b8f90a26": {
@@ -6786,15 +6669,6 @@
         "raw": "Woking vs. Worthing"
       }
     },
-    "8adedc31a7f82bc3154d3dfcbfd5f0feed8b0e452e84c9ab69ad22ca251e622f": {
-      "created_at": "2026-11-20T12:38:45.034169+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Al Arabi vs Al Jazira Al Hamra",
-        "description": "Coverage of Al Arabi against Al Jazira Al Hamra.",
-        "raw": "Al Arabi vs. Al Jazira Al Hamra"
-      }
-    },
     "8b433cc37d62fb86bdd714957654b125fb6ea746de09264fd927c4b857e15190": {
       "created_at": "2026-12-13T11:01:57.086071+00:00",
       "kind": "live-title",
@@ -6973,15 +6847,6 @@
         "clean_title": "Chicago Wind vs Los Angeles Spinners",
         "description": "Coverage of Chicago Wind against Los Angeles Spinners.",
         "raw": "MLTT - Week 8: Chicago Wind vs. Los Angeles Spinners"
-      }
-    },
-    "8e8bcc17c2a1d519c6a291b44a22cf5e87de90df4959682fcecb70c4ed98bedd": {
-      "created_at": "2026-11-20T12:38:50.625966+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "PPL MGM Las Vegas - Day 3 - Session 1",
-        "description": "Coverage of PPL MGM Las Vegas - Day 3 - Session 1.",
-        "raw": "PPL MGM Las Vegas - Day 3 - Session 1"
       }
     },
     "8ef52810f232e86c4734389b24be7652f3c4de04903f0a64965b203097b9ba3c": {
@@ -8433,15 +8298,6 @@
         "raw": "Werder Bremen vs. Frankfurt"
       }
     },
-    "ace1ce5e1155c13bf298912c78447c7d179fdb9b2ba622f39f081d0bc19d6ab9": {
-      "created_at": "2026-11-20T12:38:50.625976+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Palm City vs Dubai City",
-        "description": "Coverage of Palm City against Dubai City.",
-        "raw": "Palm City vs. Dubai City"
-      }
-    },
     "ad41f12381e29cd8766fe800ab360db512b9e5426e534767206a06fb16588b26": {
       "created_at": "2026-11-28T04:57:35.416769+00:00",
       "kind": "live-title",
@@ -8584,15 +8440,6 @@
         "clean_title": "Women's Volleyball Championship Semifinal: Penn State vs Louisville",
         "description": "Coverage of Women's Volleyball Championship Semifinal: Penn State against Louisville.",
         "raw": "Women's Volleyball Championship - Semifinal: Penn State vs. Louisville"
-      }
-    },
-    "b02e194dd27d5896e97328c6263d5a72c35ffdcb8295c65cfd172bc0d56e63f0": {
-      "created_at": "2026-11-20T12:38:45.034173+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Al Hamriyah vs Al Dhaid",
-        "description": "Coverage of Al Hamriyah against Al Dhaid.",
-        "raw": "Al Hamriyah vs. Al Dhaid"
       }
     },
     "b05eb02ba0a7f74b28d256e8c7c493cbca04d6fc5c7ff0b1f321e9d5fef9083f": {
@@ -9648,15 +9495,6 @@
         "raw": "Kingston, Ontario : Day 2 - Draw 7"
       }
     },
-    "c6cadfa0316720c198061a0d06cfdc444bafb3545c5b524595c94e7060c0b1f8": {
-      "created_at": "2026-11-20T12:38:50.625949+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Oregon vs Michigan State",
-        "description": "Coverage of Oregon against Michigan State.",
-        "raw": "Oregon @ Michigan State"
-      }
-    },
     "c6ce367085df77aef677b0d7179d5536d01a47a8c9cb535f8dbe4f001ef51008": {
       "created_at": "2026-12-05T11:10:47.095353+00:00",
       "kind": "live-title",
@@ -10078,15 +9916,6 @@
         "clean_title": "Women's Volleyball Championship Semifinal: Wisconsin vs Pittsburgh",
         "description": "Coverage of Women's Volleyball Championship Semifinal: Wisconsin against Pittsburgh.",
         "raw": "Women's Volleyball Championship - Semifinal: Wisconsin vs. Pittsburgh"
-      }
-    },
-    "cf33757bc914b06abbd33adbf5b7809dae32dc56724740dbfe4cc6e6934ae08f": {
-      "created_at": "2026-11-20T12:38:45.034183+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Barcelona North America Race 2",
-        "description": "Coverage of Barcelona North America Race 2.",
-        "raw": "Barcelona - North America Race 2"
       }
     },
     "cf58275f15fd0932a7d77922513560a3909e946b4b5dfef15181a795ef142908": {
@@ -11203,15 +11032,6 @@
         "clean_title": "Bologna vs. Roma",
         "description": "Coverage of Bologna against Roma.",
         "raw": "Bologna vs. Roma"
-      }
-    },
-    "e5c58c34067639d8fe91b06ff2a00f1d214951d50c48ca5bd065494213d898b1": {
-      "created_at": "2026-11-20T12:38:45.034186+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Baylor vs USC",
-        "description": "Coverage of Baylor against USC.",
-        "raw": "Baylor @ USC"
       }
     },
     "e5f778eb84607cb6ee1d9e5bd8a5bc3b3f3992130bd76f5169825c66f2f12bb5": {
