@@ -252,15 +252,6 @@
         "raw": "Nib vs. Lideta"
       }
     },
-    "052c9bfc46edfe3b10a6bf1528418bc340a0874b1b95c70eac9272f71ad0e8c7": {
-      "created_at": "2026-11-21T07:52:04.205414+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Stanford vs Washington",
-        "description": "Coverage of Stanford against Washington.",
-        "raw": "Stanford @ Washington"
-      }
-    },
     "0542ad6da3736f09c5056f710213d782b9f9984f4f0e2982825802db84b5780d": {
       "created_at": "2026-12-12T12:02:17.029635+00:00",
       "kind": "live-title",
@@ -409,7 +400,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-21T07:46:51.220027+00:00"
+      "retry_after": "2026-12-21T08:17:06.718163+00:00"
     },
     "0880c6443da49d5b460fda04e1d308c27b555dc316268ba81360ca830e8792bd": {
       "created_at": "2026-12-19T17:31:53.924870+00:00",
@@ -649,7 +640,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-21T07:46:51.220027+00:00"
+      "retry_after": "2026-12-21T08:17:06.718163+00:00"
     },
     "0c3eb28efd18d7941980d62edd040f66dbcf74c5c62b38abb4e3e3a27fa3ca0b": {
       "created_at": "2026-12-12T12:02:21.178305+00:00",
@@ -1326,15 +1317,6 @@
         "raw": "Kraken @ Sharks"
       }
     },
-    "1bd6f55b63c59d99d4844139cb5fae4065c438cf30a728d1b068f425f8d31f81": {
-      "created_at": "2026-11-21T07:52:04.205404+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "PPL MGM Las Vegas",
-        "description": "Coverage of PPL MGM Las Vegas.",
-        "raw": "PPL MGM Las Vegas - Day 3 - Session 3"
-      }
-    },
     "1bdeb52cce89a70d05e3696d580acae38933746e88d89ff959f29acf7c49f661": {
       "created_at": "2026-12-12T11:30:19.708796+00:00",
       "kind": "live-title",
@@ -1524,15 +1506,6 @@
         "raw": "Red Stars vs. Diables Noirs"
       }
     },
-    "1eea46cef32079e2ecf5fa45a37272bf8ae0227718e7219bfbaad258523f389b": {
-      "created_at": "2026-11-21T07:51:50.725170+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "UFC 334 Gane vs Hokit",
-        "description": "Coverage of UFC 334 Gane against Hokit.",
-        "raw": "FC 334 Gane v Hokit - Special Feed"
-      }
-    },
     "1f13a532094a73be3f8eca9e20c3ab7d1f569d574876013d3b93fb5d9881e34c": {
       "created_at": "2026-12-19T07:02:01.103514+00:00",
       "kind": "live-title",
@@ -1549,15 +1522,6 @@
         "clean_title": "Gonzaga vs. Creighton",
         "description": "Coverage of Gonzaga against Creighton.",
         "raw": "Gonzaga @ Creighton"
-      }
-    },
-    "1f6f99849bbb809f15dffcca31f0e84e4b50561f109483adc116b67d7004b9d9": {
-      "created_at": "2026-11-21T07:51:50.725168+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Clemson @ Duke",
-        "description": "Coverage of Clemson against Duke.",
-        "raw": "Clemson @ Duke"
       }
     },
     "1f8d850736a6430b2997ea71b121eee5c915c3011490f62fa86e9130067c9579": {
@@ -1612,15 +1576,6 @@
         "clean_title": "AEW Saturday Tailgate Brawl",
         "description": "Coverage of AEW Saturday Tailgate Brawl.",
         "raw": "AEW Saturday Tailgate Brawl"
-      }
-    },
-    "20849b6edf52792849a5113f87d69a0732b37a4bf231137ca09b691758a4f57d": {
-      "created_at": "2026-11-21T07:51:50.725161+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Baylor @ USC",
-        "description": "Coverage of Baylor against USC.",
-        "raw": "Baylor @ USC"
       }
     },
     "20a61924acd66f8584b8029ab15ff1fa25702c3363216738f4e6b62bf6ca49a0": {
@@ -2320,7 +2275,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-21T07:46:51.220027+00:00"
+      "retry_after": "2026-12-21T08:17:06.718163+00:00"
     },
     "2c205333934e25ce26e91a839e73438eba6ac30926b6e2858b47dd99d07a9e2c": {
       "created_at": "2026-12-13T06:02:17.252192+00:00",
@@ -2392,15 +2347,6 @@
         "clean_title": "49ers @ Chargers",
         "description": "Coverage of 49ers against Chargers.",
         "raw": "49ers @ Chargers (Spanish Broadcast)"
-      }
-    },
-    "2d6c6e6448421289ec407a5b74652eb7c6a183a6d7dc18c0fae1a8a2801cf316": {
-      "created_at": "2026-11-21T07:51:50.725175+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Georgia State Race Night One",
-        "description": "Coverage of Georgia State Race Night One.",
-        "raw": "Georgia State Race Night One"
       }
     },
     "2d8cded969de9ba89ec8028db1c32ce2d01eb5df6b705cc8f6735d752cde175c": {
@@ -3159,15 +3105,6 @@
         "raw": "MLTT - Week 6: New York Slice vs. Los Angeles Spinners"
       }
     },
-    "3ffddc65056d5c991663fa85340c3340e8db30432146255115dd3ece37258c7e": {
-      "created_at": "2026-11-21T07:52:04.205412+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Southern Thunder Super Dirt Series Championship",
-        "description": "Coverage of Southern Thunder Super Dirt Series Championship.",
-        "raw": "Southern Thunder Super Dirt Series Championship"
-      }
-    },
     "400bc41f576289fd067d9ba6af4b2db04a33fa322540632a1cdb051387efbb4b": {
       "created_at": "2026-12-13T11:02:19.254834+00:00",
       "kind": "live-title",
@@ -3355,15 +3292,6 @@
         "clean_title": "Ghana vs. Ecuador",
         "description": "Coverage of Ghana against Ecuador.",
         "raw": "Ghana vs. Ecuador"
-      }
-    },
-    "43c3e6548d291bcef014b871a8e1649d3c92227ae7037fe0241431f9f550d786": {
-      "created_at": "2026-11-21T07:52:04.205387+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Oregon vs Michigan State",
-        "description": "Coverage of Oregon against Michigan State.",
-        "raw": "Oregon @ Michigan State"
       }
     },
     "43dd7b8a1336dac68732d3c0adc1d520300b2c6e388061c78941cd97f7235ab8": {
@@ -3598,15 +3526,6 @@
         "clean_title": "New Village Community Club vs. Devonshire Colts",
         "description": "Coverage of New Village Community Club against Devonshire Colts.",
         "raw": "New Village Community Club vs. Devonshire Colts"
-      }
-    },
-    "4a85ee9814f289ac41cb43a55afff49dd3ea7850c22225c1a0a0a3a07205f02b": {
-      "created_at": "2026-11-21T07:51:50.725172+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Fight Clubbing 45",
-        "description": "Coverage of Fight Clubbing 45.",
-        "raw": "Fight Clubbing 45"
       }
     },
     "4ada87d2a63a46afda8349fc01c1137bcdb502782b9af81a41e30611105ea112": {
@@ -4525,15 +4444,6 @@
         "clean_title": "Mammoth vs Predators",
         "description": "Coverage of Mammoth against Predators.",
         "raw": "Mammoth @ Predators"
-      }
-    },
-    "5a98f477a5699e1644d579cabf912c68ed67bedfe70e6b97f9c978e169f8dab6": {
-      "created_at": "2026-11-21T07:51:50.725157+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "BKFC Fight Night Myrtle Beach: Richardson vs. Oxendine",
-        "description": "Coverage of BKFC Fight Night Myrtle Beach: Richardson against Oxendine.",
-        "raw": "BKFC Fight Night Myrtle Beach: Richardson vs. Oxendine"
       }
     },
     "5ab8ac14dd0aa7faf4d64815991f5da5f40b9bd3bf827d0d750641a213367d62": {
@@ -5571,15 +5481,6 @@
         "raw": "PTL Bazar Brothers FC vs. Côte d'Or FC"
       }
     },
-    "70469a8e13ff97a7df91bbd021abfb54924bf0c853c65fe0ec2297a5ceb72d68": {
-      "created_at": "2026-11-21T07:52:04.205425+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "USAC Chase Johnson Classic Merced",
-        "description": "Coverage of USAC Chase Johnson Classic Merced.",
-        "raw": "USAC Chase Johnson Classic Merced"
-      }
-    },
     "70b337ee4757099dff83e739a8402d41ac6b646fe957b8a9116511f200ca32f1": {
       "created_at": "2026-12-08T16:28:01.293658+00:00",
       "kind": "live-title",
@@ -6565,7 +6466,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-21T07:46:51.220027+00:00"
+      "retry_after": "2026-12-21T08:17:06.718163+00:00"
     },
     "8415a0a7602019853bac0f0920da162d05529dcc9483bb11ecb51c6d567aa130": {
       "created_at": "2026-12-13T11:31:59.864243+00:00",
@@ -7926,15 +7827,6 @@
         "raw": "Liberté FC vs. ASN Nigelec"
       }
     },
-    "9e3c1afc16c8f993fc150a20cd57d7ea1fe18794f295e203e86eccedcd4161e2": {
-      "created_at": "2026-11-21T07:52:04.205420+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Sydney Nova Scotia Draw 16",
-        "description": "Coverage of Sydney Nova Scotia Draw 16.",
-        "raw": "Sydney, Nova Scotia - Day 4 - Draw 16"
-      }
-    },
     "9e3db7a0323ec4e7f00e53965656b46f8f88115cd1ccec5cbcc8d9b538432a27": {
       "created_at": "2026-12-13T10:32:18.642252+00:00",
       "kind": "live-title",
@@ -8128,7 +8020,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-21T07:46:51.220027+00:00"
+      "retry_after": "2026-12-21T08:17:06.718163+00:00"
     },
     "a2accdf8a3c607982988bf29f65cc86b73c56a299de42dc5441ee541ed28a593": {
       "created_at": "2026-11-24T16:24:06.251820+00:00",
@@ -8245,15 +8137,6 @@
         "clean_title": "AS Bakaridjan vs. FC Diarra",
         "description": "Coverage of AS Bakaridjan against FC Diarra.",
         "raw": "AS Bakaridjan vs. FC Diarra"
-      }
-    },
-    "a46f9ec5ebc19c861bca8af39e35876b871410fbf1a4e4c7ce4b37ccc3d61bfc": {
-      "created_at": "2026-11-21T07:52:04.205417+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Stein vs Antonietti",
-        "description": "Coverage of Stein against Antonietti.",
-        "raw": "Stein v Antonietti"
       }
     },
     "a4de877aa091e9e8bacc47c80b924c5f05b347e47f8887c401e34f6387b33b86": {
@@ -8515,15 +8398,6 @@
         "clean_title": "Medina United vs. Greater Tomorrow",
         "description": "Coverage of Medina United against Greater Tomorrow.",
         "raw": "Medina United vs. Greater Tomorrow"
-      }
-    },
-    "ab7616cc5328c4bb0b6be7ecfeadf10da6027c416d6b1ae8c67c3c734b2c65a8": {
-      "created_at": "2026-11-21T07:51:50.725163+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Bobby Martin Memorial Flip Flop 50 Night Two",
-        "description": "Coverage of Bobby Martin Memorial Flip Flop 50 Night Two.",
-        "raw": "Bobby Martin Memorial Flip Flop 50 Night Two"
       }
     },
     "abb3e80323c966181f13d67245ed0784f3684a9e785fc116a11906a23d40e4fc": {
@@ -9453,15 +9327,6 @@
         "raw": "Fylde vs. Aldershot"
       }
     },
-    "be931b69e8e98738d6499093371347a0ec18f7b190418c8052e3073f5688fd49": {
-      "created_at": "2026-11-21T07:52:04.205407+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Shuriken Fight Series 25",
-        "description": "Coverage of Shuriken Fight Series 25.",
-        "raw": "Shuriken Fight Series 25"
-      }
-    },
     "bea68d22a512728511b6955da55e053b05ec5d19e1a45461d257e7aba567a78a": {
       "created_at": "2026-12-13T05:01:59.405551+00:00",
       "kind": "live-title",
@@ -9505,15 +9370,6 @@
         "clean_title": "Peristeri Betsson vs. UCAM Murcia",
         "description": "Coverage of Peristeri Betsson against UCAM Murcia.",
         "raw": "Peristeri Betsson vs. UCAM Murcia"
-      }
-    },
-    "c015fbfac5e9ea48588e4bb63c671f22f547d93caf2331ee305229f3e2968135": {
-      "created_at": "2026-11-21T07:51:50.725165+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Bowling Green @ Toledo",
-        "description": "Coverage of Bowling Green against Toledo.",
-        "raw": "Bowling Green @ Toledo"
       }
     },
     "c01b1283741e0c916e217570055074d6412f3c4e7e6bacacff758ce536335674": {
@@ -10938,15 +10794,6 @@
         "raw": "Maui Invitational - Quarterfinal: Providence vs. VCU"
       }
     },
-    "db385d801dc0e2b1d2423e1a9ced9ea1642d43831a8b081948c454dbf9c7e46c": {
-      "created_at": "2026-11-21T07:52:04.205422+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Top Level Pro 25 Thanksgiving Throwdown",
-        "description": "Coverage of Top Level Pro 25 Thanksgiving Throwdown.",
-        "raw": "Top Level Pro 25 Thanksgiving Throwdown"
-      }
-    },
     "db7c961a2107b43e74908014d9ec7f3c1ff5cbfe7611578613725821b7869297": {
       "created_at": "2026-11-22T05:36:53.443949+00:00",
       "kind": "live-title",
@@ -11026,15 +10873,6 @@
         "clean_title": "Providence vs Syracuse",
         "description": "Coverage of Providence against Syracuse.",
         "raw": "Providence vs. Syracuse"
-      }
-    },
-    "dda4cceddd4afcc751093137822128aff2c1c5c16916826ba9ac309fbb2643d2": {
-      "created_at": "2026-11-21T07:51:50.725144+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "AEW Saturday Tailgate Brawl",
-        "description": "Coverage of AEW Saturday Tailgate Brawl.",
-        "raw": "AEW Saturday Tailgate Brawl"
       }
     },
     "dda6a5874de2597a18d950dc27434daa4771feb73c18f713f7f3289b16c78728": {
@@ -11217,15 +11055,6 @@
         "raw": "Defence Force FC vs. Club Sando FC"
       }
     },
-    "e0c417c67533d716ef8a67d734f52188e584d070a48ab1b6c651159813f027c4": {
-      "created_at": "2026-11-21T07:51:50.725173+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Georgia @ Georgia Tech",
-        "description": "Coverage of Georgia against Georgia Tech.",
-        "raw": "Georgia @ Georgia Tech"
-      }
-    },
     "e1390c1acdeb79ae79d7410a14e1bae60d40da5227bdfb5286738123cfcc72d1": {
       "created_at": "2026-12-16T05:02:25.063252+00:00",
       "kind": "live-title",
@@ -11338,7 +11167,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-21T07:46:51.220027+00:00"
+      "retry_after": "2026-12-21T08:17:06.718163+00:00"
     },
     "e3a0287a7a95275a0eebeeead3bed05d527008a1182df2e7e0c2fbbce480ecc1": {
       "created_at": "2026-12-12T11:10:58.791978+00:00",
@@ -11491,15 +11320,6 @@
         "clean_title": "NC State vs Florida State",
         "description": "Coverage of NC State against Florida State.",
         "raw": "NC State @ Florida State"
-      }
-    },
-    "e6658a549d520b500ec6adcc0fa291dbb8d4b8c4b634a2278e12196cabf02754": {
-      "created_at": "2026-11-21T07:52:04.205409+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Snowball Derby",
-        "description": "Coverage of Snowball Derby.",
-        "raw": "Snowball Derby"
       }
     },
     "e66db09d30fbf6574f46b856612c6935964e44bc07833519c670f3de027e7e7a": {
@@ -12010,7 +11830,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-21T07:46:51.220027+00:00"
+      "retry_after": "2026-12-21T08:17:06.718163+00:00"
     },
     "f0658cac8f7874ab3f4297e668230e72fca3c6837fcd4719af1979781e6190ee": {
       "created_at": "2026-11-25T20:11:14.165420+00:00",
@@ -12574,7 +12394,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-21T07:46:51.220027+00:00"
+      "retry_after": "2026-12-21T08:17:06.718163+00:00"
     },
     "f9d3717aac7b699bbcc9121c515489c026872a61cb2fc24c7b523878e3e9c01f": {
       "created_at": "2026-12-15T05:02:06.737971+00:00",
