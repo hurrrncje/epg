@@ -409,7 +409,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-21T05:46:49.874534+00:00"
+      "retry_after": "2026-12-21T06:18:19.691314+00:00"
     },
     "0880c6443da49d5b460fda04e1d308c27b555dc316268ba81360ca830e8792bd": {
       "created_at": "2026-12-19T17:31:53.924870+00:00",
@@ -649,7 +649,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-21T05:46:49.874534+00:00"
+      "retry_after": "2026-12-21T06:18:19.691314+00:00"
     },
     "0c3eb28efd18d7941980d62edd040f66dbcf74c5c62b38abb4e3e3a27fa3ca0b": {
       "created_at": "2026-12-12T12:02:21.178305+00:00",
@@ -2320,7 +2320,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-21T05:46:49.874534+00:00"
+      "retry_after": "2026-12-21T06:18:19.691314+00:00"
     },
     "2c205333934e25ce26e91a839e73438eba6ac30926b6e2858b47dd99d07a9e2c": {
       "created_at": "2026-12-13T06:02:17.252192+00:00",
@@ -2977,15 +2977,6 @@
         "clean_title": "Inka MMA 64",
         "description": "Coverage of Inka MMA 64.",
         "raw": "Inka MMA 64"
-      }
-    },
-    "3a4341ad6adf47ee85512b356535686d3e11e9aee5756969b435518310472bb1": {
-      "created_at": "2026-11-21T05:35:11.812311+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Oktagon 98 Legierski vs. Buchinger",
-        "description": "Coverage of Oktagon 98 Legierski against Buchinger.",
-        "raw": "Oktagon 98 Legierski v Buchinger"
       }
     },
     "3a5c303f1d5574a67218789497f72b9a55c8d6654af063678baee100b32fb493": {
@@ -5337,15 +5328,6 @@
         "raw": "Frisco Football Classic: North Texas vs. Buffalo"
       }
     },
-    "6c145bcfeca7c603faf1dccca959ad7d7567222b6926391dd8011b1e3837f8cf": {
-      "created_at": "2026-11-21T05:35:15.722099+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "World Elite Sumo: Pro Era V",
-        "description": "Coverage of World Elite Sumo: Pro Era V.",
-        "raw": "WES Pro Sumo New Era V"
-      }
-    },
     "6c4d6ec5bfb02f130c59b72e774abf0ceb916766ffe9faa11f4afba7a637f9a2": {
       "created_at": "2026-12-17T16:01:51.487235+00:00",
       "kind": "live-title",
@@ -6583,7 +6565,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-21T05:46:49.874534+00:00"
+      "retry_after": "2026-12-21T06:18:19.691314+00:00"
     },
     "8415a0a7602019853bac0f0920da162d05529dcc9483bb11ecb51c6d567aa130": {
       "created_at": "2026-12-13T11:31:59.864243+00:00",
@@ -6655,15 +6637,6 @@
         "clean_title": "Surrey 89ers vs. London Lions",
         "description": "Coverage of Surrey 89ers against London Lions.",
         "raw": "Surrey 89ers - London Lions"
-      }
-    },
-    "8593d4127ea00fac86a8f16a9723edffa96074e7fe77d01bae6db13614c2b4f3": {
-      "created_at": "2026-11-21T05:35:11.812297+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "KOK 130 Radomski vs. Rifa",
-        "description": "Coverage of KOK 130 Radomski against Rifa.",
-        "raw": "KOK 130 Radomski v Rifa"
       }
     },
     "85bb71fdee6ed91f8f409666ef8cfc01dd83ea78146b30ef519fba5d102a8054": {
@@ -8155,7 +8128,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-21T05:46:49.874534+00:00"
+      "retry_after": "2026-12-21T06:18:19.691314+00:00"
     },
     "a2accdf8a3c607982988bf29f65cc86b73c56a299de42dc5441ee541ed28a593": {
       "created_at": "2026-11-24T16:24:06.251820+00:00",
@@ -8173,15 +8146,6 @@
         "clean_title": "Redstall vs Brankaer",
         "description": "Coverage of Redstall against Brankaer.",
         "raw": "Redstall v Brankaer"
-      }
-    },
-    "a3145a9560a3c8d5ebe02cd43241d8197369595b58677135604f79f06d29b964": {
-      "created_at": "2026-11-21T05:35:11.812306+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "New Mexico vs. Wyoming",
-        "description": "Coverage of New Mexico against Wyoming.",
-        "raw": "New Mexico @ Wyoming"
       }
     },
     "a31a7aaca3d1c7eff7a7ccf2c53b5ccdeaae1e2db736960bb893ccb7e716ea22": {
@@ -8623,15 +8587,6 @@
         "clean_title": "Cincinnati Bengals @ Carolina Panthers, New Orleans Saints @ Tampa Bay Buccaneers, Jacksonville Jaguars @ Houston Texans, Indianapolis Colts @ Tennessee Titans",
         "description": "Coverage of Cincinnati Bengals against Carolina Panthers, New Orleans Saints @ Tampa Bay Buccaneers, Jacksonville Jaguars @ Houston Texans, Indianapolis Colts @ Tennessee Titans.",
         "raw": "CIN @ CAR, NO @ TB, JAX @ HOU, IND @ TEN"
-      }
-    },
-    "aca76288e57290a978dbf2650964522e4d467e06ea25adda5324089c48d6fb4d": {
-      "created_at": "2026-11-21T05:35:11.812301+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "MLTT - Week 6: New York Slice vs. Atlanta Blazers",
-        "description": "Coverage of MLTT - Week 6: New York Slice against Atlanta Blazers.",
-        "raw": "MLTT - Week 6: New York Slice vs. Atlanta Blazers"
       }
     },
     "aca86be139843252816d1b514472dc51f08a0ad8a1a0b22f114d244b9c618350": {
@@ -10254,15 +10209,6 @@
         "raw": "Real Estelí FC vs. Rancho Santana FC"
       }
     },
-    "ccac60f7e0495b011e62834ea9976e67c024362888c680da51bb674acb253908": {
-      "created_at": "2026-11-21T05:35:11.812308+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "North Melbourne Kangaroos Women vs. Sydney Swans Women",
-        "description": "Coverage of North Melbourne Kangaroos Women against Sydney Swans Women.",
-        "raw": "North Melbourne Kangaroos Women vs. Sydney Swans Women"
-      }
-    },
     "ccd56da7bc7dbfca1c9fe0af2995641bfb9aba7bf4667a318bd76074e3dbe4a2": {
       "created_at": "2026-12-19T14:31:51.593177+00:00",
       "kind": "live-title",
@@ -10452,15 +10398,6 @@
         "raw": "AEW Saturday Tailgate Brawl"
       }
     },
-    "d0e7f440e0d773ea01209b4f63d3cfef54f720aa96f1626f5409209671f20758": {
-      "created_at": "2026-11-21T05:35:11.812304+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Melbourne Demons Women vs. Carlton Blues Women",
-        "description": "Coverage of Melbourne Demons Women against Carlton Blues Women.",
-        "raw": "Melbourne Demons Women vs. Carlton Blues Women"
-      }
-    },
     "d0f446c413c47515f233ac2c3e97d4db8a834a5f8e95f216fc4db37f27cee8c2": {
       "created_at": "2026-12-17T14:02:17.483670+00:00",
       "kind": "live-title",
@@ -10603,15 +10540,6 @@
         "clean_title": "Blackhawks @ Kraken",
         "description": "Coverage of Blackhawks against Kraken.",
         "raw": "Blackhawks @ Kraken"
-      }
-    },
-    "d22c5e3ebf0d5485d7f959530bccb08b9e57187837fa152371804d0f37045627": {
-      "created_at": "2026-11-21T05:35:11.812293+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Jones vs. Pettus",
-        "description": "Coverage of Jones against Pettus.",
-        "raw": "Jones vs. Pettus (Polish Commentary)"
       }
     },
     "d26212bbe3a89044e90ca9263d80101f5f0632c61dbd22417bbc8900424e380c": {
@@ -11163,15 +11091,6 @@
         "raw": "China PR U17 vs. Fiji U17"
       }
     },
-    "de6fd442aec348081db7d23549d058328d601893083b19e6ff123c6d4ab0cbf2": {
-      "created_at": "2026-11-21T05:35:11.812277+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Jones vs. Pettus",
-        "description": "Coverage of Jones against Pettus.",
-        "raw": "Jones vs. Pettus"
-      }
-    },
     "df0664a2bd8c13e740ead281c120e7b6666716fac2acef306c04a2ac7325986a": {
       "created_at": "2026-11-28T21:53:09.745803+00:00",
       "kind": "live-title",
@@ -11419,7 +11338,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-21T05:46:49.874534+00:00"
+      "retry_after": "2026-12-21T06:18:19.691314+00:00"
     },
     "e3a0287a7a95275a0eebeeead3bed05d527008a1182df2e7e0c2fbbce480ecc1": {
       "created_at": "2026-12-12T11:10:58.791978+00:00",
@@ -11925,15 +11844,6 @@
         "raw": "UFC Fight Nigh - Special Feed"
       }
     },
-    "ec01c17bbe7aa7a0625ecac62ff5b8e6d835aed3ceb7652a91249d548a836d23": {
-      "created_at": "2026-11-21T05:35:11.812299+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "MLTT - Week 6: Los Angeles Spinners vs. Portland Paddlers",
-        "description": "Coverage of MLTT - Week 6: Los Angeles Spinners against Portland Paddlers.",
-        "raw": "MLTT - Week 6: Los Angeles Spinners vs. Portland Paddlers"
-      }
-    },
     "ec62d7883d5f6ce89834d52b7736cef85634d2f298772fbe1a1f28cbc0055f20": {
       "created_at": "2026-12-03T21:49:05.378060+00:00",
       "kind": "live-title",
@@ -12060,15 +11970,6 @@
         "raw": "Cage Fury FC 163"
       }
     },
-    "eee28db106ab631168aa3d661ff019c821a2dcf1f243bfd23535dfd0bbe905de": {
-      "created_at": "2026-11-21T05:35:11.812310+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Oakland vs. Purdue",
-        "description": "Coverage of Oakland against Purdue.",
-        "raw": "Oakland @ Purdue"
-      }
-    },
     "ef318aa52eda681f56751b62296d266fc2ffdc4c4f496c71eeaeb3037045671c": {
       "created_at": "2026-12-17T05:32:01.856784+00:00",
       "kind": "live-title",
@@ -12109,7 +12010,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-21T05:46:49.874534+00:00"
+      "retry_after": "2026-12-21T06:18:19.691314+00:00"
     },
     "f0658cac8f7874ab3f4297e668230e72fca3c6837fcd4719af1979781e6190ee": {
       "created_at": "2026-11-25T20:11:14.165420+00:00",
@@ -12399,15 +12300,6 @@
         "raw": "Flames @ Panthers"
       }
     },
-    "f5b534b2cb1a4e3dcd994597829bf3ef629df633788bf6be972692c4bcec5caa": {
-      "created_at": "2026-11-21T05:35:15.722115+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "WOW FC: WOW 34",
-        "description": "Coverage of WOW FC: WOW 34.",
-        "raw": "WOW 34"
-      }
-    },
     "f5c37e0c4f5a8eeb19d24f75c444f6159cc8e56f938c078604e0d52140985949": {
       "created_at": "2026-11-29T20:53:40.197757+00:00",
       "kind": "live-title",
@@ -12682,7 +12574,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-21T05:46:49.874534+00:00"
+      "retry_after": "2026-12-21T06:18:19.691314+00:00"
     },
     "f9d3717aac7b699bbcc9121c515489c026872a61cb2fc24c7b523878e3e9c01f": {
       "created_at": "2026-12-15T05:02:06.737971+00:00",
