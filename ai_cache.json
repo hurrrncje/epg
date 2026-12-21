@@ -1080,15 +1080,6 @@
         "raw": "AEW Saturday Tailgate Brawl"
       }
     },
-    "17c6b30fb917cc1247649bcf2dec4876de10a4c347dfee004fc5fd47a7d78eab": {
-      "created_at": "2026-11-21T15:25:46.310377+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Washington State vs Duke",
-        "description": "Coverage of Washington State against Duke.",
-        "raw": "Washington State vs. Duke"
-      }
-    },
     "17deb6a9fa73e9b11b2253a6f39513a8433fe113696ecffd7b7c44f7bbbb2800": {
       "created_at": "2026-12-19T07:02:01.103518+00:00",
       "kind": "live-title",
@@ -1330,15 +1321,6 @@
         "clean_title": "Naiza FC 87",
         "description": "Coverage of Naiza FC 87.",
         "raw": "Naiza FC 87"
-      }
-    },
-    "1d352bf126e295afb188c1f1e47922c81041dcad25bec4d9ecbb0f18c4b9a0d4": {
-      "created_at": "2026-11-21T15:25:46.310379+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Wild at Canucks",
-        "description": "Coverage of Wild at Canucks.",
-        "raw": "Wild @ Canucks"
       }
     },
     "1d4cd09e6c0758e7c9814bcbf05ff370fc1d92729d9ab1879df0848c500ff9d2": {
@@ -1998,15 +1980,6 @@
         "raw": "2 Plateaux FC vs. Nour FC"
       }
     },
-    "27596f5b26622d0f04bc8ff3c64f6e09c0f24c8d282afd2983a563a12182a138": {
-      "created_at": "2026-11-21T15:25:46.310382+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Wisconsin at Purdue",
-        "description": "Coverage of Wisconsin at Purdue.",
-        "raw": "Wisconsin @ Purdue"
-      }
-    },
     "27ab5d531dbb26da5f8f487be629d039deedfb96391a5058980d60c7ee501990": {
       "created_at": "2026-12-09T06:08:15.582590+00:00",
       "kind": "live-title",
@@ -2464,15 +2437,6 @@
         "clean_title": "Greece U17 vs. Senegal U17",
         "description": "Coverage of Greece U17 against Senegal U17.",
         "raw": "Greece U17 vs. Senegal U17"
-      }
-    },
-    "32736d28c584bfda3b0a5a2adfb3942551cf3dfbf9c88f51c834071ce7882f7f": {
-      "created_at": "2026-11-21T15:25:46.310363+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Vanderbilt at Florida",
-        "description": "Coverage of Vanderbilt at Florida.",
-        "raw": "Vanderbilt @ Florida"
       }
     },
     "3294ae0f2f31d74ceb9920097cf2c7dfdf0ce0caed76fd9fd71157cf5926d2a4": {
@@ -2979,15 +2943,6 @@
         "raw": "Grambling @ Duke"
       }
     },
-    "3ec711a29c1e93c5d79453a8656d03875467378b87d09f4360e779eef1758ed1": {
-      "created_at": "2026-11-21T15:25:41.697005+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Sydney, Nova Scotia - Day 5 - Women’s Quarter-Finals",
-        "description": "Coverage of Sydney, Nova Scotia - Day 5 - Women’s Quarter-Finals.",
-        "raw": "Sydney, Nova Scotia - Day 5 - Women’s Quarter-Finals"
-      }
-    },
     "3ed8fd1bfe53864605beab575d9e5e77e07b69587cf79a97a4e4905a8609439e": {
       "created_at": "2026-12-13T12:31:45.691759+00:00",
       "kind": "live-title",
@@ -3168,15 +3123,6 @@
         "raw": "Porto vs. Oliveirense"
       }
     },
-    "42c91707d31e29ecfe3f2ba9a20c5a18125a7ee1c8943da40ab8df02e13c7c57": {
-      "created_at": "2026-11-21T15:25:41.696999+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Sydney, Nova Scotia - Day 5 - Men’s & Women’s Semi-Finals",
-        "description": "Coverage of Sydney, Nova Scotia - Day 5 - Men’s & Women’s Semi-Finals.",
-        "raw": "Sydney, Nova Scotia - Day 5 - Men’s & Women’s Semi-Finals"
-      }
-    },
     "42fcbcd649de8c4fa1aeb6ee3c2f020b7ad73c286bd0ff07d2126326240302ec": {
       "created_at": "2026-12-12T11:47:08.001065+00:00",
       "kind": "live-title",
@@ -3346,15 +3292,6 @@
         "clean_title": "Erislandy Lara vs Tim Tszyu (Prelims)",
         "description": "Coverage of Erislandy Lara against Tim Tszyu (Prelims).",
         "raw": "Lara vs. Tszyu: Prelims"
-      }
-    },
-    "48832c2a4fe5b33132f01744d5e114664506b73f109eca94f1154c041df55c99": {
-      "created_at": "2026-11-21T15:25:41.697013+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Texas Tech vs Baylor",
-        "description": "Coverage of Texas Tech against Baylor.",
-        "raw": "Texas Tech @ Baylor"
       }
     },
     "48b488a3bc7c23e951921c574b4a8d8190220aaf5c72656aef8d1b57ee3fd223": {
@@ -3604,7 +3541,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-21T15:17:01.868866+00:00"
+      "retry_after": "2026-12-21T15:47:04.570739+00:00"
     },
     "4dd16bd3096aa01488dd5b3a0e3440db3d2a78f04921af93f69bc63f93dc575c": {
       "created_at": "2026-12-05T19:30:46.181365+00:00",
@@ -3721,15 +3658,6 @@
         "clean_title": "Flyers at Bruins",
         "description": "Coverage of Flyers at Bruins.",
         "raw": "Flyers @ Bruins"
-      }
-    },
-    "4f046a4be1c63ac3716afc3603d7ddf3f7f6e8a43258560d0da530432d76b543": {
-      "created_at": "2026-11-21T15:25:41.697016+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "UCAM Murcia vs Zaragoza",
-        "description": "Coverage of UCAM Murcia against Zaragoza.",
-        "raw": "UCAM Murcia vs. Zaragoza"
       }
     },
     "4f3e8c4d701895a5782c81a692e91eda198060118d70eb4ff3a473030ab6361a": {
@@ -4254,15 +4182,6 @@
         "raw": "Illinois @ Northwestern"
       }
     },
-    "59669f287796f75e6fe6ab82934cb487592f37db3f7a49d57d09f7fd0a4da764": {
-      "created_at": "2026-11-21T15:25:41.696995+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Stanford vs California",
-        "description": "Coverage of Stanford against California.",
-        "raw": "Stanford @ California"
-      }
-    },
     "59959ecbc907ed1c25718922a6373f46623a3e65bbd2187621c1ae78f1d2463e": {
       "created_at": "2026-11-28T14:31:03.718891+00:00",
       "kind": "live-title",
@@ -4546,7 +4465,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-21T15:17:01.868866+00:00"
+      "retry_after": "2026-12-21T15:47:04.570739+00:00"
     },
     "604d394e3ce31ce2f67294ea01abb159a6b06128a9d5732dc015dea546b6b878": {
       "created_at": "2026-11-22T05:36:53.443944+00:00",
@@ -5052,15 +4971,6 @@
         "raw": "Georgia Tech @ Georgia"
       }
     },
-    "6b5d25123752e85885ad6c1f93035e037c0f705b2155b012fd6afcfbb65b5e4c": {
-      "created_at": "2026-11-21T15:25:41.697011+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Texas A&M vs Oklahoma",
-        "description": "Coverage of Texas A&M against Oklahoma.",
-        "raw": "Texas A&M @ Oklahoma"
-      }
-    },
     "6b866f768f6129a698f496a49c496890bf95b125839a9f7b309240bed9d5fb9b": {
       "created_at": "2026-12-13T12:31:45.691766+00:00",
       "kind": "live-title",
@@ -5101,7 +5011,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-21T15:17:01.868866+00:00"
+      "retry_after": "2026-12-21T15:47:04.570739+00:00"
     },
     "6c0bcead8e39cc58daebefd91912a0eb026732a38761614af919b18e22840f1d": {
       "created_at": "2026-12-16T08:01:55.897764+00:00",
@@ -5499,15 +5409,6 @@
         "raw": "AS GNN vs. AS Police"
       }
     },
-    "734110e04acaa21ec5df4f4a326b9974943f3b65b653272e2d9a626325ace76a": {
-      "created_at": "2026-11-21T15:25:41.696977+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Sporting Cascades vs Majestic FC",
-        "description": "Coverage of Sporting Cascades against Majestic FC.",
-        "raw": "Sporting Cascades vs. Majestic FC"
-      }
-    },
     "73857b5941dfa4f1af9258429b2c00fe97746bd3f8c1662d513990a7cd16cb38": {
       "created_at": "2026-12-08T16:27:29.476453+00:00",
       "kind": "live-title",
@@ -5634,24 +5535,6 @@
         "raw": "Panthers @ Capitals"
       }
     },
-    "75b120a70f0d8ce8299fc329437b19f6021459f3162fedbe7ac7f0ac7744ae35": {
-      "created_at": "2026-11-21T15:25:41.697009+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Tamworth vs Eastleigh",
-        "description": "Coverage of Tamworth against Eastleigh.",
-        "raw": "Tamworth vs. Eastleigh"
-      }
-    },
-    "75d1d2257d011d0fc82e9fc4f1a94794471318c74999c4bebd9e143679e8736f": {
-      "created_at": "2026-11-21T15:25:41.697007+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Syracuse vs Boston College",
-        "description": "Coverage of Syracuse against Boston College.",
-        "raw": "Syracuse @ Boston College"
-      }
-    },
     "7673ffc8d42a1d2df3844f36b0daf161ae83c5604a832c29e74506c11fcfbf65": {
       "created_at": "2026-12-17T05:32:01.856777+00:00",
       "kind": "live-title",
@@ -5659,15 +5542,6 @@
         "clean_title": "Morehead State @ Tennessee",
         "description": "Coverage of Morehead State against Tennessee.",
         "raw": "Morehead State @ Tennessee"
-      }
-    },
-    "76e81c4cfeb88b63bb36feabdf6c4f18639a182f01ad4691c90e544165e2f160": {
-      "created_at": "2026-11-21T15:25:46.310370+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Virginia Tech at Miami",
-        "description": "Coverage of Virginia Tech at Miami.",
-        "raw": "Virginia Tech @ Miami"
       }
     },
     "77342b159a431c973a16674caba2b02e62cc3f9a38000e3b3347f02673d23a7c": {
@@ -5965,24 +5839,6 @@
         "clean_title": "Uruguay U17 vs France U17",
         "description": "Coverage of Uruguay U17 against France U17.",
         "raw": "Uruguay U17 vs. France U17"
-      }
-    },
-    "7d0da0e69134a3416f615b76d29c9547f102e728f8345c9abb1c13b53fcbbf25": {
-      "created_at": "2026-11-21T15:25:46.310385+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Yeovil vs Forest Green",
-        "description": "Coverage of Yeovil against Forest Green.",
-        "raw": "Yeovil vs. Forest Green"
-      }
-    },
-    "7d57f09a68fda2a2ea2c5b306389f5b645836a85902b52412a4464321ed1ac51": {
-      "created_at": "2026-11-21T15:25:41.697001+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Sydney, Nova Scotia - Day 5 - Men’s Quarter-Finals",
-        "description": "Coverage of Sydney, Nova Scotia - Day 5 - Men’s Quarter-Finals.",
-        "raw": "Sydney, Nova Scotia - Day 5 - Men’s Quarter-Finals"
       }
     },
     "7db00464d951ae936e8c24ce43623ce1fc6748fbb82af8e98b8cf36d085f54a9": {
@@ -6664,7 +6520,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-21T15:17:01.868866+00:00"
+      "retry_after": "2026-12-21T15:47:04.570739+00:00"
     },
     "8b77a331c80509466155df4556950997df84afe997c691b3f5f7bd7f6d57f67a": {
       "created_at": "2026-12-04T08:29:20.683035+00:00",
@@ -7165,7 +7021,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-21T15:17:01.868866+00:00"
+      "retry_after": "2026-12-21T15:47:04.570739+00:00"
     },
     "9574a9d2b80572a4ad3b072d941f100a0fa218146d8de5fe2c365bb15050a8af": {
       "created_at": "2026-11-24T16:23:58.593219+00:00",
@@ -8116,7 +7972,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-21T15:17:01.868866+00:00"
+      "retry_after": "2026-12-21T15:47:04.570739+00:00"
     },
     "a8c74a3b9a2da88ea56c2eed5ecf49d05a792df2136b2deb6e19e0990218f654": {
       "created_at": "2026-12-06T09:28:16.278122+00:00",
@@ -8656,15 +8512,6 @@
         "clean_title": "Comoros U16 vs. Mauritius U16",
         "description": "Coverage of Comoros U16 against Mauritius U16.",
         "raw": "Comoros U16 vs. Mauritius U16"
-      }
-    },
-    "b4175b85816d86a2768417b28da8fca0ff6fb0560e6d9096b5ed4f307a4aa9d3": {
-      "created_at": "2026-11-21T15:25:46.310375+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Wake Forest at Georgia Tech",
-        "description": "Coverage of Wake Forest at Georgia Tech.",
-        "raw": "Wake Forest @ Georgia Tech"
       }
     },
     "b434d6c802c76b59c110b9508cc811bacf86672e90dcc597351929f9d757282a": {
@@ -9900,15 +9747,6 @@
         "raw": "ES Bingerville vs. Atlantis FC"
       }
     },
-    "ce1b1140d00c167fae08dde5182bec6dee1ae9b008c94d5a15a5f367c041a35c": {
-      "created_at": "2026-11-21T15:25:46.310344+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "VT @ MIM, UGA @ SC, UK @ MIZ, STAN @ CAL",
-        "description": "Coverage of VT against MIM, UGA @ SC, UK @ MIZ, STAN @ CAL.",
-        "raw": "VT @ MIM, UGA @ SC, UK @ MIZ, STAN @ CAL"
-      }
-    },
     "ce6da3539b09073e5fea286b5388dbc9c3c717e1517de240878ac498932addc0": {
       "created_at": "2026-12-18T23:02:43.131970+00:00",
       "kind": "live-title",
@@ -11124,15 +10962,6 @@
         "raw": "Ischgl Trophy 2026 : Day 3"
       }
     },
-    "e7a459a7c78f1282eaa3b5a050475fb55174c0fc98c8d920ac0f8b1add4da26a": {
-      "created_at": "2026-11-21T15:25:46.310373+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Wake Forest at Georgia Tech, Vanderbilt at UF, Syracuse at BC, Memphis at Navy",
-        "description": "Coverage of Wake Forest at Georgia Tech, Vanderbilt at UF, Syracuse at BC, Memphis at Navy.",
-        "raw": "WAKE @ GT, VAN @ UF, SYR @ BC, MEM @ NAVY"
-      }
-    },
     "e7a610cf96f40992130f096b586b815bfb3923e1ed8e9f9c8d67d0136baa1a10": {
       "created_at": "2026-12-09T06:08:15.582603+00:00",
       "kind": "live-title",
@@ -11968,15 +11797,6 @@
         "clean_title": "Glory Rivals 6",
         "description": "Coverage of Glory Rivals 6.",
         "raw": "Glory Rivals 6"
-      }
-    },
-    "f7e2933fb064401346521277a1195843860aa701135c9b0dd9abee9a94d90183": {
-      "created_at": "2026-11-21T15:25:46.310367+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Verona Longines Global Champions Tour Super Grand Prix",
-        "description": "Coverage of Verona Longines Global Champions Tour Super Grand Prix.",
-        "raw": "Verona - Longines Global Champions Tour Super Grand Prix"
       }
     },
     "f816ca93a6265c872113e33b21f58ef9035eb71c8ac889471a9f407265307a7c": {
