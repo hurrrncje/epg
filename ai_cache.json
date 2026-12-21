@@ -909,12 +909,6 @@
         "raw": "Estonia vs. France"
       }
     },
-    "12410ac929ed976f272c99d324c1fa6c968bf7ba7514e84014796e0544dd0258": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-12-20T23:46:38.763072+00:00"
-    },
     "1285801457424ca45dfe558400d03779bc508659027f0dda0b473ce758f7f8d8": {
       "created_at": "2026-12-19T14:01:59.582575+00:00",
       "kind": "live-title",
@@ -3354,12 +3348,6 @@
         "raw": "Ghana vs. Ecuador"
       }
     },
-    "43a79e4345e76e376836ea076072ff2b74192d3cea970277464c2c01484397df": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-12-20T23:46:38.763072+00:00"
-    },
     "43c3e6548d291bcef014b871a8e1649d3c92227ae7037fe0241431f9f550d786": {
       "created_at": "2026-11-21T07:52:04.205387+00:00",
       "kind": "live-title",
@@ -4169,12 +4157,6 @@
         "description": "Coverage of CO Bouaflé against Leader Académie.",
         "raw": "CO Bouaflé vs. Leader Académie"
       }
-    },
-    "53a5444d2a61bac495d8be6506584f8d9a4d622a01fba4aef7e129102988a372": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-12-20T23:46:38.763072+00:00"
     },
     "53b53433f600c1ad0a6888d7c1e4f4d6a9d3ccbb83886051e8262b1853a2c52d": {
       "created_at": "2026-11-23T11:32:25.825761+00:00",
@@ -6587,12 +6569,6 @@
         "description": "Coverage of Miami (OH) against Western Michigan.",
         "raw": "Miami (OH) @ Western Michigan"
       }
-    },
-    "83f7895d3c08955934380bc62036307b60335616e322513404c0d4a491369a22": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-12-20T23:46:38.763072+00:00"
     },
     "840d95be2bbb59cbfea13140462114287d684aac507f838c26c205176f4fb412": {
       "created_at": "2026-12-06T18:15:37.751244+00:00",
@@ -9618,12 +9594,6 @@
         "raw": "Maryland @ USC"
       }
     },
-    "c13cf59faeb34d8a7eed825991f85d9dbdf7661220b50d8cf760e330c5147ca0": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-12-20T23:46:38.763072+00:00"
-    },
     "c1468d9b882b929ba07c427f58ca48f74ecadd7347d104d50d0f2d1dbe92be1e": {
       "created_at": "2026-12-17T16:01:51.487243+00:00",
       "kind": "live-title",
@@ -9938,12 +9908,6 @@
         "description": "Coverage of Ravens against Steelers.",
         "raw": "Ravens @ Steelers"
       }
-    },
-    "c6c1a7286da6a8e7c6b827071a4a18d1bc24bdae332e9d91b1a186f0c5061de9": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-12-20T23:46:38.763072+00:00"
     },
     "c6ce367085df77aef677b0d7179d5536d01a47a8c9cb535f8dbe4f001ef51008": {
       "created_at": "2026-12-05T11:10:47.095353+00:00",
@@ -10745,12 +10709,6 @@
         "description": "Coverage of Hawks FC against Hart FC.",
         "raw": "Hawks FC vs. Hart FC"
       }
-    },
-    "d456d342c78d091db82117b9b155958452669be647ebcb367f35efe1dfbeffeb": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-12-20T23:46:38.763072+00:00"
     },
     "d476fb4de192f45c82dad7191e5ae2f21f756d21f67460f00b137441911ae249": {
       "created_at": "2026-12-19T05:02:04.421997+00:00",
@@ -11661,12 +11619,6 @@
         "raw": "Jets @ Wild"
       }
     },
-    "e77518a9cf643faf3e6abaf7a2b6181e3d1ef171861313bfd8e02ca1c1919f44": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-12-20T23:46:38.763072+00:00"
-    },
     "e795a59de38328e2e25b4e45b8fe54219b64844dfc43ad1a5977800b506c6c40": {
       "created_at": "2026-12-13T11:31:59.864277+00:00",
       "kind": "live-title",
@@ -11747,12 +11699,6 @@
         "description": "Coverage of Roma against Juventus.",
         "raw": "Roma vs. Juventus"
       }
-    },
-    "e82e1cad913625defc0475398c222e06fceea16d9cd5fed03bb3d1ced5bb65bb": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-12-20T23:46:38.763072+00:00"
     },
     "e86973d39b7169af274ce9eb775accea3c8f594af2036bd655d94845cd597584": {
       "created_at": "2026-12-12T12:02:17.029633+00:00",
@@ -12104,12 +12050,6 @@
         "description": "Coverage of Sharks against Golden Knights.",
         "raw": "Sharks @ Golden Knights"
       }
-    },
-    "ef3a963a847a49bf0e1264a85aa8619ff9ea7f85b624538d83dba3778b9ef9aa": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-12-20T23:46:38.763072+00:00"
     },
     "efb0748a492fa2a999d6cc501a9c377076d362191de8480edb8894e444c2637f": {
       "created_at": "2026-11-28T14:31:23.786717+00:00",
