@@ -3502,10 +3502,13 @@
       }
     },
     "4dc0f616edfc118fe9a7213242c1e0fbb514c4f0ebeb26f66d0c97b4d08e27fb": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-21T19:02:21.433834+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-21T18:46:52.020474+00:00"
+      "result": {
+        "clean_title": "Patriots vs Chiefs",
+        "description": "Coverage of Patriots against Chiefs.",
+        "raw": "Patriots @ Chiefs"
+      }
     },
     "4dd16bd3096aa01488dd5b3a0e3440db3d2a78f04921af93f69bc63f93dc575c": {
       "created_at": "2026-12-05T19:30:46.181365+00:00",
@@ -4399,10 +4402,13 @@
       }
     },
     "6040b629437a618f07bcb5267e6a4eb21fe34ff70c6750c08c6752524cdf7e7a": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-21T19:02:21.433815+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-21T18:46:52.020474+00:00"
+      "result": {
+        "clean_title": "Melka Nono vs Menge",
+        "description": "Coverage of Melka Nono against Menge.",
+        "raw": "Melka Nono vs. Menge"
+      }
     },
     "604d394e3ce31ce2f67294ea01abb159a6b06128a9d5732dc015dea546b6b878": {
       "created_at": "2026-11-22T05:36:53.443944+00:00",
@@ -4945,10 +4951,13 @@
       }
     },
     "6bf5cf9f3ff65c96950bd92775839d665850d16c69e79cf502b0804cec79370f": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-21T19:02:21.433843+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-21T18:46:52.020474+00:00"
+      "result": {
+        "clean_title": "Wolfsburg vs Union Berlin",
+        "description": "Coverage of Wolfsburg against Union Berlin.",
+        "raw": "Wolfsburg vs. Union Berlin"
+      }
     },
     "6c0bcead8e39cc58daebefd91912a0eb026732a38761614af919b18e22840f1d": {
       "created_at": "2026-12-16T08:01:55.897764+00:00",
@@ -6445,10 +6454,13 @@
       }
     },
     "8b71ada1f247b90f7336ddb040003352b6919222083db7e5fac95d3c14d088fa": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-21T19:02:21.433839+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-21T18:46:52.020474+00:00"
+      "result": {
+        "clean_title": "Potato Bowl: Western Michigan vs Texas State",
+        "description": "Coverage of Potato Bowl: Western Michigan against Texas State.",
+        "raw": "Potato Bowl: Western Michigan vs. Texas State"
+      }
     },
     "8b77a331c80509466155df4556950997df84afe997c691b3f5f7bd7f6d57f67a": {
       "created_at": "2026-12-04T08:29:20.683035+00:00",
@@ -6946,10 +6958,13 @@
       }
     },
     "955c10a129658260bc2ff0064bb1435c0eab429850f40a1c8f7798a7988e13ef": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-21T19:02:21.433841+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-21T18:46:52.020474+00:00"
+      "result": {
+        "clean_title": "TMT FA vs Colley Stars FC",
+        "description": "Coverage of TMT FA against Colley Stars FC.",
+        "raw": "TMT FA vs. Colley Stars FC"
+      }
     },
     "9574a9d2b80572a4ad3b072d941f100a0fa218146d8de5fe2c365bb15050a8af": {
       "created_at": "2026-11-24T16:23:58.593219+00:00",
@@ -7861,10 +7876,13 @@
       }
     },
     "a890e9e75b529d52143fad01c5facd4f5847bf8939acf509ca1a8615b27c9730": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-21T19:02:21.433837+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-21T18:46:52.020474+00:00"
+      "result": {
+        "clean_title": "Patriots vs Chiefs",
+        "description": "Coverage of Patriots against Chiefs.",
+        "raw": "Patriots @ Chiefs (Spanish Broadcast)"
+      }
     },
     "a8c74a3b9a2da88ea56c2eed5ecf49d05a792df2136b2deb6e19e0990218f654": {
       "created_at": "2026-12-06T09:28:16.278122+00:00",
