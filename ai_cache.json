@@ -405,6 +405,12 @@
         "raw": "AZN @ KSU, UGA @ SC, UK @ MIZ, PITT @ LOU"
       }
     },
+    "08029f924ffb6267ed23cf94fa2324519c23c9c79b3574ac48192eab9f37971b": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-21T05:17:00.297938+00:00"
+    },
     "0880c6443da49d5b460fda04e1d308c27b555dc316268ba81360ca830e8792bd": {
       "created_at": "2026-12-19T17:31:53.924870+00:00",
       "kind": "live-title",
@@ -484,6 +490,15 @@
         "clean_title": "Spain U17 vs Fiji U17",
         "description": "Coverage of Spain U17 against Fiji U17.",
         "raw": "Spain U17 vs. Fiji U17"
+      }
+    },
+    "09c7d82fb3aaf8c27c27855065c1149b40bb7e3d0eb9abf7b9cf82c888a2fb87": {
+      "created_at": "2026-12-21T05:02:02.795697+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Stanford vs Ohio State",
+        "description": "Coverage of Stanford against Ohio State.",
+        "raw": "Stanford vs. Ohio State"
       }
     },
     "09d9fce4382c25c0522fe898b80df95a5fa3f83e7ab883525d82d08a7f68004e": {
@@ -629,6 +644,12 @@
         "description": "Coverage of Blue Jackets against Devils.",
         "raw": "Blue Jackets @ Devils"
       }
+    },
+    "0c354dd099b373fa0ca855d6ec874781d2c96d45a28967157f4a6bf1be27c8c7": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-21T05:17:00.297938+00:00"
     },
     "0c3eb28efd18d7941980d62edd040f66dbcf74c5c62b38abb4e3e3a27fa3ca0b": {
       "created_at": "2026-12-12T12:02:21.178305+00:00",
@@ -2294,6 +2315,12 @@
         "description": "Coverage of AEW Saturday Tailgate Brawl.",
         "raw": "AEW Saturday Tailgate Brawl"
       }
+    },
+    "2be24c877ea0ab0c46d11ca26d59d2e5598a9d9b134350accb3020d35370226c": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-21T05:17:00.297938+00:00"
     },
     "2c205333934e25ce26e91a839e73438eba6ac30926b6e2858b47dd99d07a9e2c": {
       "created_at": "2026-12-13T06:02:17.252192+00:00",
@@ -4021,6 +4048,15 @@
         "clean_title": "Manchester Basketball vs Biotekno Korfez Basket",
         "description": "Basketball coverage of Manchester Basketball against Biotekno Korfez Basket.",
         "raw": "Manchester Basketball vs. Biotekno Korfez Basket"
+      }
+    },
+    "52a0627565d1eef5599db1ad54fa7dc03221c200cf34cddb0c886fc6109552f5": {
+      "created_at": "2026-12-21T05:02:02.795700+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "UFC Fight Night - Special Feed",
+        "description": "Coverage of UFC Fight Night - Special Feed.",
+        "raw": "UFC Fight Nigh - Special Feed"
       }
     },
     "52a96568c7c3f2e03f04c0c1afe49297f0e348a7476f5cc52ed9bcf676e7990f": {
@@ -6543,6 +6579,12 @@
         "raw": "Real Madrid vs. Andorra"
       }
     },
+    "840dfc3e775e4765a2927c2d824123bee383c42c9b10be0fa3e2460373fc0d46": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-21T05:17:00.297938+00:00"
+    },
     "8415a0a7602019853bac0f0920da162d05529dcc9483bb11ecb51c6d567aa130": {
       "created_at": "2026-12-13T11:31:59.864243+00:00",
       "kind": "live-title",
@@ -8109,6 +8151,12 @@
         "raw": "Medina United vs. Greater Tomorrow"
       }
     },
+    "a282cca73c8d23278c74fc503254ce8c61b2a1f1f816b36430b1eda7d2c37d4a": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-21T05:17:00.297938+00:00"
+    },
     "a2accdf8a3c607982988bf29f65cc86b73c56a299de42dc5441ee541ed28a593": {
       "created_at": "2026-11-24T16:24:06.251820+00:00",
       "kind": "live-title",
@@ -9126,6 +9174,15 @@
         "raw": "Phoenix Marrakesh vs. Hilal Temara"
       }
     },
+    "b88387e9b8b56433ead781aa5cf80e0a2638f860c8e815428e5e5b949b1fa2b9": {
+      "created_at": "2026-12-21T05:02:02.795682+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Rangers vs Islanders",
+        "description": "Coverage of Rangers against Islanders.",
+        "raw": "Rangers @ Islanders"
+      }
+    },
     "b88be3b878e3614e46bf0403213772dc88d412bea72d0190c3abccb50299cb91": {
       "created_at": "2026-12-08T16:27:29.476447+00:00",
       "kind": "live-title",
@@ -9593,6 +9650,12 @@
         "description": "Coverage of Eagles against Cowboys (Spanish Broadcast).",
         "raw": "Eagles @ Cowboys (Spanish Broadcast)"
       }
+    },
+    "c1ca56005a87ebb7a128a74625ea40cd0bd5e55a9e09587c4db74462f6875593": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-21T05:17:00.297938+00:00"
     },
     "c1d55c970e0b66629e01b05cd45a3900a25a80d2fd24f91054dcf5f0650b4def": {
       "created_at": "2026-12-08T16:27:29.476462+00:00",
@@ -11106,6 +11169,12 @@
         "raw": "China PR U17 vs. Fiji U17"
       }
     },
+    "de6af5cb072a40d964a7b4994d9e608f41680aba8eb0ec157ebd28f91f263bdb": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-21T05:17:00.297938+00:00"
+    },
     "de6fd442aec348081db7d23549d058328d601893083b19e6ff123c6d4ab0cbf2": {
       "created_at": "2026-11-21T05:35:11.812277+00:00",
       "kind": "live-title",
@@ -11357,6 +11426,12 @@
         "description": "Coverage of RAF 16: Chimaev against Evans.",
         "raw": "RAF 16 Chimaev v Evans"
       }
+    },
+    "e390077ea26e24a0e6219d686de38f8cce1571ae6e6921a8f5991c36164a1d42": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-21T05:17:00.297938+00:00"
     },
     "e3a0287a7a95275a0eebeeead3bed05d527008a1182df2e7e0c2fbbce480ecc1": {
       "created_at": "2026-12-12T11:10:58.791978+00:00",
@@ -12042,6 +12117,12 @@
         "raw": "AEW Worlds End"
       }
     },
+    "f0194c36503cf4432346619d3d9d63f29741480240081f2486537203d815dea9": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-21T05:17:00.297938+00:00"
+    },
     "f0658cac8f7874ab3f4297e668230e72fca3c6837fcd4719af1979781e6190ee": {
       "created_at": "2026-11-25T20:11:14.165420+00:00",
       "kind": "live-title",
@@ -12609,6 +12690,12 @@
         "raw": "Barcelona vs. Força Lleida"
       }
     },
+    "f989e2db9e8c7d6841cbe67b8ca1e25e528c03df8aa56a77face4cf9523c540b": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-21T05:17:00.297938+00:00"
+    },
     "f9d3717aac7b699bbcc9121c515489c026872a61cb2fc24c7b523878e3e9c01f": {
       "created_at": "2026-12-15T05:02:06.737971+00:00",
       "kind": "live-title",
@@ -12979,6 +13066,8 @@
       }
     }
   },
-  "provider_cooldowns": {},
+  "provider_cooldowns": {
+    "gemini": "2026-12-21T11:01:59.726125+00:00"
+  },
   "version": 1
 }
