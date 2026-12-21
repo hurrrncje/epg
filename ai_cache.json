@@ -409,7 +409,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-21T05:17:00.297938+00:00"
+      "retry_after": "2026-12-21T05:46:49.874534+00:00"
     },
     "0880c6443da49d5b460fda04e1d308c27b555dc316268ba81360ca830e8792bd": {
       "created_at": "2026-12-19T17:31:53.924870+00:00",
@@ -649,7 +649,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-21T05:17:00.297938+00:00"
+      "retry_after": "2026-12-21T05:46:49.874534+00:00"
     },
     "0c3eb28efd18d7941980d62edd040f66dbcf74c5c62b38abb4e3e3a27fa3ca0b": {
       "created_at": "2026-12-12T12:02:21.178305+00:00",
@@ -2320,7 +2320,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-21T05:17:00.297938+00:00"
+      "retry_after": "2026-12-21T05:46:49.874534+00:00"
     },
     "2c205333934e25ce26e91a839e73438eba6ac30926b6e2858b47dd99d07a9e2c": {
       "created_at": "2026-12-13T06:02:17.252192+00:00",
@@ -6583,7 +6583,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-21T05:17:00.297938+00:00"
+      "retry_after": "2026-12-21T05:46:49.874534+00:00"
     },
     "8415a0a7602019853bac0f0920da162d05529dcc9483bb11ecb51c6d567aa130": {
       "created_at": "2026-12-13T11:31:59.864243+00:00",
@@ -8155,7 +8155,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-21T05:17:00.297938+00:00"
+      "retry_after": "2026-12-21T05:46:49.874534+00:00"
     },
     "a2accdf8a3c607982988bf29f65cc86b73c56a299de42dc5441ee541ed28a593": {
       "created_at": "2026-11-24T16:24:06.251820+00:00",
@@ -9650,12 +9650,6 @@
         "description": "Coverage of Eagles against Cowboys (Spanish Broadcast).",
         "raw": "Eagles @ Cowboys (Spanish Broadcast)"
       }
-    },
-    "c1ca56005a87ebb7a128a74625ea40cd0bd5e55a9e09587c4db74462f6875593": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-12-21T05:17:00.297938+00:00"
     },
     "c1d55c970e0b66629e01b05cd45a3900a25a80d2fd24f91054dcf5f0650b4def": {
       "created_at": "2026-12-08T16:27:29.476462+00:00",
@@ -11169,12 +11163,6 @@
         "raw": "China PR U17 vs. Fiji U17"
       }
     },
-    "de6af5cb072a40d964a7b4994d9e608f41680aba8eb0ec157ebd28f91f263bdb": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-12-21T05:17:00.297938+00:00"
-    },
     "de6fd442aec348081db7d23549d058328d601893083b19e6ff123c6d4ab0cbf2": {
       "created_at": "2026-11-21T05:35:11.812277+00:00",
       "kind": "live-title",
@@ -11431,7 +11419,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-21T05:17:00.297938+00:00"
+      "retry_after": "2026-12-21T05:46:49.874534+00:00"
     },
     "e3a0287a7a95275a0eebeeead3bed05d527008a1182df2e7e0c2fbbce480ecc1": {
       "created_at": "2026-12-12T11:10:58.791978+00:00",
@@ -12121,7 +12109,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-21T05:17:00.297938+00:00"
+      "retry_after": "2026-12-21T05:46:49.874534+00:00"
     },
     "f0658cac8f7874ab3f4297e668230e72fca3c6837fcd4719af1979781e6190ee": {
       "created_at": "2026-11-25T20:11:14.165420+00:00",
@@ -12694,7 +12682,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-21T05:17:00.297938+00:00"
+      "retry_after": "2026-12-21T05:46:49.874534+00:00"
     },
     "f9d3717aac7b699bbcc9121c515489c026872a61cb2fc24c7b523878e3e9c01f": {
       "created_at": "2026-12-15T05:02:06.737971+00:00",
