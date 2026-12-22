@@ -724,7 +724,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-22T11:46:32.796350+00:00"
+      "retry_after": "2026-12-22T12:16:58.555638+00:00"
     },
     "0fb80ecd77c657c44568ac34b87149415b17ac82cec12531923cff302d8d61c6": {
       "created_at": "2026-12-07T00:39:42.317869+00:00",
@@ -2059,10 +2059,13 @@
       }
     },
     "2ad6d6e7e09c4c9c2b138651a8ec64572c1b31eeafc3fa760930dccdb0ddcdc9": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-22T12:02:00.429723+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-22T11:46:34.891581+00:00"
+      "result": {
+        "clean_title": "Oakland vs. Michigan State",
+        "description": "Coverage of Oakland against Michigan State.",
+        "raw": "Oakland @ Michigan State"
+      }
     },
     "2af299d8e92c558a485ea11a13f30f90a6f3d525fd47492bc10b57d4f038be01": {
       "created_at": "2026-11-24T16:23:55.945457+00:00",
@@ -3004,7 +3007,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-22T11:46:32.796350+00:00"
+      "retry_after": "2026-12-22T12:16:58.555638+00:00"
     },
     "41829d84beb041209d44e220e7e075013397ad7af04ab3a88614e3f06cd58a84": {
       "created_at": "2026-12-20T15:32:08.347019+00:00",
@@ -3343,7 +3346,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-22T11:46:32.796350+00:00"
+      "retry_after": "2026-12-22T12:16:58.555638+00:00"
     },
     "4ac54964f066adf394ba08e19d9338779d8960534f3aff64be20120aa9fbf924": {
       "created_at": "2026-12-21T14:02:26.354382+00:00",
@@ -4993,10 +4996,13 @@
       }
     },
     "6cf136e22f32374f9ed63e79b5b99e85dbad3d9ca1381e4d3e033eaf2174778a": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-22T12:02:00.429729+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-22T11:46:34.891581+00:00"
+      "result": {
+        "clean_title": "Providence vs. Villanova",
+        "description": "Coverage of Providence against Villanova.",
+        "raw": "Providence @ Villanova"
+      }
     },
     "6d2a84917c1cb40d5fa18e1c78ad25995e678a2a516fe22cac6b0a83d4a39620": {
       "created_at": "2026-12-12T11:10:58.791957+00:00",
@@ -5179,10 +5185,13 @@
       }
     },
     "6ff70ab617919b0efccd0e873fb97d9e4eace21780aa82eddeaf349d65dbf591": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-22T12:02:00.429730+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-22T11:46:34.891581+00:00"
+      "result": {
+        "clean_title": "Puerto Rico Bowl: Delaware vs. Miami (OH)",
+        "description": "Coverage of Puerto Rico Bowl: Delaware against Miami (OH).",
+        "raw": "Puerto Rico Bowl: Delaware vs. Miami (OH)"
+      }
     },
     "7038b8db5a5d87de234a1e57958eb5492187942005ab76db7f33d9c2a1904c2b": {
       "created_at": "2026-11-27T22:57:00.275998+00:00",
@@ -5203,10 +5212,13 @@
       }
     },
     "70c5095038db8a7f555e68c101b9f7156fdb3ef13bd823a4e156d9e97afd7502": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-22T12:02:00.429721+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-22T11:46:34.891581+00:00"
+      "result": {
+        "clean_title": "Nanterre 92 vs. Trabzonspor Basketbol",
+        "description": "Coverage of Nanterre 92 against Trabzonspor Basketbol.",
+        "raw": "Nanterre 92 vs. Trabzonspor Basketbol"
+      }
     },
     "70d399210e84e7dadf39d91bbf6c82222f33ee39dc78ba16a0348f6ae0d7996a": {
       "created_at": "2026-12-16T08:01:55.897771+00:00",
@@ -5929,10 +5941,13 @@
       }
     },
     "801732313118a69e6e6dfefe7d66969df8a53065cdf81ac2ef75d3462b4f9625": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-22T12:02:00.429732+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-22T11:46:34.891581+00:00"
+      "result": {
+        "clean_title": "Purdue-Fort Wayne vs. Wisconsin",
+        "description": "Coverage of Purdue-Fort Wayne against Wisconsin.",
+        "raw": "Purdue-Fort Wayne @ Wisconsin"
+      }
     },
     "80fdadda0798b3f24521964174c6e2bf66b9eea23514f598c9424326b8f90a26": {
       "created_at": "2026-11-28T21:53:28.340227+00:00",
@@ -6466,10 +6481,13 @@
       }
     },
     "8b73750596e539a6183a5771cd3c01ace542f42ab9782f7caf5ef0155bee6b33": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-22T12:02:00.429718+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-22T11:46:34.891581+00:00"
+      "result": {
+        "clean_title": "Mississippi Valley State vs. Ohio State",
+        "description": "Coverage of Mississippi Valley State against Ohio State.",
+        "raw": "Mississippi Valley State @ Ohio State"
+      }
     },
     "8b77a331c80509466155df4556950997df84afe997c691b3f5f7bd7f6d57f67a": {
       "created_at": "2026-12-04T08:29:20.683035+00:00",
@@ -7552,10 +7570,13 @@
       }
     },
     "9eaa4382efd481b1e825338d8a8b195ffb612fe32188736f4d765ab28267371e": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-22T12:02:00.429704+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-22T11:46:34.891581+00:00"
+      "result": {
+        "clean_title": "Louisiana vs. LSU",
+        "description": "Coverage of Louisiana against LSU.",
+        "raw": "Louisiana @ LSU"
+      }
     },
     "9eda895a734df64ee18c5958a899fda629abdf29d64cf7289fb33cce18744678": {
       "created_at": "2026-11-27T04:32:35.915425+00:00",
@@ -8449,10 +8470,13 @@
       }
     },
     "b30ddb9fdff52f5bd6ea698e0b62e9d32a47b13c85ce80b6f7b1bf20aa54a3ab": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-22T12:02:00.429725+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-22T11:46:34.891581+00:00"
+      "result": {
+        "clean_title": "Oklahoma vs. SMU",
+        "description": "Coverage of Oklahoma against SMU.",
+        "raw": "Oklahoma @ SMU"
+      }
     },
     "b32ac2bf319aff61e5d42f1cc5ce4a8131ba0f69fa92f9bb5e7cbaffd0fa50ee": {
       "created_at": "2026-12-16T10:31:56.782081+00:00",
@@ -9544,10 +9568,13 @@
       }
     },
     "cb63d3925cfaa9f70e28d43e9ae2cac82dcf93af00d90df10afa4d7ff6d33322": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-22T12:02:00.429734+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-22T11:46:34.891581+00:00"
+      "result": {
+        "clean_title": "Sabah vs. Vilnius Rytas",
+        "description": "Coverage of Sabah against Vilnius Rytas.",
+        "raw": "Sabah vs. Vilnius Rytas"
+      }
     },
     "cb64ad9c3edd6181c31500ddd5cea292c112d4c26a95aecc9682ab657edc0e20": {
       "created_at": "2026-12-12T12:02:17.029639+00:00",
@@ -9634,7 +9661,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-22T11:46:32.796350+00:00"
+      "retry_after": "2026-12-22T12:16:58.555638+00:00"
     },
     "cd35312b1b1059281b9eb5eb526581e1f8834faa45eaa6e7b1d1db544c59fb9c": {
       "created_at": "2026-11-27T04:32:35.915437+00:00",
@@ -9757,7 +9784,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-22T11:46:32.796350+00:00"
+      "retry_after": "2026-12-22T12:16:58.555638+00:00"
     },
     "d0b22d9a3a948ec0d799d73edfcff6bafbc8df6eef7441cb104ebbeda130c3e9": {
       "created_at": "2026-11-25T20:11:17.849951+00:00",
@@ -10150,7 +10177,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-22T11:46:32.796350+00:00"
+      "retry_after": "2026-12-22T12:16:58.555638+00:00"
     },
     "d8724a89610def71d44612d4914128ee8c6e082399fb0e4f7250243ab1b7f5c9": {
       "created_at": "2026-12-13T11:01:57.086067+00:00",
@@ -10237,13 +10264,13 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-22T11:46:32.796350+00:00"
+      "retry_after": "2026-12-22T12:16:58.555638+00:00"
     },
     "d9e29400a58dae0d013e697a326f2dfb6f0fb8239740627f27cbc2185003ff0f": {
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-22T11:46:32.796350+00:00"
+      "retry_after": "2026-12-22T12:16:58.555638+00:00"
     },
     "d9e68943805b3584fd62e0cdba48da78ee7b168bf88bb4bae2fb3bc6084cb17c": {
       "created_at": "2026-11-24T16:23:58.593217+00:00",
@@ -10570,10 +10597,13 @@
       }
     },
     "e195252b5de58bf09827f569916700763536d6bd5001d53b3d77eeb9ae27fddc": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-22T12:02:00.429727+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-22T11:46:34.891581+00:00"
+      "result": {
+        "clean_title": "Pau-Lacq-Orthez vs. Boulazac",
+        "description": "Coverage of Pau-Lacq-Orthez against Boulazac.",
+        "raw": "Pau-Lacq-Orthez vs. Boulazac"
+      }
     },
     "e1b3ba1bec3551f4be3a3488350dcde90d4f7304aa89f558d0a585addc8c57a5": {
       "created_at": "2026-11-29T20:53:45.008707+00:00",
@@ -10885,7 +10915,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-22T11:46:32.796350+00:00"
+      "retry_after": "2026-12-22T12:16:58.555638+00:00"
     },
     "e7b2023dfebc0b49a8f6ebd63750895c3b26e41a90f4fc2dfcef2e6313d20113": {
       "created_at": "2026-12-13T11:02:19.254832+00:00",
@@ -11845,7 +11875,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-22T11:46:32.796350+00:00"
+      "retry_after": "2026-12-22T12:16:58.555638+00:00"
     },
     "fa2c603d67ded0ef64e9ddf58f6369bc61f7dccd77e13ad8c73e771ac5102ff5": {
       "created_at": "2026-12-09T17:16:52.161422+00:00",
