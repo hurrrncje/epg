@@ -414,6 +414,15 @@
         "raw": "Al Ansar vs. Nejmeh SC"
       }
     },
+    "094d7e578a81125703073605b6e3f8a82a98a84b6365c938e3903008324a14d1": {
+      "created_at": "2026-12-22T05:02:01.876191+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "UFC Fight Night - Special Feed",
+        "description": "Coverage of UFC Fight Night - Special Feed.",
+        "raw": "UFC Fight Nigh - Special Feed"
+      }
+    },
     "094f20ad3e6456efbd7b64cb758de4b6b3867bf19c8ebadb89c58877b9fb5b1e": {
       "created_at": "2026-11-24T16:23:55.945448+00:00",
       "kind": "live-title",
@@ -3051,6 +3060,12 @@
         "raw": "Esgueira vs. Braga"
       }
     },
+    "41ff26d62fc62e907039b1993b862ff3238645d9ee948d94d92b7ab0977ac03d": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-22T05:16:59.741399+00:00"
+    },
     "4242509f5ffaf46a9b89933883a372c24868ac0b3660acde8dcd853de327b454": {
       "created_at": "2026-12-15T14:01:59.164484+00:00",
       "kind": "live-title",
@@ -3896,6 +3911,12 @@
         "description": "Coverage of Inside The Ring - Dec 3: On The Road at Benavidez against Cieslak.",
         "raw": "Inside The Ring - Dec 3: On The Road at Benavidez vs. Cieslak"
       }
+    },
+    "5415a2eaa823533684ce8e41be88361e3aeffb79a41da8d618adfa8be0be7694": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-22T05:16:59.741399+00:00"
     },
     "5437c2844f74b39ec8a3f763461fb0e76f22846d24d086f624029e71446041c5": {
       "created_at": "2026-12-10T09:58:44.664573+00:00",
@@ -5427,6 +5448,12 @@
         "raw": "Southern Utah @ Washington"
       }
     },
+    "7510a22dc46555a632a671e5eeaa3e8ba489c1b4dd773877808ef2a0c664a247": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-22T05:16:59.741399+00:00"
+    },
     "75310920f1aa70b179f16a9dd263efeaf1392b8942e1380cc55d900900b04368": {
       "created_at": "2026-12-02T00:21:08.305713+00:00",
       "kind": "live-title",
@@ -5723,6 +5750,12 @@
         "description": "Coverage of Fanja against Al Nasr.",
         "raw": "Fanja vs. Al Nasr"
       }
+    },
+    "7c180eb6e3381094505e655f390798a42aeee2a57f22512be1f91f3e5b2f1319": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-22T05:16:59.741399+00:00"
     },
     "7c4e58f58af5377b8a462c762d0a440922d1a5456cb61d9ebf17347c97298333": {
       "created_at": "2026-11-28T21:53:17.021611+00:00",
@@ -7389,6 +7422,12 @@
         "raw": "Nancy vs. Saint Quentin"
       }
     },
+    "9d5b572f0b8e396a1734775af06d8e49cbabc7ae99d4d4ceb8a7e87d7bb086ea": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-22T05:16:59.741399+00:00"
+    },
     "9d65b16f311114249a88fc3e70d5066208d6a85bb6a442ad3e4ff7d9a1236039": {
       "created_at": "2026-12-03T21:49:14.593448+00:00",
       "kind": "live-title",
@@ -7605,6 +7644,12 @@
         "raw": "MLTT - Week 8: Chicago Wind vs. Los Angeles Spinners"
       }
     },
+    "a1a17b6113c7bbd7cdbb7e8b9be1d0cc9610fd6befb3cad504d272bdc2a04458": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-22T05:16:59.741399+00:00"
+    },
     "a1ab705b121472f6f0b321ac63c4c57c90166db2666e1f7be96d7d36769149c4": {
       "created_at": "2026-11-28T04:57:59.009886+00:00",
       "kind": "live-title",
@@ -7767,6 +7812,15 @@
         "raw": "FC Tevragh-Zeina vs. Kaedi FC"
       }
     },
+    "a5121a24ee58e640367923d7f1e8e531863885077ae877a21ce69c5fc0b50d6f": {
+      "created_at": "2026-12-22T05:02:01.876172+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Patriots vs Chiefs",
+        "description": "Coverage of Patriots against Chiefs.",
+        "raw": "Patriots @ Chiefs (Spanish Broadcast)"
+      }
+    },
     "a517169720fa849ef1008e57662d8ab2af883c9cfedcafecccea2301b9399992": {
       "created_at": "2026-12-17T14:31:41.404020+00:00",
       "kind": "live-title",
@@ -7838,6 +7892,12 @@
         "description": "Coverage of Campbell against Duke.",
         "raw": "Campbell @ Duke"
       }
+    },
+    "a78a7035faa557d7f9a90ecc1a58eda6bb0646219708667f801dcecd81904269": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-22T05:16:59.741399+00:00"
     },
     "a7dd4149f91f59cc497645729aea11a5e0d1bab0e8829898114d6c3c5e30c97d": {
       "created_at": "2026-11-27T22:56:52.123845+00:00",
@@ -8791,15 +8851,6 @@
         "clean_title": "Cacace vs Ball",
         "description": "Coverage of Cacace against Ball.",
         "raw": "Cacace vs. Ball"
-      }
-    },
-    "bd873a6fb306e95734553e0af44034666bc2f7fccb764956517cb8d42bee8713": {
-      "created_at": "2026-11-22T04:39:16.266230+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Georgia State Race Championship",
-        "description": "Coverage of Georgia State Race Championship.",
-        "raw": "Georgia State Race Championship Sunday"
       }
     },
     "bda30bb7f6095f40eacafe53dd3c05c941d0ade6efe5eee4b322dd7f86744e61": {
@@ -11574,6 +11625,12 @@
         "raw": "Tuff N Uff 159"
       }
     },
+    "f760f66667195fa00c7bd08e87fadcc2955f1386b9f37a9af6c119448a5c02f2": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-22T05:16:59.741399+00:00"
+    },
     "f79a8af2cce281d7c0dd888c8e681219427f0616451a5853820401ddb96a13e1": {
       "created_at": "2026-12-18T23:02:43.131965+00:00",
       "kind": "live-title",
@@ -11609,6 +11666,12 @@
         "description": "Coverage of Glory Rivals 6.",
         "raw": "Glory Rivals 6"
       }
+    },
+    "f7c7a08c35f39454895b073d08bd98459e67f906308fc66202b325c82eef5b95": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-22T05:16:59.741399+00:00"
     },
     "f816ca93a6265c872113e33b21f58ef9035eb71c8ac889471a9f407265307a7c": {
       "created_at": "2026-12-10T09:58:44.664569+00:00",
@@ -11807,6 +11870,12 @@
         "description": "Coverage of Ohio State against Notre Dame.",
         "raw": "Ohio State @ Notre Dame"
       }
+    },
+    "fb99a81e5c2bcbd8ed68f6708d264bda0cbdf595ca8851241bd082b5daf92ed2": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-22T05:16:59.741399+00:00"
     },
     "fba11ff241b1f93e9b8e1e0a72a1816a6c12bb27ed10cd1c70e724f58910e9c0": {
       "created_at": "2026-12-19T07:02:01.103521+00:00",
@@ -12106,6 +12175,8 @@
       }
     }
   },
-  "provider_cooldowns": {},
+  "provider_cooldowns": {
+    "gemini": "2026-12-22T11:01:59.056497+00:00"
+  },
   "version": 1
 }
