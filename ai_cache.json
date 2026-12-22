@@ -3061,10 +3061,13 @@
       }
     },
     "41ff26d62fc62e907039b1993b862ff3238645d9ee948d94d92b7ab0977ac03d": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-22T05:31:42.331344+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-22T05:16:59.741399+00:00"
+      "result": {
+        "clean_title": "Hurricanes vs. Golden Knights",
+        "description": "Coverage of Hurricanes against Golden Knights.",
+        "raw": "Hurricanes @ Golden Knights"
+      }
     },
     "4242509f5ffaf46a9b89933883a372c24868ac0b3660acde8dcd853de327b454": {
       "created_at": "2026-12-15T14:01:59.164484+00:00",
@@ -3913,10 +3916,13 @@
       }
     },
     "5415a2eaa823533684ce8e41be88361e3aeffb79a41da8d618adfa8be0be7694": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-22T05:31:42.331339+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-22T05:16:59.741399+00:00"
+      "result": {
+        "clean_title": "Estrella vs. RCA",
+        "description": "Coverage of Estrella against RCA.",
+        "raw": "Estrella vs. RCA"
+      }
     },
     "5437c2844f74b39ec8a3f763461fb0e76f22846d24d086f624029e71446041c5": {
       "created_at": "2026-12-10T09:58:44.664573+00:00",
@@ -5449,10 +5455,13 @@
       }
     },
     "7510a22dc46555a632a671e5eeaa3e8ba489c1b4dd773877808ef2a0c664a247": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-22T05:31:42.331334+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-22T05:16:59.741399+00:00"
+      "result": {
+        "clean_title": "Alabama vs. Iowa",
+        "description": "Coverage of Alabama against Iowa.",
+        "raw": "Alabama vs. Iowa"
+      }
     },
     "75310920f1aa70b179f16a9dd263efeaf1392b8942e1380cc55d900900b04368": {
       "created_at": "2026-12-02T00:21:08.305713+00:00",
@@ -5752,10 +5761,13 @@
       }
     },
     "7c180eb6e3381094505e655f390798a42aeee2a57f22512be1f91f3e5b2f1319": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-22T05:31:42.331351+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-22T05:16:59.741399+00:00"
+      "result": {
+        "clean_title": "Patriots vs. Chiefs",
+        "description": "Coverage of Patriots against Chiefs.",
+        "raw": "Patriots @ Chiefs"
+      }
     },
     "7c4e58f58af5377b8a462c762d0a440922d1a5456cb61d9ebf17347c97298333": {
       "created_at": "2026-11-28T21:53:17.021611+00:00",
@@ -7423,10 +7435,13 @@
       }
     },
     "9d5b572f0b8e396a1734775af06d8e49cbabc7ae99d4d4ceb8a7e87d7bb086ea": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-22T05:31:42.331347+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-22T05:16:59.741399+00:00"
+      "result": {
+        "clean_title": "Mammoth vs. Canucks",
+        "description": "Coverage of Mammoth against Canucks.",
+        "raw": "Mammoth @ Canucks"
+      }
     },
     "9d65b16f311114249a88fc3e70d5066208d6a85bb6a442ad3e4ff7d9a1236039": {
       "created_at": "2026-12-03T21:49:14.593448+00:00",
@@ -7645,10 +7660,13 @@
       }
     },
     "a1a17b6113c7bbd7cdbb7e8b9be1d0cc9610fd6befb3cad504d272bdc2a04458": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-22T05:31:42.331337+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-22T05:16:59.741399+00:00"
+      "result": {
+        "clean_title": "Blue Jackets vs. Flyers",
+        "description": "Coverage of Blue Jackets against Flyers.",
+        "raw": "Blue Jackets @ Flyers"
+      }
     },
     "a1ab705b121472f6f0b321ac63c4c57c90166db2666e1f7be96d7d36769149c4": {
       "created_at": "2026-11-28T04:57:59.009886+00:00",
@@ -7894,10 +7912,13 @@
       }
     },
     "a78a7035faa557d7f9a90ecc1a58eda6bb0646219708667f801dcecd81904269": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-22T05:31:42.331346+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-22T05:16:59.741399+00:00"
+      "result": {
+        "clean_title": "Patriots vs. Chiefs",
+        "description": "Coverage of Patriots against Chiefs.",
+        "raw": "MNF Playbook | Patriots @ Chiefs"
+      }
     },
     "a7dd4149f91f59cc497645729aea11a5e0d1bab0e8829898114d6c3c5e30c97d": {
       "created_at": "2026-11-27T22:56:52.123845+00:00",
@@ -11626,10 +11647,13 @@
       }
     },
     "f760f66667195fa00c7bd08e87fadcc2955f1386b9f37a9af6c119448a5c02f2": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-22T05:31:42.331317+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-22T05:16:59.741399+00:00"
+      "result": {
+        "clean_title": "AEW Saturday Tailgate Brawl",
+        "description": "Coverage of AEW Saturday Tailgate Brawl.",
+        "raw": "AEW Saturday Tailgate Brawl"
+      }
     },
     "f79a8af2cce281d7c0dd888c8e681219427f0616451a5853820401ddb96a13e1": {
       "created_at": "2026-12-18T23:02:43.131965+00:00",
@@ -11668,10 +11692,13 @@
       }
     },
     "f7c7a08c35f39454895b073d08bd98459e67f906308fc66202b325c82eef5b95": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-22T05:31:42.331349+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-22T05:16:59.741399+00:00"
+      "result": {
+        "clean_title": "Patriots vs. Chiefs",
+        "description": "Coverage of Patriots against Chiefs.",
+        "raw": "Manningcast | MNF with Peyton & Eli: Patriots @ Chiefs"
+      }
     },
     "f816ca93a6265c872113e33b21f58ef9035eb71c8ac889471a9f407265307a7c": {
       "created_at": "2026-12-10T09:58:44.664569+00:00",
@@ -11872,10 +11899,13 @@
       }
     },
     "fb99a81e5c2bcbd8ed68f6708d264bda0cbdf595ca8851241bd082b5daf92ed2": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-22T05:31:42.331342+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-22T05:16:59.741399+00:00"
+      "result": {
+        "clean_title": "Florida A&M vs. Florida",
+        "description": "Coverage of Florida A&M against Florida.",
+        "raw": "Florida A&M @ Florida"
+      }
     },
     "fba11ff241b1f93e9b8e1e0a72a1816a6c12bb27ed10cd1c70e724f58910e9c0": {
       "created_at": "2026-12-19T07:02:01.103521+00:00",
