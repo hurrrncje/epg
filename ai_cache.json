@@ -721,10 +721,13 @@
       }
     },
     "0fb0a8927f947fe87026fcc1d8ca4a30c4b10f58f437d3d137c9055501d62bb4": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-22T13:31:50.711245+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-22T13:17:31.760492+00:00"
+      "result": {
+        "clean_title": "Bilbao vs Igokea",
+        "description": "Coverage of Bilbao against Igokea.",
+        "raw": "Bilbao vs. Igokea"
+      }
     },
     "0fb80ecd77c657c44568ac34b87149415b17ac82cec12531923cff302d8d61c6": {
       "created_at": "2026-12-07T00:39:42.317869+00:00",
@@ -3004,10 +3007,13 @@
       }
     },
     "40ed3338b8247ab79b1602926e4c0492480a43c9070d2bbfbab0a2309033c8d0": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-22T13:31:50.711255+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-22T13:17:31.760492+00:00"
+      "result": {
+        "clean_title": "Cure Bowl: Toledo vs Georgia Southern",
+        "description": "Coverage of Cure Bowl: Toledo against Georgia Southern.",
+        "raw": "Cure Bowl: Toledo vs. Georgia Southern"
+      }
     },
     "41829d84beb041209d44e220e7e075013397ad7af04ab3a88614e3f06cd58a84": {
       "created_at": "2026-12-20T15:32:08.347019+00:00",
@@ -3343,10 +3349,13 @@
       }
     },
     "4a76ff133ca27653440e2b87dd4ce9ab1ba9f235bae918ed3049dee8bc15e890": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-22T13:31:50.711252+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-22T13:17:31.760492+00:00"
+      "result": {
+        "clean_title": "Chicago State vs Missouri",
+        "description": "Coverage of Chicago State against Missouri.",
+        "raw": "Chicago State @ Missouri"
+      }
     },
     "4ac54964f066adf394ba08e19d9338779d8960534f3aff64be20120aa9fbf924": {
       "created_at": "2026-12-21T14:02:26.354382+00:00",
@@ -9658,10 +9667,13 @@
       }
     },
     "cd1c0cc05f5a683527741ba7b759cee37f07c9533c633c59ddede66d97761087": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-22T13:31:50.711247+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-22T13:17:31.760492+00:00"
+      "result": {
+        "clean_title": "Blues vs Lightning",
+        "description": "Coverage of Blues against Lightning.",
+        "raw": "Blues @ Lightning"
+      }
     },
     "cd35312b1b1059281b9eb5eb526581e1f8834faa45eaa6e7b1d1db544c59fb9c": {
       "created_at": "2026-11-27T04:32:35.915437+00:00",
@@ -9781,10 +9793,13 @@
       }
     },
     "d0510988154be599123e9cc4fd1922fd591ebd27200c9a0a7a36112c1f905f4d": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-22T13:31:50.711243+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-22T13:17:31.760492+00:00"
+      "result": {
+        "clean_title": "Berlin vs SK Slavia Prague",
+        "description": "Coverage of Berlin against SK Slavia Prague.",
+        "raw": "Berlin vs. SK Slavia Prague"
+      }
     },
     "d0b22d9a3a948ec0d799d73edfcff6bafbc8df6eef7441cb104ebbeda130c3e9": {
       "created_at": "2026-11-25T20:11:17.849951+00:00",
@@ -10174,10 +10189,13 @@
       }
     },
     "d82cee3fe2076320c3685ae9ad3debd78e898f11b617f9ca07595cd3ca96d847": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-22T13:31:50.711220+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-22T13:17:31.760492+00:00"
+      "result": {
+        "clean_title": "Bamberg vs Peristeri",
+        "description": "Coverage of Bamberg against Peristeri.",
+        "raw": "Bamberg vs. Peristeri"
+      }
     },
     "d8724a89610def71d44612d4914128ee8c6e082399fb0e4f7250243ab1b7f5c9": {
       "created_at": "2026-12-13T11:01:57.086067+00:00",
@@ -10261,16 +10279,22 @@
       }
     },
     "d9d0afb98fbb66a5244c490395a57bd801b017a79f0d70b4dce8564a61ff6233": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-22T13:31:50.711253+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-22T13:17:31.760492+00:00"
+      "result": {
+        "clean_title": "Creighton vs Xavier",
+        "description": "Coverage of Creighton against Xavier.",
+        "raw": "Creighton @ Xavier"
+      }
     },
     "d9e29400a58dae0d013e697a326f2dfb6f0fb8239740627f27cbc2185003ff0f": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-22T13:31:50.711249+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-22T13:17:31.760492+00:00"
+      "result": {
+        "clean_title": "Bruins vs Islanders",
+        "description": "Coverage of Bruins against Islanders.",
+        "raw": "Bruins @ Islanders"
+      }
     },
     "d9e68943805b3584fd62e0cdba48da78ee7b168bf88bb4bae2fb3bc6084cb17c": {
       "created_at": "2026-11-24T16:23:58.593217+00:00",
@@ -10912,10 +10936,13 @@
       }
     },
     "e7ae237cde354becaa6f19bd820bf16cbc0995ecce697d150d88b45c8d3ed52a": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-22T13:31:50.711204+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-22T13:17:31.760492+00:00"
+      "result": {
+        "clean_title": "Antwerp Giants vs AEK",
+        "description": "Coverage of Antwerp Giants against AEK.",
+        "raw": "Antwerp Giants vs. AEK"
+      }
     },
     "e7b2023dfebc0b49a8f6ebd63750895c3b26e41a90f4fc2dfcef2e6313d20113": {
       "created_at": "2026-12-13T11:02:19.254832+00:00",
@@ -11872,10 +11899,13 @@
       }
     },
     "fa254985ced7ab941643018b49fd7d0ff6056739af7afaac725192573a8d29f2": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-22T13:31:50.711250+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-22T13:17:31.760492+00:00"
+      "result": {
+        "clean_title": "Canadiens vs Blue Jackets",
+        "description": "Coverage of Canadiens against Blue Jackets.",
+        "raw": "Canadiens @ Blue Jackets"
+      }
     },
     "fa2c603d67ded0ef64e9ddf58f6369bc61f7dccd77e13ad8c73e771ac5102ff5": {
       "created_at": "2026-12-09T17:16:52.161422+00:00",
