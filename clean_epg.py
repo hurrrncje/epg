@@ -3246,6 +3246,9 @@ def process_epg() -> None:
     _clean_team_previews(root, team_channel_ids)
     event_ids = matchday_ids | handled_channel_ids | event_mirror_ids | dynamic_ids
     _cover_event_guide(root, event_ids, matchday_ids, source_programmes, now_utc)
+    from sport_labels import label_events
+    label_events(root, event_ids - matchday_ids - team_channel_ids - mls_channel_ids,
+                 source_programmes, display_names_by_id, ai_cache_entries)
     _split_long_event_listings(root, event_ids)
     tree = ET.ElementTree(root)
     with gzip.open(
