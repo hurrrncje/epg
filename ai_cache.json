@@ -595,10 +595,13 @@
       }
     },
     "0c712c4bbf9b50d207ddfee8c43556b52d0e08b32d5e9df1e7be17422bd6df04": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-23T15:01:51.311381+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-23T14:46:44.059998+00:00"
+      "result": {
+        "clean_title": "US Forces Armees vs. Rahimo FC",
+        "description": "Coverage of US Forces Armees against Rahimo FC.",
+        "raw": "US Forces Armées vs. Rahimo FC"
+      }
     },
     "0c7f6bc441a7ec75309aa0788cf1f026c21dbea8978299a19f81b1de14cb42d0": {
       "created_at": "2026-12-18T15:01:57.939168+00:00",
@@ -1096,10 +1099,13 @@
       }
     },
     "18df7895f7a1152c3fe912482214cf07eb8e6b2fcaf33ea64eec6ecc1e5aeb71": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-23T15:01:48.069670+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-23T14:46:42.266925+00:00"
+      "result": {
+        "clean_title": "Inter Star vs. Le Messager",
+        "description": "Coverage of Inter Star against Le Messager.",
+        "raw": "Inter Star vs. Le Messager"
+      }
     },
     "1910448b4f6d1f7e8c10aef6027594783f605d69a252969247e2a5c5f6a144f5": {
       "created_at": "2026-12-12T11:47:08.001062+00:00",
@@ -1705,10 +1711,13 @@
       }
     },
     "2507145932a616f33cbaad4fb3e1b075b7f38c2d753f44ec5d91f25ebf192d08": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-23T15:01:48.069673+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-23T14:46:42.266925+00:00"
+      "result": {
+        "clean_title": "Jake Paul vs. Doumbe",
+        "description": "Coverage of Jake Paul against Doumbe.",
+        "raw": "Jake Paul vs. Doumbe: Weigh-In"
+      }
     },
     "2525f5ab21d4c6371ef127dd806da6f9add8a1c9461fb070eac0cee9abbcc5a1": {
       "created_at": "2026-12-19T17:31:53.924872+00:00",
@@ -2413,10 +2422,13 @@
       }
     },
     "333006e58e68e2c5919f0c27f06f2524c4165dfa22c4cce0edbe88c2f8cdb272": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-23T15:01:48.069682+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-23T14:46:42.266925+00:00"
+      "result": {
+        "clean_title": "KS Korabi vs. FK Kukësi",
+        "description": "Coverage of KS Korabi against FK Kukësi.",
+        "raw": "KS Korabi vs. FK Kukësi"
+      }
     },
     "33b36609625e7eadbde74ff1c5c04f42476733770bab1ad69b98fc147213c6e5": {
       "created_at": "2026-12-17T05:32:01.856789+00:00",
@@ -2473,10 +2485,13 @@
       }
     },
     "354545293752b2d0d20b30d28183a4e1613b1b74c30604191a86e7cf502532b9": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-23T15:01:46.588901+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-23T14:46:41.540153+00:00"
+      "result": {
+        "clean_title": "DFC8 vs. Pius Njawe",
+        "description": "Coverage of DFC8 against Pius Njawe.",
+        "raw": "DFC8 vs. Pius Njawe"
+      }
     },
     "356dddd4b86de51a064c740dd34dff85eb4f06a6c42e924818b348b1e587bd31": {
       "created_at": "2026-12-19T14:02:37.334049+00:00",
@@ -2758,10 +2773,13 @@
       }
     },
     "3b046304bc9c5d3940e68bfd2c756465e5e966c5b245a0d98c7e8b6048688943": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-23T15:01:46.588903+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-23T14:46:41.540153+00:00"
+      "result": {
+        "clean_title": "Dijon vs. Chorale Roanne",
+        "description": "Coverage of Dijon against Chorale Roanne.",
+        "raw": "Dijon vs. Chorale Roanne"
+      }
     },
     "3b0b6eff33799ef98e0244e6cb17dbde3403397deeb8074ee9d926bb693e6122": {
       "created_at": "2026-11-30T14:26:36.033924+00:00",
@@ -2899,16 +2917,22 @@
       }
     },
     "3f88d0ce3055fa2b7d5dafd25eb2deb575b0aa25b279b0fcc178864843ee2613": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-23T15:01:48.069680+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-23T14:46:42.266925+00:00"
+      "result": {
+        "clean_title": "KF Vllaznia vs. Vora FK",
+        "description": "Coverage of KF Vllaznia against Vora FK.",
+        "raw": "KF Vllaznia vs. Vora FK"
+      }
     },
     "3f9f35b7f6b57d8a22c4e9c86380d4ce37ce3d062124f689b9de72efab32bb73": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-23T15:01:46.588895+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-23T14:46:41.540153+00:00"
+      "result": {
+        "clean_title": "BK Pardubice vs. Reggiana",
+        "description": "Coverage of BK Pardubice against Reggiana.",
+        "raw": "BK Pardubice vs. Reggiana"
+      }
     },
     "3fcadf53317337e66601eb43043803ecb9ae9758c5a9c6584b4dc2af00d3509a": {
       "created_at": "2026-12-19T05:02:06.841483+00:00",
@@ -2965,10 +2989,13 @@
       }
     },
     "4081673ed570c40da6f3b7068fde95b07b5ad450bdd7d02f90ce9917f2566894": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-23T15:01:46.588899+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-23T14:46:41.540153+00:00"
+      "result": {
+        "clean_title": "Cholet vs. Hapoel Holon",
+        "description": "Coverage of Cholet against Hapoel Holon.",
+        "raw": "Cholet vs. Hapoel Holon"
+      }
     },
     "40bf8e9a005bead31c9dda642f1ba6e61791a9d488d7d61069037f1a2d6ec439": {
       "created_at": "2026-12-20T13:47:26.190695+00:00",
@@ -3214,10 +3241,13 @@
       }
     },
     "469185ccda8e28d6028985ed29bc7040247e15df0e889b92fd68bb481da60221": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-23T15:01:46.588892+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-23T14:46:41.540153+00:00"
+      "result": {
+        "clean_title": "UTSA vs. Air Force",
+        "description": "Coverage of UTSA against Air Force.",
+        "raw": "Armed Forces Bowl: UTSA vs. Air Force"
+      }
     },
     "46f12e00265ef46a2c311e503bbac9638aef45a9a663d2012c7b024e275f4be7": {
       "created_at": "2026-12-19T17:02:20.736215+00:00",
@@ -5524,10 +5554,13 @@
       }
     },
     "75b568f48ab96f203ad10c161e6cf560510f2fdc8fb36c783e39fb37ba8c4d3d": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-23T15:01:46.588909+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-23T14:46:41.540153+00:00"
+      "result": {
+        "clean_title": "Galatasaray vs. KK Cibona",
+        "description": "Coverage of Galatasaray against KK Cibona.",
+        "raw": "Galatasaray vs. KK Cibona"
+      }
     },
     "7616de840d510cbcb53ca911333c48b23419a78a796b73393014a8f1fa0af173": {
       "created_at": "2026-12-23T05:02:03.256029+00:00",
@@ -5791,10 +5824,13 @@
       }
     },
     "7be76d42d2109af57a5c4dc46a8768c35bade2f8bdfd66b1da6acd37a57e910a": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-23T15:01:48.069652+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-23T14:46:42.266925+00:00"
+      "result": {
+        "clean_title": "Gombessa Sport vs. Ngazi Sport",
+        "description": "Coverage of Gombessa Sport against Ngazi Sport.",
+        "raw": "Gombessa Sport vs. Ngazi Sport"
+      }
     },
     "7c0005b3da9273a5843acf601dde9ea9334ffb34834e102f21f696aff2456871": {
       "created_at": "2026-12-16T10:31:56.782101+00:00",
@@ -5905,10 +5941,13 @@
       }
     },
     "7e203198c75cb33e5197747fdc5b665a6b97c0bd294dbfecb5273eef9ec1348a": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-23T15:01:48.069675+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-23T14:46:42.266925+00:00"
+      "result": {
+        "clean_title": "KF Laçi vs. KF Skënderbeu",
+        "description": "Coverage of KF Laçi against KF Skënderbeu.",
+        "raw": "KF Laçi vs. KF Skënderbeu"
+      }
     },
     "7e3f96c710a981fecdddf8ca3a8108a80e7b3d2a40ec47d624878c3d8494fac2": {
       "created_at": "2026-11-29T12:34:08.806864+00:00",
@@ -6073,10 +6112,13 @@
       }
     },
     "826471e091a2bdd37586647fb62e1c6281c6571204a1e2e4fe2431b273cb8a74": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-23T15:01:46.588873+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-23T14:46:41.540153+00:00"
+      "result": {
+        "clean_title": "Bobo vs. Maaya",
+        "description": "Coverage of Bobo against Maaya.",
+        "raw": "ASF Bobo vs. AS Maaya"
+      }
     },
     "8283150c4ba4eacbb5d8d8f4daa7d9fa33bfe2cbb31144991588a3b3dc4c02a9": {
       "created_at": "2026-12-04T08:29:20.683033+00:00",
@@ -7339,10 +7381,13 @@
       }
     },
     "9a5e1711c4762e4cafcebc840d61497a4465f959d3f81ac0236574596b7ea81d": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-23T15:01:48.069678+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-23T14:46:42.266925+00:00"
+      "result": {
+        "clean_title": "KF Tirana vs. AF Elbasani",
+        "description": "Coverage of KF Tirana against AF Elbasani.",
+        "raw": "KF Tirana vs. AF Elbasani"
+      }
     },
     "9a63dfd181555032aac4428d8c5b3c25fd9dee3abd71b8659885ebbec1565845": {
       "created_at": "2026-12-18T14:01:57.212182+00:00",
@@ -8200,10 +8245,13 @@
       }
     },
     "ab78f2052c55cdad52eb0de18193113c2dba3a663e06c45216d7498685ffdc39": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-23T15:01:51.311498+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-23T14:46:44.059998+00:00"
+      "result": {
+        "clean_title": "USS Berkane vs. AS FAR",
+        "description": "Coverage of USS Berkane against AS FAR.",
+        "raw": "USS Berkane vs. AS FAR"
+      }
     },
     "abb3e80323c966181f13d67245ed0784f3684a9e785fc116a11906a23d40e4fc": {
       "created_at": "2026-12-20T13:47:28.522761+00:00",
@@ -8368,10 +8416,13 @@
       }
     },
     "af5f115a37d96a82ee97dbfc916a2c360f6f1565b2aee48fcab3c690b9ef8089": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-23T15:01:46.588907+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-23T14:46:41.540153+00:00"
+      "result": {
+        "clean_title": "Liberty vs. New Mexico",
+        "description": "Coverage of Liberty against New Mexico.",
+        "raw": "Frisco Bowl: Liberty vs. New Mexico"
+      }
     },
     "afe2885b4a8453f339b370ed46ee2038bc09d6c79fa109dfe7f27215270e53fd": {
       "created_at": "2026-11-24T16:23:58.593223+00:00",
@@ -8554,10 +8605,13 @@
       }
     },
     "b2b43329358744a3aca3bde802cdf1c6d19f03eb7b39f5f796e2918c0a02d858": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-23T15:01:51.311447+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-23T14:46:44.059998+00:00"
+      "result": {
+        "clean_title": "USFAS Bamako vs. Real Bamako",
+        "description": "Coverage of USFAS Bamako against Real Bamako.",
+        "raw": "USFAS vs. Réal Bamako"
+      }
     },
     "b2b8e85894de1eb96164ec4067115f64abc50a8a0f4b505e26a2698e3de1d6fc": {
       "created_at": "2026-12-13T12:31:45.691771+00:00",
@@ -9361,10 +9415,13 @@
       }
     },
     "c4bc4daa866fa2bbd28b187cdc1e97222a2205c65e682b1519c980f79dffd9be": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-23T15:01:46.588905+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-23T14:46:41.540153+00:00"
+      "result": {
+        "clean_title": "Somos La Unión vs. San Ramón",
+        "description": "Coverage of Somos La Unión against San Ramón.",
+        "raw": "Final: 2nd Leg | Somos La Unión vs. San Ramón"
+      }
     },
     "c4c2f913c9d39b3db2bb1ab46d22a3534f10dc6544322acf0438257e88b5a587": {
       "created_at": "2026-12-04T19:54:49.678403+00:00",
@@ -10753,10 +10810,13 @@
       }
     },
     "e28ef800c4157547ff4452a610f164aa759b2716219ec78a54e13c97faf52d10": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-23T15:01:48.069686+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-23T14:46:42.266925+00:00"
+      "result": {
+        "clean_title": "Limoges vs. Gravelines-Dunkerque",
+        "description": "Coverage of Limoges against Gravelines-Dunkerque.",
+        "raw": "Limoges vs. Gravelines-Dunkerque"
+      }
     },
     "e32244e02331c7a74516e6f014380050aad40e9792df8654910c99f524d0e3f0": {
       "created_at": "2026-11-27T22:57:00.275974+00:00",
@@ -11245,10 +11305,13 @@
       }
     },
     "ea75c8d6aee425e04166c628d37cc875f1fef713b0a4527bc47502bdfbe9699f": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-23T15:01:48.069684+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-23T14:46:42.266925+00:00"
+      "result": {
+        "clean_title": "Legia Warszawa vs. Strasbourg",
+        "description": "Coverage of Legia Warszawa against Strasbourg.",
+        "raw": "Legia Warszawa vs. Strasbourg"
+      }
     },
     "ea93d022915018330ee73cc591800732f6dd281ace89d5ce548ab779128d5fe7": {
       "created_at": "2026-12-14T15:02:46.049103+00:00",
@@ -11818,10 +11881,13 @@
       }
     },
     "f6c0b1b971f5af29fe2314fe32eda1b8667839320a50b6142b02a10d6a49ba7f": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-23T15:01:48.069688+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-23T14:46:42.266925+00:00"
+      "result": {
+        "clean_title": "Majestic FC vs. ASFA Yennenga",
+        "description": "Coverage of Majestic FC against ASFA Yennenga.",
+        "raw": "Majestic FC vs. ASFA Yennenga"
+      }
     },
     "f71d70524b0234f68554f97f0cc2b2c145ac11f66006419bd3b256ae891ffba2": {
       "created_at": "2026-12-05T02:39:52.326264+00:00",
@@ -11905,10 +11971,13 @@
       }
     },
     "f815c085b8ce8616ffcbc430bc0c16c25b5bfd6b8ef154f5fead0dc798b29712": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-23T15:01:46.588897+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-23T14:46:41.540153+00:00"
+      "result": {
+        "clean_title": "Bnei Herzliya vs. Joventut",
+        "description": "Coverage of Bnei Herzliya against Joventut.",
+        "raw": "Bnei Herzliya vs. Joventut"
+      }
     },
     "f816ca93a6265c872113e33b21f58ef9035eb71c8ac889471a9f407265307a7c": {
       "created_at": "2026-12-10T09:58:44.664569+00:00",
