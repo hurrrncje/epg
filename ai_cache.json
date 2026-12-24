@@ -117,15 +117,6 @@
         "raw": "Croatia U17 vs. Cuba U17"
       }
     },
-    "026286d2bf24887b876ff5f32eb190476eaa29fdf381bd1a98981f9ffbb77e82": {
-      "created_at": "2026-11-24T16:23:55.945455+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Brackley vs. Hereford",
-        "description": "Coverage of Brackley against Hereford.",
-        "raw": "Brackley vs. Hereford"
-      }
-    },
     "027837828162ea4a12d540a77134bcc602a2ec8904d227ef0f92ec1a40e54c7c": {
       "created_at": "2026-12-16T10:31:56.782109+00:00",
       "kind": "live-title",
@@ -430,15 +421,6 @@
         "clean_title": "UFC Fight Night - Special Feed",
         "description": "Coverage of UFC Fight Night - Special Feed.",
         "raw": "UFC Fight Nigh - Special Feed"
-      }
-    },
-    "094f20ad3e6456efbd7b64cb758de4b6b3867bf19c8ebadb89c58877b9fb5b1e": {
-      "created_at": "2026-11-24T16:23:55.945448+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Altrincham vs. Wealdstone",
-        "description": "Coverage of Altrincham against Wealdstone.",
-        "raw": "Altrincham vs. Wealdstone"
       }
     },
     "09c7d82fb3aaf8c27c27855065c1149b40bb7e3d0eb9abf7b9cf82c888a2fb87": {
@@ -1453,7 +1435,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-24T16:18:05.765956+00:00"
+      "retry_after": "2026-12-24T16:46:50.722009+00:00"
     },
     "1f8d850736a6430b2997ea71b121eee5c915c3011490f62fa86e9130067c9579": {
       "created_at": "2026-12-13T11:32:03.347810+00:00",
@@ -2103,15 +2085,6 @@
         "raw": "Oakland @ Michigan State"
       }
     },
-    "2af299d8e92c558a485ea11a13f30f90a6f3d525fd47492bc10b57d4f038be01": {
-      "created_at": "2026-11-24T16:23:55.945457+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Brazil U17 vs. Tanzania U17",
-        "description": "Coverage of Brazil U17 against Tanzania U17.",
-        "raw": "Brazil U17 vs. Tanzania U17"
-      }
-    },
     "2b49ef69edf60ad0522605e6264635c36b1b83af281206080d09ee19adc245e3": {
       "created_at": "2026-12-16T10:31:49.317792+00:00",
       "kind": "live-title",
@@ -2254,15 +2227,6 @@
         "clean_title": "Yeovil vs Wealdstone",
         "description": "Coverage of Yeovil against Wealdstone.",
         "raw": "Yeovil vs. Wealdstone"
-      }
-    },
-    "2dc6c8e545463a4d7cf2fccf9e038f696d9abda6f718391db6540d6f63402955": {
-      "created_at": "2026-11-24T16:23:55.945441+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "AS Pompier vs. Nouakchott Academie",
-        "description": "Coverage of AS Pompier against Nouakchott Academie.",
-        "raw": "AS Pompier vs. Nouakchott Academie"
       }
     },
     "2e31ba67460e0865514581e11ac3a75374d45b4446ab92baa201c45f896c8ea8": {
@@ -2560,15 +2524,6 @@
         "clean_title": "Debre Berhan vs. Arba Minch",
         "description": "Coverage of Debre Berhan against Arba Minch.",
         "raw": "Debre Berhan vs. Arba Minch"
-      }
-    },
-    "35b69e9d950e6e1dfaed3ba08cfc10e31d919fec12f7adb00eaac3e3015a1a10": {
-      "created_at": "2026-11-24T16:23:58.593208+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Hornchurch vs. Sutton",
-        "description": "Coverage of Hornchurch against Sutton.",
-        "raw": "Hornchurch vs. Sutton"
       }
     },
     "36103a4fd7eb34e4da71a5ebd1c16778962971110d9b9bc59f0ad57f09de0047": {
@@ -3772,7 +3727,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-24T16:18:05.765956+00:00"
+      "retry_after": "2026-12-24T16:46:50.722009+00:00"
     },
     "4fb2e4a2978528e598c4636e3481ca7d3b6c1872141eb9bb3054c50687b789c7": {
       "created_at": "2026-12-15T14:02:10.589973+00:00",
@@ -4485,15 +4440,6 @@
         "raw": "CSM Diables Noirs vs. AS JUK"
       }
     },
-    "5ec13699e56582504cc1b69fac924fce97856b14232acbd10abb05b90d3391df": {
-      "created_at": "2026-11-24T16:23:55.945460+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "College Football Playoff Rankings",
-        "description": "Coverage of College Football Playoff Rankings.",
-        "raw": "College Football Playoff Rankings Show"
-      }
-    },
     "5ed0b8b9317582b4e97635e58c6165a0a9380188784e155557a7d76a0114c6fd": {
       "created_at": "2026-11-26T13:08:33.122747+00:00",
       "kind": "live-title",
@@ -4528,15 +4474,6 @@
         "clean_title": "Melka Nono vs Menge",
         "description": "Coverage of Melka Nono against Menge.",
         "raw": "Melka Nono vs. Menge"
-      }
-    },
-    "60c0c5da3b5bac3b644f32118a1ebf9ae32e97585f7846abd235d3cb61642da7": {
-      "created_at": "2026-11-24T16:23:55.945458+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Carlisle vs. Tamworth",
-        "description": "Coverage of Carlisle against Tamworth.",
-        "raw": "Carlisle vs. Tamworth"
       }
     },
     "60e0ac854a7a6625e65255f1f56624caf11245d3a25b555493b7bf87d59db5ce": {
@@ -4912,7 +4849,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-24T16:18:05.765956+00:00"
+      "retry_after": "2026-12-24T16:46:50.722009+00:00"
     },
     "680d9e593829b398528ac523ba0b374ca811df66c3b557e12a7f66ff98638cd4": {
       "created_at": "2026-12-08T16:27:34.897414+00:00",
@@ -5832,15 +5769,6 @@
         "raw": "California vs. Nebraska"
       }
     },
-    "7a62c8ec8be6695e59305e99e5aeb09596f0d3825da6566519d1938e7f76b005": {
-      "created_at": "2026-11-24T16:23:55.945428+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "AEW Saturday Tailgate Brawl",
-        "description": "Coverage of AEW Saturday Tailgate Brawl.",
-        "raw": "AEW Saturday Tailgate Brawl"
-      }
-    },
     "7a938ca0b6348a350c53832f11ce2de5f94725ce7cb689f0478cfb7df017ca93": {
       "created_at": "2026-12-20T05:32:03.258876+00:00",
       "kind": "live-title",
@@ -6246,15 +6174,6 @@
         "raw": "Mammoth @ Avalanche"
       }
     },
-    "82fe1d2e7867b3844402f6e9317afd2fcbaf3fd3085a52d4d6fb6206f989850e": {
-      "created_at": "2026-11-24T16:23:55.945450+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Batu vs. Sululta",
-        "description": "Coverage of Batu against Sululta.",
-        "raw": "Batu vs. Sululta"
-      }
-    },
     "831c6a5dd624d880a864086bb1506c861b0b3578810a906638d50228aef05d77": {
       "created_at": "2026-12-20T13:47:28.522759+00:00",
       "kind": "live-title",
@@ -6307,15 +6226,6 @@
         "clean_title": "Wealdstone vs Barrow",
         "description": "Coverage of Wealdstone against Barrow.",
         "raw": "Wealdstone vs. Barrow"
-      }
-    },
-    "839a5eac770b5b68d144c156ae87b4254b44e119e36f1da1a5f0608ca2acae9a": {
-      "created_at": "2026-11-24T16:23:58.593225+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Miami (OH) vs. Western Michigan",
-        "description": "Coverage of Miami (OH) against Western Michigan.",
-        "raw": "Miami (OH) @ Western Michigan"
       }
     },
     "83fce9781ecab6cc3651dc09457fa7e328f3c4703fdb10cf28ca373b0dc02f5b": {
@@ -6660,15 +6570,6 @@
         "raw": "Mbabane Highlanders FC vs. Young Buffaloes FC"
       }
     },
-    "8a963d554dc9d6ff9dd4d8998d91438d7ca69f1353bcb80a0fdccc7684ea6fe0": {
-      "created_at": "2026-11-24T16:24:06.251822+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Woking vs. Worthing",
-        "description": "Coverage of Woking against Worthing.",
-        "raw": "Woking vs. Worthing"
-      }
-    },
     "8b433cc37d62fb86bdd714957654b125fb6ea746de09264fd927c4b857e15190": {
       "created_at": "2026-12-13T11:01:57.086071+00:00",
       "kind": "live-title",
@@ -6820,15 +6721,6 @@
         "clean_title": "Texas Longhorns vs Louisville Cardinals",
         "description": "Coverage of Texas Longhorns against Louisville Cardinals.",
         "raw": "Texas @ Louisville"
-      }
-    },
-    "8d17762ebcddb997917c13794ce84bfd40736fe498be7b1e949b8a65a0c22254": {
-      "created_at": "2026-11-24T16:23:58.593227+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Players Era 16 - Alabama vs. Baylor",
-        "description": "Coverage of Players Era 16 - Alabama against Baylor.",
-        "raw": "Players Era 16 - Alabama vs. Baylor"
       }
     },
     "8d308a8374e362093427b992aa79642bcf812d61bf573d231f03078d9bdd1ed7": {
@@ -7069,7 +6961,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-24T16:18:05.765956+00:00"
+      "retry_after": "2026-12-24T16:46:50.722009+00:00"
     },
     "93103ebb3f31719682c85f1856a3acdf07e758a94a2a62415a9e40208cf210cb": {
       "created_at": "2026-12-13T11:32:03.347787+00:00",
@@ -7204,15 +7096,6 @@
         "clean_title": "TMT FA vs Colley Stars FC",
         "description": "Coverage of TMT FA against Colley Stars FC.",
         "raw": "TMT FA vs. Colley Stars FC"
-      }
-    },
-    "9574a9d2b80572a4ad3b072d941f100a0fa218146d8de5fe2c365bb15050a8af": {
-      "created_at": "2026-11-24T16:23:58.593219+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Maui Invitational - Semifinal: BYU vs. Ole Miss",
-        "description": "Coverage of Maui Invitational - Semifinal: BYU against Ole Miss.",
-        "raw": "Maui Invitational - Semifinal: BYU vs. Ole Miss"
       }
     },
     "958619728c0199c390f3d98a62ef7aaf8fa9835e2694ab896283f36f7df7436f": {
@@ -7411,15 +7294,6 @@
         "clean_title": "Blues vs Stars",
         "description": "Coverage of Blues against Stars.",
         "raw": "Blues @ Stars"
-      }
-    },
-    "983f3b779526599e6a75fd399f21f03fe56f93b20b65be28392222f762dd6e19": {
-      "created_at": "2026-11-24T16:23:58.593193+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Honduras vs. Colombia",
-        "description": "Coverage of Honduras against Colombia.",
-        "raw": "Honduras U17 vs. Colombia U17"
       }
     },
     "985cf4d187944ab6e26f970c5001fd430fc8f25494f09423c876b04236204756": {
@@ -7719,15 +7593,6 @@
         "raw": "Mammoth @ Golden Knights"
       }
     },
-    "9dca9a91a97c6940145f7c17862c25dec81e2aebe8d820db020e3d1c0548392e": {
-      "created_at": "2026-11-24T16:23:55.945445+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Algeria U17 vs. Montenegro U17",
-        "description": "Coverage of Algeria U17 against Montenegro U17.",
-        "raw": "Algeria U17 vs. Montenegro U17"
-      }
-    },
     "9dfd72e3269aa31397115a869bf9b345ed470b3de89d294c10ad0d51a319e9cf": {
       "created_at": "2026-12-13T10:32:18.642242+00:00",
       "kind": "live-title",
@@ -7962,15 +7827,6 @@
         "raw": "Medina United vs. Greater Tomorrow"
       }
     },
-    "a2accdf8a3c607982988bf29f65cc86b73c56a299de42dc5441ee541ed28a593": {
-      "created_at": "2026-11-24T16:24:06.251820+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Venezuela U17 vs. Romania U17",
-        "description": "Coverage of Venezuela U17 against Romania U17.",
-        "raw": "Venezuela U17 vs. Romania U17"
-      }
-    },
     "a2d8731821770dbf248e7fc292de90e1b359087e290169a8388009a63cf53db3": {
       "created_at": "2026-12-06T09:28:16.278119+00:00",
       "kind": "live-title",
@@ -8164,7 +8020,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-24T16:18:05.765956+00:00"
+      "retry_after": "2026-12-24T16:46:50.722009+00:00"
     },
     "a727a6f39b920625226720f985750d0f78dd4065b93f4c6337b659875b5aabc8": {
       "created_at": "2026-12-16T08:01:55.897753+00:00",
@@ -8359,7 +8215,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-24T16:18:05.765956+00:00"
+      "retry_after": "2026-12-24T16:46:50.722009+00:00"
     },
     "aaa1e329c7028c05dc9bda418d6c22282fb6928b482a616d05552bd163ab8255": {
       "created_at": "2026-12-19T15:02:08.348378+00:00",
@@ -8548,15 +8404,6 @@
         "clean_title": "Liberty vs. New Mexico",
         "description": "Coverage of Liberty against New Mexico.",
         "raw": "Frisco Bowl: Liberty vs. New Mexico"
-      }
-    },
-    "afe2885b4a8453f339b370ed46ee2038bc09d6c79fa109dfe7f27215270e53fd": {
-      "created_at": "2026-11-24T16:23:58.593223+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Mexico vs. Cameroon",
-        "description": "Coverage of Mexico against Cameroon.",
-        "raw": "Mexico U17 vs. Cameroon U17"
       }
     },
     "aff8a1a965b1bb8523b1d45645a2cf76a7e5624300202954e7f7974950f02a83": {
@@ -8881,15 +8728,6 @@
         "clean_title": "Itelyum Varese vs BMA365 Bamberg Baskets",
         "description": "Coverage of Itelyum Varese against BMA365 Bamberg Baskets.",
         "raw": "Itelyum Varese vs. BMA365 Bamberg Baskets"
-      }
-    },
-    "b61caca542fea04571bbe7a5c9f0bdc44961eb44a2fcfb98ec34634d1d59eb80": {
-      "created_at": "2026-11-24T16:24:06.251817+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Vanderbilt @ Ohio State",
-        "description": "Coverage of Vanderbilt against Ohio State.",
-        "raw": "Vanderbilt @ Ohio State"
       }
     },
     "b63e083ebf3fbd9e5c80bafee06b3b3ee618345d7e50fd44f0065797be2add61": {
@@ -9639,15 +9477,6 @@
         "raw": "Players Era 16 - Louisville vs. Texas Tech"
       }
     },
-    "c5edd070c5c0ac80432641c9d81fc3582f0d32ed219af35b8293668917ba3e41": {
-      "created_at": "2026-11-24T16:23:58.593214+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "King's Lynn vs. Radcliffe",
-        "description": "Coverage of King's Lynn against Radcliffe.",
-        "raw": "King's Lynn vs. Radcliffe"
-      }
-    },
     "c689c9cd1d851556845a94b529216d15ee2e5c05357fd1c09ba4c04b6a12183c": {
       "created_at": "2026-12-12T11:10:58.791984+00:00",
       "kind": "live-title",
@@ -9934,15 +9763,6 @@
         "clean_title": "Light Stars FC vs Rovers FC",
         "description": "Coverage of Light Stars FC against Rovers FC.",
         "raw": "Light Stars FC vs. Rovers FC"
-      }
-    },
-    "cc0b65635d44565cde4d2bbeac0f54e9977be4111d39cff17dad94a8675b4ea9": {
-      "created_at": "2026-11-24T16:23:55.945453+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Boston vs. Barrow",
-        "description": "Coverage of Boston against Barrow.",
-        "raw": "Boston vs. Barrow"
       }
     },
     "cc0f46b84bf94be8018d4b10ef3b0ed1ac165590bc4147ebc5407398f9d7240f": {
@@ -10413,15 +10233,6 @@
         "raw": "Texans @ Commanders"
       }
     },
-    "d4b3bbd22c0716236b89bdd954ee309dc181501b515fed890854da28cc95da40": {
-      "created_at": "2026-11-24T16:23:58.593221+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Mekelle 70 Enderta vs. Addis Ketema",
-        "description": "Coverage of Mekelle 70 Enderta against Addis Ketema.",
-        "raw": "Mekelle 70 Enderta vs. Addis Ketema"
-      }
-    },
     "d52201cc7be34417d829408513808b04d00f6c2f6fbebfce6ad88c9b85bd0d64": {
       "created_at": "2026-12-16T10:31:49.317797+00:00",
       "kind": "live-title",
@@ -10618,15 +10429,6 @@
         "clean_title": "Bruins vs Islanders",
         "description": "Coverage of Bruins against Islanders.",
         "raw": "Bruins @ Islanders"
-      }
-    },
-    "d9e68943805b3584fd62e0cdba48da78ee7b168bf88bb4bae2fb3bc6084cb17c": {
-      "created_at": "2026-11-24T16:23:58.593217+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Maui Invitational - Semifinal: Arizona vs. Providence",
-        "description": "Coverage of Maui Invitational - Semifinal: Arizona against Providence.",
-        "raw": "Maui Invitational - Semifinal: Arizona vs. Providence"
       }
     },
     "d9fd0e2962025b03467192e7368b7d59f2fcafc598b43fb6ecee8bcbf752bdea": {
@@ -10852,15 +10654,6 @@
         "clean_title": "Anse Réunion FC vs St. Louis FC",
         "description": "Coverage of Anse Réunion FC against St. Louis FC.",
         "raw": "Anse Réunion FC vs. St. Louis FC"
-      }
-    },
-    "df9fd17eabf36d25f41433a9b471ebe6c816bf4a6573a778115f9a6d3651c57a": {
-      "created_at": "2026-11-24T16:24:06.251799+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "UFC Fight Night - Special Feed",
-        "description": "Coverage of UFC Fight Night - Special Feed.",
-        "raw": "UFC Fight Nigh - Special Feed"
       }
     },
     "dfbe3a43d4d09bd861ee66dfe717087bad75ff61f934eaabae72ba60233d1dd3": {
@@ -11331,15 +11124,6 @@
         "raw": "AEW Saturday Tailgate Brawl"
       }
     },
-    "e7e56d15721972334c0e2bceb41a9a33ded0a9676a86bf33bb5cb34800c6c273": {
-      "created_at": "2026-11-24T16:23:58.593211+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Japan vs. Serbia",
-        "description": "Coverage of Japan against Serbia.",
-        "raw": "Japan U17 vs. Serbia U17"
-      }
-    },
     "e7f5b0d343be0f3b07b02f75a63f59e134245e9497ab6c1526356bcdbb354e94": {
       "created_at": "2026-12-19T17:02:20.736201+00:00",
       "kind": "live-title",
@@ -11617,15 +11401,6 @@
         "clean_title": "AEW Saturday Tailgate Brawl",
         "description": "Coverage of AEW Saturday Tailgate Brawl.",
         "raw": "AEW Saturday Tailgate Brawl"
-      }
-    },
-    "ed69a04f63c3adbd33454280939a276a583d18b943313a6571c9e17afb4c5962": {
-      "created_at": "2026-11-24T16:24:06.251814+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "USAC Jason Leffler Memorial Kern",
-        "description": "Coverage of USAC Jason Leffler Memorial Kern.",
-        "raw": "USAC Jason Leffler Memorial Kern"
       }
     },
     "ed85d17e4ab99a7a162a8a030451171bd08028e67c58dce87a2473c780311fc7": {
@@ -12244,7 +12019,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-24T16:18:05.765956+00:00"
+      "retry_after": "2026-12-24T16:46:50.722009+00:00"
     },
     "f965ab9dde53571a0771a66066b735bb5aa047ac76592ba5797d99f56dd39a22": {
       "created_at": "2026-11-25T10:30:02.497372+00:00",
