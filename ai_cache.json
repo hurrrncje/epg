@@ -1476,6 +1476,15 @@
         "raw": "Packers @ Saints"
       }
     },
+    "20768fc4ef8da20a153fb1b1b3957b161c01715834fe794871cd44d8fd2aaa7f": {
+      "created_at": "2026-12-24T05:02:07.645333+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "UFC Fight Nigh - Special Feed",
+        "description": "Coverage of UFC Fight Nigh - Special Feed.",
+        "raw": "UFC Fight Nigh - Special Feed"
+      }
+    },
     "20a61924acd66f8584b8029ab15ff1fa25702c3363216738f4e6b62bf6ca49a0": {
       "created_at": "2026-12-06T09:28:16.278097+00:00",
       "kind": "live-title",
@@ -2007,6 +2016,15 @@
         "raw": "Arba Minch vs. Bishoftu"
       }
     },
+    "29752a5027c9428fcedc0d91f2df91b61e097cb0a72772c32ea2c9e019c509a4": {
+      "created_at": "2026-12-24T05:02:07.645310+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "AEW Saturday Tailgate Brawl",
+        "description": "Coverage of AEW Saturday Tailgate Brawl.",
+        "raw": "AEW Saturday Tailgate Brawl"
+      }
+    },
     "2993e676080fe05ae666696a2d4b834f821ca5270520a5e2ccd169ede6ef7f53": {
       "created_at": "2026-12-13T11:32:05.183966+00:00",
       "kind": "live-title",
@@ -2356,6 +2374,15 @@
         "clean_title": "Real Maldive FC vs St Louis FC",
         "description": "Coverage of Real Maldive FC against St Louis FC.",
         "raw": "Real Maldive FC vs. St Louis FC"
+      }
+    },
+    "318620566d258bfcef5985994cafe9271c5b61bf2b345ff511cb54323363c456": {
+      "created_at": "2026-12-24T05:02:07.645332+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "St. John's @ Seton Hall",
+        "description": "Coverage of St. John's against Seton Hall.",
+        "raw": "St. John's @ Seton Hall"
       }
     },
     "3218fd1c598afd10f75da3b2d19765303db57037291aea5ae914da377f9b7137": {
@@ -3283,6 +3310,15 @@
         "clean_title": "AEW Saturday Tailgate Brawl",
         "description": "Coverage of AEW Saturday Tailgate Brawl.",
         "raw": "AEW Saturday Tailgate Brawl"
+      }
+    },
+    "47b2319a3da51a7c42b3689473f9d1ba2b6e4d088042a006bb472ce0ce71725d": {
+      "created_at": "2026-12-24T05:02:07.645328+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Final: 2nd Leg | Somos La Unión vs. San Ramón",
+        "description": "Coverage of Final: 2nd Leg | Somos La Unión against San Ramón.",
+        "raw": "Final: 2nd Leg | Somos La Unión vs. San Ramón"
       }
     },
     "482d7d8892e16a9fc621f1b3b726a1c8443c8dbb57f757edee8cc40f4073d319": {
@@ -7045,6 +7081,15 @@
         "clean_title": "HOKA Chiang Mai Thailand by UTMB",
         "description": "Coverage of HOKA Chiang Mai Thailand by UTMB.",
         "raw": "HOKA Chiang Mai Thailand by UTMB - Day 1"
+      }
+    },
+    "93f1249094143d8b9065f1b4e1b64196d8aff5c6df150ae506bc14b13b17064a": {
+      "created_at": "2026-12-24T05:02:07.645330+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Frisco Bowl: Liberty vs. New Mexico",
+        "description": "Coverage of Frisco Bowl: Liberty against New Mexico.",
+        "raw": "Frisco Bowl: Liberty vs. New Mexico"
       }
     },
     "9463f8cf0992ac40dbe6424bad0eb643681f8a47881badd2b33abf7e4db85d38": {
@@ -12493,6 +12538,8 @@
       }
     }
   },
-  "provider_cooldowns": {},
+  "provider_cooldowns": {
+    "gemini": "2026-12-24T11:02:04.067571+00:00"
+  },
   "version": 1
 }
