@@ -198,6 +198,12 @@
         "raw": "San Marino Academy U22 vs. Murata"
       }
     },
+    "04516fe3b82e66ecef6457a930e87a88daece99bfc88c29299442ab1172e9f8c": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-24T14:17:03.004595+00:00"
+    },
     "045684fb8f32d3fec808424a52fc5e20304a5cf257a5761dc943107710ee7041": {
       "created_at": "2026-11-30T14:26:37.773165+00:00",
       "kind": "live-title",
@@ -828,6 +834,12 @@
         "raw": "Fairleigh Dickinson @ Nebraska"
       }
     },
+    "11f0d8a250f59d57ce9b76d1adf1703f903d0b1033fe7954662af97893b27566": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-24T14:17:03.004595+00:00"
+    },
     "123a409f27c74b90035790ce578e65d0a0a86e773d2530f5470128d23d929f93": {
       "created_at": "2026-12-17T14:31:41.404032+00:00",
       "kind": "live-title",
@@ -1430,6 +1442,12 @@
         "description": "Coverage of Gonzaga against Creighton.",
         "raw": "Gonzaga @ Creighton"
       }
+    },
+    "1f80c7baff7f964a5df39fc1ce793c84aa5475faae5908df3ec2d82dbd758e6a": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-24T14:17:03.582015+00:00"
     },
     "1f8d850736a6430b2997ea71b121eee5c915c3011490f62fa86e9130067c9579": {
       "created_at": "2026-12-13T11:32:03.347810+00:00",
@@ -3717,6 +3735,12 @@
         "raw": "Capitals @ Maple Leafs"
       }
     },
+    "4f4d846951fccc6d5e8ea6be5ff1fdf7f15429e0906966b9edc8f2d0b2618bfd": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-24T14:17:03.004595+00:00"
+    },
     "4f65b6635c9e73637c9ada48307b6b310e5ef8571611827a43c3ff8eb557ae84": {
       "created_at": "2026-12-12T11:47:08.001036+00:00",
       "kind": "live-title",
@@ -3734,6 +3758,12 @@
         "description": "Coverage of Lara against Tszyu.",
         "raw": "Lara v Tszyu"
       }
+    },
+    "4facf3f3096cfcafec5aea397df96005a3d1b294323f78b25471cc981c6e920c": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-24T14:17:03.582015+00:00"
     },
     "4fb2e4a2978528e598c4636e3481ca7d3b6c1872141eb9bb3054c50687b789c7": {
       "created_at": "2026-12-15T14:02:10.589973+00:00",
@@ -4365,6 +4395,12 @@
         "raw": "Golden Dream FC vs. Discoveries FC"
       }
     },
+    "5c53ddee4b06c82f3ac6762a011f757e86fc90e79e2b2ccf4e418c777de0a61d": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-24T14:17:03.004595+00:00"
+    },
     "5c62d82040d66ecac9aca60e1a831a72d9e3031258137547970825b794b260a6": {
       "created_at": "2026-12-15T14:02:10.589962+00:00",
       "kind": "live-title",
@@ -4859,6 +4895,12 @@
         "description": "Coverage of AS Douanes against Sahel SC.",
         "raw": "AS Douanes vs. Sahel SC"
       }
+    },
+    "6809ad49ee6b967fb9450cedf1ec2ea2943f3cd6cfb0e0d3a77a9c92d92ec92f": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-24T14:17:03.582015+00:00"
     },
     "680d9e593829b398528ac523ba0b374ca811df66c3b557e12a7f66ff98638cd4": {
       "created_at": "2026-12-08T16:27:34.897414+00:00",
@@ -6822,6 +6864,12 @@
         "raw": "Snowball Derby Five Flags"
       }
     },
+    "8e4f2ea38fb112b8774b344b8071c1a23f91989d548952af7909dcf58cc00d32": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-24T14:17:03.004595+00:00"
+    },
     "8e8a3e680b7a2a020c5034ee505c1938a53cb8efca846dfe8d7c4b7c1ef178fb": {
       "created_at": "2026-12-13T05:01:59.405540+00:00",
       "kind": "live-title",
@@ -7001,6 +7049,12 @@
         "description": "Coverage of Lightning against Penguins.",
         "raw": "Lightning @ Penguins"
       }
+    },
+    "92d548aec2d37f565a33e6f5c77ada8a6a59eab98ccfe5ae0eb5311ba1200f80": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-24T14:17:03.582015+00:00"
     },
     "93103ebb3f31719682c85f1856a3acdf07e758a94a2a62415a9e40208cf210cb": {
       "created_at": "2026-12-13T11:32:03.347787+00:00",
@@ -8091,6 +8145,12 @@
         "raw": "Raja Ait Iazza vs. SC Casablanca"
       }
     },
+    "a7279f5f7ef5e653b40eede5a1ff14bb7229cb5b8767fffedb0650bf18b380fd": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-24T14:17:03.582015+00:00"
+    },
     "a727a6f39b920625226720f985750d0f78dd4065b93f4c6337b659875b5aabc8": {
       "created_at": "2026-12-16T08:01:55.897753+00:00",
       "kind": "live-title",
@@ -8279,6 +8339,12 @@
         "description": "Coverage of Texas Tech against Miami.",
         "raw": "CFP First Round: Texas Tech @ Miami"
       }
+    },
+    "aa9dca27a619db83c64839b9c25b16aead0011fe9fcb893c5ad3f8548df3a1a6": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-24T14:17:03.582015+00:00"
     },
     "aaa1e329c7028c05dc9bda418d6c22282fb6928b482a616d05552bd163ab8255": {
       "created_at": "2026-12-19T15:02:08.348378+00:00",
@@ -9234,6 +9300,12 @@
         "raw": "Arizona vs. Arkansas"
       }
     },
+    "c0289a23cb204bc974a79ab8652b040cf106a749dfaca34e9294bef3a67228ab": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-24T14:17:03.004595+00:00"
+    },
     "c0659a90295464445a920a3fb6e5ed0d592bf871316bdc55c0d3443a209db124": {
       "created_at": "2026-12-15T14:01:59.164460+00:00",
       "kind": "live-title",
@@ -9323,6 +9395,12 @@
         "description": "Coverage of College GameDay.",
         "raw": "College GameDay - Dec 12"
       }
+    },
+    "c20c97db13cd64db60694c73f3ac95395b7e393e305761d134b92e7fe83870c0": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-24T14:17:03.004595+00:00"
     },
     "c2325e0be52f9082f0af7b9ac48c1b86774a2425b479b9c1221750b4243a3b8e": {
       "created_at": "2026-12-15T14:02:10.589968+00:00",
@@ -9756,6 +9834,12 @@
         "raw": "Penguins @ Sabres"
       }
     },
+    "cafe7a89054466fee161b5cddc5c84d324e37b51359c2f8e36903d8649835f0c": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-24T14:17:03.004595+00:00"
+    },
     "cb0c6aed8cf5a7db401875f95605973ecaffa97bcf3baba3e8cf12ea83dcd941": {
       "created_at": "2026-12-08T16:28:01.293651+00:00",
       "kind": "live-title",
@@ -9845,6 +9929,12 @@
         "description": "Coverage of Stanford against Ohio State.",
         "raw": "Stanford vs. Ohio State"
       }
+    },
+    "cc239386b5df12a4c8768c34434a732bef7540c3aa32cc21543c5a837ab1a0d0": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-24T14:17:03.004595+00:00"
     },
     "cc369022a8d882746073a968608c7365db5c0063d4642cbd4e37d16018077215": {
       "created_at": "2026-12-15T14:02:42.178795+00:00",
@@ -10511,6 +10601,12 @@
         "description": "Coverage of Maui Invitational - Semifinal: Arizona against Providence.",
         "raw": "Maui Invitational - Semifinal: Arizona vs. Providence"
       }
+    },
+    "d9fd0e2962025b03467192e7368b7d59f2fcafc598b43fb6ecee8bcbf752bdea": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-24T14:17:03.004595+00:00"
     },
     "da46a6ea01aaf2104ca41847d59090a9a2aeb35076fb5fd0af079f647c30713e": {
       "created_at": "2026-12-12T12:31:55.167880+00:00",
@@ -12114,6 +12210,12 @@
         "raw": "Worthing vs. Gateshead"
       }
     },
+    "f94a9491c9eda9485abdf5ae129567b9b831960f2f4b625705b5a00337a823e4": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-24T14:17:03.582015+00:00"
+    },
     "f965ab9dde53571a0771a66066b735bb5aa047ac76592ba5797d99f56dd39a22": {
       "created_at": "2026-11-25T10:30:02.497372+00:00",
       "kind": "live-title",
@@ -12538,6 +12640,8 @@
       }
     }
   },
-  "provider_cooldowns": {},
+  "provider_cooldowns": {
+    "gemini": "2026-12-24T20:02:02.088529+00:00"
+  },
   "version": 1
 }
