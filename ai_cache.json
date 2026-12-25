@@ -3718,10 +3718,13 @@
       }
     },
     "4facf3f3096cfcafec5aea397df96005a3d1b294323f78b25471cc981c6e920c": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-25T00:31:44.111370+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-25T00:17:16.627523+00:00"
+      "result": {
+        "clean_title": "Texans vs Eagles",
+        "description": "Coverage of Texans against Eagles.",
+        "raw": "Texans @ Eagles (Prime Vision with Next Gen Stats)"
+      }
     },
     "4fb2e4a2978528e598c4636e3481ca7d3b6c1872141eb9bb3054c50687b789c7": {
       "created_at": "2026-12-15T14:02:10.589973+00:00",
@@ -4840,10 +4843,13 @@
       }
     },
     "6809ad49ee6b967fb9450cedf1ec2ea2943f3cd6cfb0e0d3a77a9c92d92ec92f": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-25T00:31:44.111374+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-25T00:17:16.627523+00:00"
+      "result": {
+        "clean_title": "Texans vs Eagles",
+        "description": "Coverage of Texans against Eagles.",
+        "raw": "Texans @ Eagles (Spanish Broadcast)"
+      }
     },
     "680d9e593829b398528ac523ba0b374ca811df66c3b557e12a7f66ff98638cd4": {
       "created_at": "2026-12-08T16:27:34.897414+00:00",
@@ -8005,10 +8011,13 @@
       }
     },
     "a7279f5f7ef5e653b40eede5a1ff14bb7229cb5b8767fffedb0650bf18b380fd": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-25T00:31:44.111364+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-25T00:17:16.627523+00:00"
+      "result": {
+        "clean_title": "Texans vs Eagles",
+        "description": "Coverage of Texans against Eagles.",
+        "raw": "Texans @ Eagles (French, German, Japanese or Portuguese Game Commentary)"
+      }
     },
     "a727a6f39b920625226720f985750d0f78dd4065b93f4c6337b659875b5aabc8": {
       "created_at": "2026-12-16T08:01:55.897753+00:00",
@@ -8200,10 +8209,13 @@
       }
     },
     "aa9dca27a619db83c64839b9c25b16aead0011fe9fcb893c5ad3f8548df3a1a6": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-25T00:31:44.111345+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-25T00:17:16.627523+00:00"
+      "result": {
+        "clean_title": "Texans vs Eagles",
+        "description": "Coverage of Texans against Eagles.",
+        "raw": "Texans @ Eagles"
+      }
     },
     "aaa1e329c7028c05dc9bda418d6c22282fb6928b482a616d05552bd163ab8255": {
       "created_at": "2026-12-19T15:02:08.348378+00:00",
