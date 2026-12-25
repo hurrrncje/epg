@@ -477,6 +477,15 @@
         "raw": "KS Burreli vs. KF Oriku"
       }
     },
+    "0aabab86fc1990c736f4d86c6134c4fd87c3c4f9ffe30cf3f898ca4b23d09668": {
+      "created_at": "2026-12-25T05:02:15.124652+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "AEW Saturday Tailgate Brawl",
+        "description": "Coverage of AEW Saturday Tailgate Brawl.",
+        "raw": "AEW Saturday Tailgate Brawl"
+      }
+    },
     "0ad68c9c77311cb4ac6048de82c708e10dff10c42731da2ee59a20be3ee6e8e6": {
       "created_at": "2026-12-12T12:31:55.167908+00:00",
       "kind": "live-title",
@@ -7650,6 +7659,15 @@
         "raw": "Jordan vs. New Zealand"
       }
     },
+    "9f0538ef3aabc06946b3cf5d1b86fef622dfd74c42081fd316efd26cebe4edae": {
+      "created_at": "2026-12-25T05:02:15.124681+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Texans @ Eagles (Spanish Broadcast)",
+        "description": "Coverage of Texans against Eagles (Spanish Broadcast).",
+        "raw": "Texans @ Eagles (Spanish Broadcast)"
+      }
+    },
     "9f72bd9abc032bcfadcf0903bf1eec1074cc5e5431574baed1332b89bbf6d68a": {
       "created_at": "2026-12-13T11:01:57.086060+00:00",
       "kind": "live-title",
@@ -9468,6 +9486,15 @@
         "raw": "Ravens @ Steelers"
       }
     },
+    "c6c55b25dbd14920fe4ab90654ce7d2d0a4bd1b17115c573086a1f60c27eb1f8": {
+      "created_at": "2026-12-25T05:02:15.124673+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Texans @ Eagles",
+        "description": "Coverage of Texans against Eagles.",
+        "raw": "Texans @ Eagles"
+      }
+    },
     "c6ce367085df77aef677b0d7179d5536d01a47a8c9cb535f8dbe4f001ef51008": {
       "created_at": "2026-12-05T11:10:47.095353+00:00",
       "kind": "live-title",
@@ -10953,6 +10980,15 @@
         "raw": "Maple Leafs @ Stars"
       }
     },
+    "e66ae44039fbb9bf5b810f4f604b9600c35f20d66645f4ba204654f8984c9f8f": {
+      "created_at": "2026-12-25T05:02:15.124678+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Texans @ Eagles (Prime Vision with Next Gen Stats)",
+        "description": "Coverage of Texans against Eagles (Prime Vision with Next Gen Stats).",
+        "raw": "Texans @ Eagles (Prime Vision with Next Gen Stats)"
+      }
+    },
     "e66db09d30fbf6574f46b856612c6935964e44bc07833519c670f3de027e7e7a": {
       "created_at": "2026-12-13T12:31:45.691765+00:00",
       "kind": "live-title",
@@ -11574,6 +11610,15 @@
         "raw": "Espoir FC vs. Djèffa FC"
       }
     },
+    "f2732f5016f0d62614b0afac7975a5123503675a0a14ffcac6ccb25b958b3a6f": {
+      "created_at": "2026-12-25T05:02:15.124676+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Texans @ Eagles (French, German, Japanese or Portuguese Game Commentary)",
+        "description": "Coverage of Texans against Eagles (French, German, Japanese or Portuguese Game Commentary).",
+        "raw": "Texans @ Eagles (French, German, Japanese or Portuguese Game Commentary)"
+      }
+    },
     "f28513df103dd337d840bc4b2718c962d06721b22fc0902f677d4b8432c82f9d": {
       "created_at": "2026-12-14T15:02:47.707325+00:00",
       "kind": "live-title",
@@ -11869,6 +11914,15 @@
         "clean_title": "Patriots vs. Chiefs",
         "description": "Coverage of Patriots against Chiefs.",
         "raw": "Manningcast | MNF with Peyton & Eli: Patriots @ Chiefs"
+      }
+    },
+    "f813ffc0bd116ab09d85ab73b250ceeb7c32fb60006b4a491eb85b38c2a92109": {
+      "created_at": "2026-12-25T05:02:15.124671+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Hawai'i Bowl: San Diego State vs. UNLV",
+        "description": "Coverage of Hawai'i Bowl: San Diego State against UNLV.",
+        "raw": "Hawai'i Bowl: San Diego State vs. UNLV"
       }
     },
     "f815c085b8ce8616ffcbc430bc0c16c25b5bfd6b8ef154f5fead0dc798b29712": {
@@ -12249,6 +12303,15 @@
         "raw": "Kings @ Blue Jackets"
       }
     },
+    "fe161a683f4fd5506a872f8d0c254e4e60a433a340fc9c0e26ab7efede9e21c6": {
+      "created_at": "2026-12-25T05:02:15.124682+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "UFC Fight Night - Special Feed",
+        "description": "Coverage of UFC Fight Night - Special Feed.",
+        "raw": "UFC Fight Nigh - Special Feed"
+      }
+    },
     "fe35cbaeaf762423b2cb4a313a179ac6ceca8a02dc074bd51e4ca1b3ea89b4ae": {
       "created_at": "2026-12-13T11:02:19.254837+00:00",
       "kind": "live-title",
@@ -12385,6 +12448,8 @@
       }
     }
   },
-  "provider_cooldowns": {},
+  "provider_cooldowns": {
+    "gemini": "2026-12-25T11:02:12.643943+00:00"
+  },
   "version": 1
 }
