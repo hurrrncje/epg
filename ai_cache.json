@@ -189,6 +189,15 @@
         "raw": "San Marino Academy U22 vs. Murata"
       }
     },
+    "0431abb47318013e994d2db36daf83714ade0c301243520e89848c7271798150": {
+      "created_at": "2026-12-25T07:31:48.161513+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Bills vs Broncos (Spanish Broadcast)",
+        "description": "Coverage of Bills against Broncos (Spanish Broadcast).",
+        "raw": "Bills @ Broncos (Spanish Broadcast)"
+      }
+    },
     "04516fe3b82e66ecef6457a930e87a88daece99bfc88c29299442ab1172e9f8c": {
       "created_at": "2026-12-24T14:31:52.235297+00:00",
       "kind": "live-title",
@@ -2790,6 +2799,15 @@
         "raw": "Lara vs. Tszyu"
       }
     },
+    "3bd5beff9620854e240701133c879066ea37c7d8ff0a5426f8733b003cd87636": {
+      "created_at": "2026-12-25T07:31:48.161501+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "ASC Gendrim vs Nouakchott Kings",
+        "description": "Coverage of ASC Gendrim against Nouakchott Kings.",
+        "raw": "ASC Gendrim vs. Nouakchott Kings"
+      }
+    },
     "3c09420e270572e4ea61d1dd781871f2cd708d4ed3317de3ee0ee4054194e14c": {
       "created_at": "2026-12-18T15:01:57.939163+00:00",
       "kind": "live-title",
@@ -2869,6 +2887,15 @@
         "clean_title": "Saints vs Panthers",
         "description": "Coverage of Saints against Panthers.",
         "raw": "Saints @ Panthers"
+      }
+    },
+    "3e66ea4864ad6fe6b8ff37df841163371c94ea157e62b037843a48e4810afe6f": {
+      "created_at": "2026-12-25T07:31:48.161504+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Al Arabi vs Forte Virtus",
+        "description": "Coverage of Al Arabi against Forte Virtus.",
+        "raw": "Al Arabi vs. Forte Virtus"
       }
     },
     "3eaba286259156e1c62e8ed68665c4e2f5140c24c03b2d1d1b70f2cc6956143d": {
@@ -3256,6 +3283,15 @@
         "clean_title": "Washington @ Oregon",
         "description": "Coverage of Washington against Oregon.",
         "raw": "Washington @ Oregon"
+      }
+    },
+    "4708fde48fa642ae1f812bf1d881a8c1c60441b0a13e44e0faa4cc6dff6e3f12": {
+      "created_at": "2026-12-25T07:31:48.161506+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Al Nasr vs Fanja",
+        "description": "Coverage of Al Nasr against Fanja.",
+        "raw": "Al Nasr vs. Fanja"
       }
     },
     "471435759eb74ec30febf7b65b5f76774376a82304a4b9774491d8ad7d3ae4eb": {
@@ -4723,6 +4759,15 @@
         "clean_title": "Lecce vs Sassuolo",
         "description": "Coverage of Lecce against Sassuolo.",
         "raw": "Lecce vs. Sassuolo"
+      }
+    },
+    "64c6b1579d002f437cc58e07c2443b14de0d5b6a50e624cdceeedf02a5866a4f": {
+      "created_at": "2026-12-25T07:31:48.161517+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Ministry of Education Cup",
+        "description": "Coverage of Ministry of Education Cup.",
+        "raw": "Ministry of Education Cup"
       }
     },
     "6539e418a28bd7a7fb937e9165d91d636e18976481f2397572ea4bdcd68f6243": {
@@ -8109,6 +8154,15 @@
         "raw": "Seton Hall @ Rutgers"
       }
     },
+    "a957e231177dc3903e9a5a96695ac53ba587dd1ac8727157beba64c9de7488ed": {
+      "created_at": "2026-12-25T07:31:48.161485+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "AS Douanes vs ASC Police",
+        "description": "Coverage of AS Douanes against ASC Police.",
+        "raw": "AS Douanes vs. ASC Police"
+      }
+    },
     "a95fad1c7c1534bcd6aaa134e28d8602e30caff621ae3f765c185e6638fd0fc2": {
       "created_at": "2026-12-13T05:01:59.405549+00:00",
       "kind": "live-title",
@@ -8811,6 +8865,15 @@
         "raw": "Al Ansar vs. Al Ahed"
       }
     },
+    "b8b76fe208149fc03e3a95bc8d1066accdb21eb7aa1d1ea3bdff670e83ffbefe": {
+      "created_at": "2026-12-25T07:31:48.161515+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Emirates Club vs Dibba Al Hisn",
+        "description": "Coverage of Emirates Club against Dibba Al Hisn.",
+        "raw": "Emirates Club vs. Dibba Al Hisn"
+      }
+    },
     "b8c3079741357ecd8390a99a4e600e55d638e6cdb5a91e1d962270851cdbc6d4": {
       "created_at": "2026-11-25T20:11:17.849963+00:00",
       "kind": "live-title",
@@ -8927,6 +8990,12 @@
         "description": "Coverage of Caledonia Gladiators against Surrey 89ers.",
         "raw": "Caledonia Gladiators vs. Surrey 89ers"
       }
+    },
+    "badf3371f4277cfbf19e42135613608a3f62f645e3e4edbc4a71ecd16f12986a": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-25T07:46:48.449859+00:00"
     },
     "bb652aea85c8438c64a32c15f25de45b6cc2ed7b632671461ef2a696808ce5c9": {
       "created_at": "2026-12-17T05:32:01.856780+00:00",
@@ -9522,6 +9591,15 @@
         "raw": "UCF @ Indiana"
       }
     },
+    "c7495702c69a502e840e70cd068adbc63e172c1eb5e15bebff9e01407f612be9": {
+      "created_at": "2026-12-25T07:31:48.161510+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Bills vs Broncos",
+        "description": "Coverage of Bills against Broncos.",
+        "raw": "Bills @ Broncos"
+      }
+    },
     "c74fc5d9f6615f71c1915c4c2b69ea188cb381a4d274c769376be88547d2ac4b": {
       "created_at": "2026-12-02T00:21:08.305712+00:00",
       "kind": "live-title",
@@ -9530,6 +9608,12 @@
         "description": "Coverage of SOREHEADS II.",
         "raw": "SOREHEADS II"
       }
+    },
+    "c7537446d62c0b32f128b0975236499af8d1ec495ecb3b2b88bebce368d0c80d": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-25T07:46:48.449859+00:00"
     },
     "c78dfffeb19d65e04f8e806ad12d3e1d6c6f696881424f9a6bfda9c1583b589d": {
       "created_at": "2026-12-19T07:02:01.103512+00:00",
@@ -9602,6 +9686,12 @@
         "description": "Coverage of FC Nathaly's against ASP.",
         "raw": "FC Nathaly's vs. ASP"
       }
+    },
+    "c95258af90fffec4e273079ecf000385ec03de4e81dedf979396abfa28ad6765": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-25T07:46:48.449859+00:00"
     },
     "c9aeb6f713f7327622c01a5671d0db59b2ddcbd69e46725cd8eaae9560a7fb90": {
       "created_at": "2026-12-20T13:47:26.190709+00:00",
@@ -10007,6 +10097,12 @@
         "description": "Coverage of Morehead State against Tennessee.",
         "raw": "Morehead State @ Tennessee"
       }
+    },
+    "d141bdb341d712b80520279d041c8a1b6089bdd414400abde7f7754d5d5ecf0a": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-25T07:46:48.449859+00:00"
     },
     "d148e740a227fcac85b0ffb07f5cca883f3317f845c4a88f1e23b7ab37cf8401": {
       "created_at": "2026-12-18T14:01:57.212190+00:00",
@@ -10555,6 +10651,15 @@
         "clean_title": "Western Michigan Broncos vs. USC Trojans",
         "description": "Coverage of Western Michigan Broncos against USC Trojans.",
         "raw": "Western Michigan @ USC"
+      }
+    },
+    "de3c3ab59781824ee7a00ead61b66b0eebc244ca822cb4c09ed13eb51391435a": {
+      "created_at": "2026-12-25T07:31:48.161520+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Packers vs Bears",
+        "description": "Coverage of Packers against Bears.",
+        "raw": "Packers @ Bears"
       }
     },
     "de413e6b4eb1335b844610b11ecec3a23dbfd4ac122b743c32e3b6221f1b8686": {
@@ -11347,6 +11452,15 @@
         "clean_title": "Freeport FC vs District-17 FC",
         "description": "Coverage of Freeport FC against District-17 FC.",
         "raw": "Freeport FC vs. District-17 FC"
+      }
+    },
+    "ec6b9f42f0d7b0d5bee1acfc6cb4cd87cb0b75ff046b7c2d0b214a8e763d09ee": {
+      "created_at": "2026-12-25T07:31:48.161508+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Al Shabab vs Majees",
+        "description": "Coverage of Al Shabab against Majees.",
+        "raw": "Al Shabab vs. Majees"
       }
     },
     "ec700b94934bc44a2e79d13bf3c36f5d4e28a946e9d6221b3c0a9aede9e910e0": {
