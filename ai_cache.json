@@ -945,6 +945,15 @@
         "raw": "Stars @ Kraken"
       }
     },
+    "1508996b6143b2deff74ad3d17b1b91e332b6c0f1f6d5ffa5f06563d3678fcbf": {
+      "created_at": "2026-12-26T05:01:55.192119+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "AEW Saturday Tailgate Brawl",
+        "description": "Coverage of AEW Saturday Tailgate Brawl.",
+        "raw": "AEW Saturday Tailgate Brawl"
+      }
+    },
     "153be0542e83fec2d388313bf3a3f657ad74645eac7b406d2ca5ba9b8792c2f0": {
       "created_at": "2026-11-28T04:57:35.416765+00:00",
       "kind": "live-title",
@@ -3040,6 +3049,15 @@
         "clean_title": "Porto vs Oliveirense",
         "description": "Coverage of Porto against Oliveirense.",
         "raw": "Porto vs. Oliveirense"
+      }
+    },
+    "42badf49602cd7623afa50df9051417f1fdb58445cecdfd44df32527bb2b1b19": {
+      "created_at": "2026-12-26T05:01:55.192137+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Rams at Seahawks (Spanish Broadcast)",
+        "description": "Coverage of Rams at Seahawks (Spanish Broadcast).",
+        "raw": "Rams @ Seahawks (Spanish Broadcast)"
       }
     },
     "42fcbcd649de8c4fa1aeb6ee3c2f020b7ad73c286bd0ff07d2126326240302ec": {
@@ -8892,6 +8910,15 @@
         "raw": "Sint-Truiden vs. Genk"
       }
     },
+    "be03fe4bc6ba91bfff7a98ceef4620635aa2e4d607692c6ff46b806770f9d577": {
+      "created_at": "2026-12-26T05:01:55.192155+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "UFC Fight Night - Special Feed",
+        "description": "Coverage of UFC Fight Night - Special Feed.",
+        "raw": "UFC Fight Nigh - Special Feed"
+      }
+    },
     "be18d0af92d422bebd360be62fd6338cfc4d3d7629bb6f0cf175b1517a010a64": {
       "created_at": "2026-12-15T06:32:23.866045+00:00",
       "kind": "live-title",
@@ -12024,6 +12051,15 @@
         "raw": "Blackhawks @ Blues"
       }
     },
+    "fc5e6ecd072c00327247bc9c9f76c9bdc9185d339f43f75372b0c91bfb691c5e": {
+      "created_at": "2026-12-26T05:01:55.192134+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Rams at Seahawks",
+        "description": "Coverage of Rams at Seahawks.",
+        "raw": "Rams @ Seahawks"
+      }
+    },
     "fc9fd33fb995ce9ce7158e17e9dccb91a49b19fb9ebd0c35f682625fb63193fe": {
       "created_at": "2026-12-13T10:32:06.768726+00:00",
       "kind": "live-title",
@@ -12268,6 +12304,8 @@
       }
     }
   },
-  "provider_cooldowns": {},
+  "provider_cooldowns": {
+    "gemini": "2026-12-26T11:01:52.166665+00:00"
+  },
   "version": 1
 }
