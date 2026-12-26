@@ -3277,10 +3277,13 @@
       }
     },
     "44b283ddef1e35677d5cf99bdc8a03e534e01ae94e21a141d404799ec633d6ae": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-26T14:01:51.516001+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-26T13:46:44.838683+00:00"
+      "result": {
+        "clean_title": "KF Besa vs FK Kukësi",
+        "description": "Coverage of KF Besa against FK Kukësi.",
+        "raw": "KF Besa vs. FK Kukësi"
+      }
     },
     "44ef0518154132e1e1f1a6542f3469aa977a73f4a9f25e5f6b8e5efde46ac1fc": {
       "created_at": "2026-12-17T14:31:41.404023+00:00",
@@ -4048,10 +4051,13 @@
       }
     },
     "53291eb515d3d48fad1ddb1e639a8aef878d1544ecbdb89ec00cd172efd50a89": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-26T14:01:51.516009+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-26T13:46:44.838683+00:00"
+      "result": {
+        "clean_title": "KS Burreli vs KF Iliria",
+        "description": "Coverage of KS Burreli against KF Iliria.",
+        "raw": "KS Burreli vs. KF Iliria"
+      }
     },
     "533d6c04f4a0b5ba33a7423e2d4d3c083ea5a8276ffc9fa35330af4129407ef2": {
       "created_at": "2026-12-19T15:02:08.348372+00:00",
@@ -4333,10 +4339,13 @@
       }
     },
     "586000eb55b57f57ca7f03dee55b8b0db4a5986e6f811e9332cbecffc17e614d": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-26T14:01:51.516015+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-26T13:46:44.838683+00:00"
+      "result": {
+        "clean_title": "Kidderminster vs Forest Green",
+        "description": "Coverage of Kidderminster against Forest Green.",
+        "raw": "Kidderminster vs. Forest Green"
+      }
     },
     "589690a4d366ae486613106f9da452d4267adb2f4fd47495090dbbb2b2b5ef61": {
       "created_at": "2026-12-13T11:32:05.183954+00:00",
@@ -4600,10 +4609,13 @@
       }
     },
     "5e634d1049e639f2f70db9e486bc1417d925bdc6c60170378e80b85300af1724": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-26T14:01:51.515981+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-26T13:46:44.838683+00:00"
+      "result": {
+        "clean_title": "JCSA Cup",
+        "description": "Coverage of JCSA Cup.",
+        "raw": "JCSA Cup"
+      }
     },
     "5e7e2811cd8db64d9bd9e4103ecfa70a61674bb58aa40e3caf569af32feed0b2": {
       "created_at": "2026-11-28T14:31:13.589098+00:00",
@@ -6217,10 +6229,13 @@
       }
     },
     "7f736fdfe40ac2bc0dca06d4d2ba2f2336f0e1fc2d0eb5a8183d528eb094935d": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-26T14:01:51.516021+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-26T13:46:44.838683+00:00"
+      "result": {
+        "clean_title": "Mammoth vs Kings",
+        "description": "Coverage of Mammoth against Kings.",
+        "raw": "Mammoth @ Kings"
+      }
     },
     "7fb0fe817043aef0432c69618c14b0cdb2ace4e13f7857b81fe619c72486e025": {
       "created_at": "2026-11-28T21:53:17.021613+00:00",
@@ -7978,10 +7993,13 @@
       }
     },
     "a22a0b37163b7df20533d061e814a717f6b9b73d3713e30d28acf802e076e388": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-26T14:01:51.516012+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-26T13:46:44.838683+00:00"
+      "result": {
+        "clean_title": "KS Kastrioti vs KF Besëlidhja",
+        "description": "Coverage of KS Kastrioti against KF Besëlidhja.",
+        "raw": "KS Kastrioti vs. KF Besëlidhja"
+      }
     },
     "a25aa078e4685c0b1d2bc79139c1ff45a155942566440d260919f712aed67390": {
       "created_at": "2026-12-20T13:47:38.422644+00:00",
@@ -8434,10 +8452,13 @@
       }
     },
     "ab263ee1f1db7c086c7734804527ccfe84b61ebe5c00d2878021f0d3c1b5a66d": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-26T14:01:51.515997+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-26T13:46:44.838683+00:00"
+      "result": {
+        "clean_title": "Jets vs Wild",
+        "description": "Coverage of Jets against Wild.",
+        "raw": "Jets @ Wild"
+      }
     },
     "ab66fdd03a3527247f3f040562761812b8bdc77fe3b3bf22577c59803fa0dd5f": {
       "created_at": "2026-12-26T09:02:36.987573+00:00",
@@ -8800,10 +8821,13 @@
       }
     },
     "b2416b7eb2b5de766adab7f8892fbd02288625abca527d30b802b84c9db9f362": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-26T14:01:51.516007+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-26T13:46:44.838683+00:00"
+      "result": {
+        "clean_title": "KF Sopoti vs KS Pogradeci",
+        "description": "Coverage of KF Sopoti against KS Pogradeci.",
+        "raw": "KF Sopoti vs. KS Pogradeci"
+      }
     },
     "b29eee9cff606fca0555a2306f0ab6042918248cd93bed4771ef67fab80f7132": {
       "created_at": "2026-11-28T21:53:17.021615+00:00",
@@ -11497,10 +11521,13 @@
       }
     },
     "e97aca38dc6b29dd1f1aeef5c86104d7dafa59b88c3a78621a067901b719fd55": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-26T14:01:51.516004+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-26T13:46:44.838683+00:00"
+      "result": {
+        "clean_title": "KF Bylis vs KS Korabi",
+        "description": "Coverage of KF Bylis against KS Korabi.",
+        "raw": "KF Bylis vs. KS Korabi"
+      }
     },
     "e97aceafcf0bd09888cd9f70bbe9c1c093e3618e41a16818934151a6310ebeed": {
       "created_at": "2026-12-16T10:31:49.317770+00:00",
@@ -12475,10 +12502,13 @@
       }
     },
     "fb99cfd73297a120847dfbaa9c90a3830fc08a087a6582549c1c0bbb9871acbd": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-26T14:01:51.516018+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-26T13:46:44.838683+00:00"
+      "result": {
+        "clean_title": "Lightning vs Panthers",
+        "description": "Coverage of Lightning against Panthers.",
+        "raw": "Lightning @ Panthers"
+      }
     },
     "fba11ff241b1f93e9b8e1e0a72a1816a6c12bb27ed10cd1c70e724f58910e9c0": {
       "created_at": "2026-12-19T07:02:01.103521+00:00",
