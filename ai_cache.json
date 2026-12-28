@@ -46,10 +46,13 @@
       }
     },
     "013eb9c0b0966586ca05cbd314c0a2fb8fe3db3a0b2cbfb583942fbab636eb27": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-28T09:31:52.099272+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-28T09:17:36.083422+00:00"
+      "result": {
+        "clean_title": "New York Giants vs. Detroit Lions",
+        "description": "Coverage of New York Giants against Detroit Lions.",
+        "raw": "Giants @ Lions (Spanish Broadcast)"
+      }
     },
     "015062bb4dde3c9a97589c4eb61cdcbedb51b53053d2708885fdff2fd5f1d6d4": {
       "created_at": "2026-12-04T11:16:03.939955+00:00",
@@ -979,10 +982,13 @@
       }
     },
     "1434f1425258b827f27128b63a1c31cf2255d759ae68f2117b9813d9a1fdf10a": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-28T09:31:52.099265+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-28T09:17:36.083422+00:00"
+      "result": {
+        "clean_title": "Fylde vs. Gateshead",
+        "description": "Coverage of Fylde against Gateshead.",
+        "raw": "Fylde vs. Gateshead"
+      }
     },
     "14490e36e2b6e9373580bda4bb5f7b0cde9e5ca3f6bd3b1a0d0d2fb06a07a474": {
       "created_at": "2026-12-05T11:10:47.095357+00:00",
@@ -1003,10 +1009,13 @@
       }
     },
     "1451ab89b84039ad50b36a2372c5610b2bf044597544c6ad08ee257cebca862e": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-28T09:31:52.099275+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-28T09:17:36.083422+00:00"
+      "result": {
+        "clean_title": "Hornchurch vs. Boreham Wood",
+        "description": "Coverage of Hornchurch against Boreham Wood.",
+        "raw": "Hornchurch vs. Boreham Wood"
+      }
     },
     "14b20362b7a5d72998f5d46b4ecd91d80360f31b1dba8fd730301bfa1d6232a2": {
       "created_at": "2026-12-04T11:16:02.198153+00:00",
@@ -1138,7 +1147,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T09:17:36.686504+00:00"
+      "retry_after": "2026-12-28T09:46:53.925243+00:00"
     },
     "1817030f8a032e3bf36037f535eea4f0c02cc340783d2f7a09f3a3c5ae559da7": {
       "created_at": "2026-12-20T13:47:38.422629+00:00",
@@ -2131,10 +2140,13 @@
       }
     },
     "296fbf9fab8ddfaefa5f8374b9eb0979b97ea01de01d23424865a6d909859f1c": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-28T09:31:52.099279+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-28T09:17:36.083422+00:00"
+      "result": {
+        "clean_title": "Los Angeles Kings vs. Vancouver Canucks",
+        "description": "Coverage of Los Angeles Kings against Vancouver Canucks.",
+        "raw": "Kings @ Canucks"
+      }
     },
     "29752a5027c9428fcedc0d91f2df91b61e097cb0a72772c32ea2c9e019c509a4": {
       "created_at": "2026-12-24T05:02:07.645310+00:00",
@@ -3037,10 +3049,13 @@
       }
     },
     "3cb1d4b6ffd763365c3e1a93488cea506cb25751cf8c58ec64e3e0d866ba7c64": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-28T09:31:52.099281+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-28T09:17:36.083422+00:00"
+      "result": {
+        "clean_title": "Tampa Bay Lightning vs. Carolina Hurricanes",
+        "description": "Coverage of Tampa Bay Lightning against Carolina Hurricanes.",
+        "raw": "Lightning @ Hurricanes"
+      }
     },
     "3ccc6e7caf03aa5a583742b84d7a0be0b346e4d4788d31231cc6f6a95e9d907e": {
       "created_at": "2026-12-19T14:01:59.582577+00:00",
@@ -3685,7 +3700,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T09:17:36.686504+00:00"
+      "retry_after": "2026-12-28T09:46:53.925243+00:00"
     },
     "47b2319a3da51a7c42b3689473f9d1ba2b6e4d088042a006bb472ce0ce71725d": {
       "created_at": "2026-12-24T05:02:07.645328+00:00",
@@ -3772,7 +3787,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T09:17:36.686504+00:00"
+      "retry_after": "2026-12-28T09:46:53.925243+00:00"
     },
     "4a1f68cf1a5938f8c4c7d2d364fa0921df633257b17a34566b780709ebddea1f": {
       "created_at": "2026-12-05T02:39:52.326295+00:00",
@@ -3946,10 +3961,13 @@
       }
     },
     "4cff000ccfc5d62fb7326bc3892069e4821c5c0f402d22bc2726c48e54af0a8d": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-28T09:31:52.099245+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-28T09:17:36.083422+00:00"
+      "result": {
+        "clean_title": "New York Giants vs. Detroit Lions",
+        "description": "Coverage of New York Giants against Detroit Lions.",
+        "raw": "Field Pass with The Pat McAfee Show: Giants @ Lions"
+      }
     },
     "4d2001fef566f6cd9a67b276cf309373468296dcfdcf70a3d05ffc74d632973f": {
       "created_at": "2026-11-28T21:53:11.747269+00:00",
@@ -4252,7 +4270,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T09:17:36.686504+00:00"
+      "retry_after": "2026-12-28T09:46:53.925243+00:00"
     },
     "51a3b666bef996f144d3023aef71a66db85247672e91939ef37d5e601892c381": {
       "created_at": "2026-12-04T19:54:49.678424+00:00",
@@ -4501,7 +4519,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T09:17:37.266289+00:00"
+      "retry_after": "2026-12-28T09:32:04.101590+00:00"
     },
     "552f0a4de5a3d6a25141d3d95da74209172a1b2c2ca9275a867e3ece3a086df7": {
       "created_at": "2026-12-12T12:02:21.178306+00:00",
@@ -4723,7 +4741,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T09:17:36.686504+00:00"
+      "retry_after": "2026-12-28T09:46:53.925243+00:00"
     },
     "59d67f8db8fde91171407fff01fe5e415971183eddb18695f2f81add33ae793a": {
       "created_at": "2026-12-17T05:32:01.856782+00:00",
@@ -4972,7 +4990,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T09:17:37.266289+00:00"
+      "retry_after": "2026-12-28T09:32:04.101590+00:00"
     },
     "6029421182b09f592d9125d826b176bcb729d951f05eca6a8224d594ed5ee309": {
       "created_at": "2026-12-13T12:31:45.691773+00:00",
@@ -5608,7 +5626,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T09:17:36.686504+00:00"
+      "retry_after": "2026-12-28T09:46:53.925243+00:00"
     },
     "6cc2d93e86ddec299cb2a7d509fbb46822daef902bea16f741c702328a7d9c71": {
       "created_at": "2026-11-29T20:53:40.197752+00:00",
@@ -6169,10 +6187,13 @@
       }
     },
     "774be25931117710c3a063d128bcef50e973dacf4368491be81bf8f0e4e6eae8": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-28T09:31:52.099274+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-28T09:17:36.083422+00:00"
+      "result": {
+        "clean_title": "Hart FC vs. Gambian Dutch Lions",
+        "description": "Coverage of Hart FC against Gambian Dutch Lions.",
+        "raw": "Hart FC vs. Gambian Dutch Lions"
+      }
     },
     "776b202f83657d34b9136ce104ec78b7e311358830f5659a314f9a68af42f270": {
       "created_at": "2026-12-20T14:02:16.596539+00:00",
@@ -6229,10 +6250,13 @@
       }
     },
     "7834b21125dcc0698f4c136737f45e4c2d1cddc7069613b09e2e94305581b345": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-28T09:31:52.099277+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-28T09:17:36.083422+00:00"
+      "result": {
+        "clean_title": "Kanifing East FC vs. Brikama United",
+        "description": "Coverage of Kanifing East FC against Brikama United.",
+        "raw": "Kanifing East FC vs. Brikama United"
+      }
     },
     "784fe423de2bd50d671dc9e0979c8958f92be894c47eb75ced2ddb5aaf4a0099": {
       "created_at": "2026-12-19T05:02:04.422004+00:00",
@@ -7783,10 +7807,13 @@
       }
     },
     "97556e75cd8c0f9b3163d6913b7a9ecb30a8a4464b8645bf278fc847c61b9fae": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-28T09:31:52.099267+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-28T09:17:36.083422+00:00"
+      "result": {
+        "clean_title": "Gardner-Webb vs. Kentucky",
+        "description": "Coverage of Gardner-Webb against Kentucky.",
+        "raw": "Gardner-Webb @ Kentucky"
+      }
     },
     "976c2188d22e19a1b0d6e06822bc9a654a1dfaa567f09f9f744e4376a522bc34": {
       "created_at": "2026-12-17T16:01:53.665469+00:00",
@@ -8602,7 +8629,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T09:17:37.266289+00:00"
+      "retry_after": "2026-12-28T09:32:04.101590+00:00"
     },
     "a6e87592d3c1e000d40f6ec53e12a8d4eb0f7c7e752f09f5abc449d9cd8d2177": {
       "created_at": "2026-12-19T14:31:43.053306+00:00",
@@ -9076,7 +9103,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T09:17:37.266289+00:00"
+      "retry_after": "2026-12-28T09:32:04.101590+00:00"
     },
     "af4c26e54172d42ddd580cc0e5ad4112762360fabfef34c24b0230ca7fd56e68": {
       "created_at": "2026-12-01T05:03:42.459400+00:00",
@@ -9187,10 +9214,13 @@
       }
     },
     "b0d02db52c5b574bf134f814bfb6bb0c8051c7f04eadd4a43709a69b50fe01bb": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-28T09:31:52.099270+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-28T09:17:36.083422+00:00"
+      "result": {
+        "clean_title": "New York Giants vs. Detroit Lions",
+        "description": "Coverage of New York Giants against Detroit Lions.",
+        "raw": "Giants @ Lions"
+      }
     },
     "b0f604772b35c38e4adc461eaf17ef13a9f82aa675fbf709076754f0f71629df": {
       "created_at": "2026-12-19T14:31:51.593175+00:00",
@@ -9241,7 +9271,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T09:17:36.686504+00:00"
+      "retry_after": "2026-12-28T09:46:53.925243+00:00"
     },
     "b1a53d1b6bd5e92ee7af3c64ac077825068cd77ada6e191a1bce0675c348fe79": {
       "created_at": "2026-12-26T09:31:42.338000+00:00",
@@ -9436,7 +9466,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T09:17:36.686504+00:00"
+      "retry_after": "2026-12-28T09:46:53.925243+00:00"
     },
     "b55f2d621ae0748ffb51698fceb7bce5bcda4a5fb157b5918834f6638dab71cf": {
       "created_at": "2026-12-13T11:02:02.248544+00:00",
@@ -11458,7 +11488,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T09:17:36.686504+00:00"
+      "retry_after": "2026-12-28T09:46:53.925243+00:00"
     },
     "dfce60e32aa68251568e0b800a3cc7d4494b53a2d1e89b3bec9a873ce238ce5d": {
       "created_at": "2026-12-28T09:02:35.452227+00:00",
@@ -12202,7 +12232,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T09:17:36.686504+00:00"
+      "retry_after": "2026-12-28T09:46:53.925243+00:00"
     },
     "ed85d17e4ab99a7a162a8a030451171bd08028e67c58dce87a2473c780311fc7": {
       "created_at": "2026-12-13T11:01:57.086073+00:00",
@@ -13072,7 +13102,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T09:17:37.266289+00:00"
+      "retry_after": "2026-12-28T09:32:04.101590+00:00"
     },
     "fd2f5f11990d730dd54b8b4c341bd8186e9a8e2f3972b177e16f921711187011": {
       "created_at": "2026-12-10T09:58:44.664576+00:00",
@@ -13310,7 +13340,8 @@
     }
   },
   "provider_cooldowns": {
-    "gemini": "2026-12-28T11:01:53.638609+00:00"
+    "gemini": "2026-12-28T11:01:53.638609+00:00",
+    "groq": "2026-12-28T09:32:04.101590+00:00"
   },
   "version": 1
 }
