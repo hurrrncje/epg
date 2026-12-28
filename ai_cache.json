@@ -1147,7 +1147,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T10:17:09.302665+00:00"
+      "retry_after": "2026-12-28T10:47:00.058431+00:00"
     },
     "1817030f8a032e3bf36037f535eea4f0c02cc340783d2f7a09f3a3c5ae559da7": {
       "created_at": "2026-12-20T13:47:38.422629+00:00",
@@ -3700,7 +3700,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T10:17:09.302665+00:00"
+      "retry_after": "2026-12-28T10:47:00.058431+00:00"
     },
     "47b2319a3da51a7c42b3689473f9d1ba2b6e4d088042a006bb472ce0ce71725d": {
       "created_at": "2026-12-24T05:02:07.645328+00:00",
@@ -3787,7 +3787,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T10:17:09.302665+00:00"
+      "retry_after": "2026-12-28T10:47:00.058431+00:00"
     },
     "4a1f68cf1a5938f8c4c7d2d364fa0921df633257b17a34566b780709ebddea1f": {
       "created_at": "2026-12-05T02:39:52.326295+00:00",
@@ -4270,7 +4270,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T10:17:09.302665+00:00"
+      "retry_after": "2026-12-28T10:47:00.058431+00:00"
     },
     "51a3b666bef996f144d3023aef71a66db85247672e91939ef37d5e601892c381": {
       "created_at": "2026-12-04T19:54:49.678424+00:00",
@@ -4516,10 +4516,13 @@
       }
     },
     "551195b20588e4366edcf8285c20ff978dc2e66a5f8d36f060f9973a1d8d41f7": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-28T10:32:02.842399+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-28T10:17:09.656328+00:00"
+      "result": {
+        "clean_title": "Woking vs. Yeovil",
+        "description": "Coverage of Woking against Yeovil.",
+        "raw": "Woking vs. Yeovil"
+      }
     },
     "552f0a4de5a3d6a25141d3d95da74209172a1b2c2ca9275a867e3ece3a086df7": {
       "created_at": "2026-12-12T12:02:21.178306+00:00",
@@ -4741,7 +4744,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T10:17:09.302665+00:00"
+      "retry_after": "2026-12-28T10:47:00.058431+00:00"
     },
     "59d67f8db8fde91171407fff01fe5e415971183eddb18695f2f81add33ae793a": {
       "created_at": "2026-12-17T05:32:01.856782+00:00",
@@ -4987,10 +4990,13 @@
       }
     },
     "5f4de602bc22f4931bcbe95487dd7bf4449b6ebedb32fd50fbfa17b558fda137": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-28T10:32:02.842401+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-28T10:17:09.656328+00:00"
+      "result": {
+        "clean_title": "Worthing vs. Aldershot",
+        "description": "Coverage of Worthing against Aldershot.",
+        "raw": "Worthing vs. Aldershot"
+      }
     },
     "6029421182b09f592d9125d826b176bcb729d951f05eca6a8224d594ed5ee309": {
       "created_at": "2026-12-13T12:31:45.691773+00:00",
@@ -5626,7 +5632,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T10:17:09.302665+00:00"
+      "retry_after": "2026-12-28T10:47:00.058431+00:00"
     },
     "6cc2d93e86ddec299cb2a7d509fbb46822daef902bea16f741c702328a7d9c71": {
       "created_at": "2026-11-29T20:53:40.197752+00:00",
@@ -8626,10 +8632,13 @@
       }
     },
     "a69219bfe014e5e11c75fc63845d82d0fd5214e9d83703e823f5a8a3bec796b6": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-28T10:32:02.842403+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-28T10:17:09.656328+00:00"
+      "result": {
+        "clean_title": "Élan Chalon vs. ASVEL",
+        "description": "Coverage of Élan Chalon against ASVEL.",
+        "raw": "Élan Chalon vs. ASVEL"
+      }
     },
     "a6e87592d3c1e000d40f6ec53e12a8d4eb0f7c7e752f09f5abc449d9cd8d2177": {
       "created_at": "2026-12-19T14:31:43.053306+00:00",
@@ -9100,10 +9109,13 @@
       }
     },
     "af45c0e37a463e9d9381b2af70faf43ccc365bf97dd9e43f00e9405d0c4a0f63": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-28T10:32:02.842395+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-28T10:17:09.656328+00:00"
+      "result": {
+        "clean_title": "Weston-super-Mare vs. Truro",
+        "description": "Coverage of Weston-super-Mare against Truro.",
+        "raw": "Weston-super-Mare vs. Truro"
+      }
     },
     "af4c26e54172d42ddd580cc0e5ad4112762360fabfef34c24b0230ca7fd56e68": {
       "created_at": "2026-12-01T05:03:42.459400+00:00",
@@ -9271,7 +9283,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T10:17:09.302665+00:00"
+      "retry_after": "2026-12-28T10:47:00.058431+00:00"
     },
     "b1a53d1b6bd5e92ee7af3c64ac077825068cd77ada6e191a1bce0675c348fe79": {
       "created_at": "2026-12-26T09:31:42.338000+00:00",
@@ -9466,7 +9478,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T10:17:09.302665+00:00"
+      "retry_after": "2026-12-28T10:47:00.058431+00:00"
     },
     "b55f2d621ae0748ffb51698fceb7bce5bcda4a5fb157b5918834f6638dab71cf": {
       "created_at": "2026-12-13T11:02:02.248544+00:00",
@@ -11488,7 +11500,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T10:17:09.302665+00:00"
+      "retry_after": "2026-12-28T10:47:00.058431+00:00"
     },
     "dfce60e32aa68251568e0b800a3cc7d4494b53a2d1e89b3bec9a873ce238ce5d": {
       "created_at": "2026-12-28T09:02:35.452227+00:00",
@@ -12232,7 +12244,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T10:17:09.302665+00:00"
+      "retry_after": "2026-12-28T10:47:00.058431+00:00"
     },
     "ed85d17e4ab99a7a162a8a030451171bd08028e67c58dce87a2473c780311fc7": {
       "created_at": "2026-12-13T11:01:57.086073+00:00",
@@ -13099,10 +13111,13 @@
       }
     },
     "fd09641cc263b749d2667256ceb834fcc08c4bc4a51c27926b6874ae9f362675": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-28T10:32:02.842379+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-28T10:17:09.656328+00:00"
+      "result": {
+        "clean_title": "Union Touarga Sport vs. AS FAR",
+        "description": "Coverage of Union Touarga Sport against AS FAR.",
+        "raw": "Union Touarga Sport (UTS) vs. AS FAR (ASFAR)"
+      }
     },
     "fd2f5f11990d730dd54b8b4c341bd8186e9a8e2f3972b177e16f921711187011": {
       "created_at": "2026-12-10T09:58:44.664576+00:00",
