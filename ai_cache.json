@@ -1894,7 +1894,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T05:16:54.243234+00:00"
+      "retry_after": "2026-12-28T05:46:37.995864+00:00"
     },
     "268ad66bece8a3e887e16aee896c27932fb8645496157f5c25ff8e27c724aa55": {
       "created_at": "2026-11-29T20:54:13.703635+00:00",
@@ -4564,7 +4564,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T05:16:54.243234+00:00"
+      "retry_after": "2026-12-28T05:46:37.995864+00:00"
     },
     "586000eb55b57f57ca7f03dee55b8b0db4a5986e6f811e9332cbecffc17e614d": {
       "created_at": "2026-12-26T14:01:51.516015+00:00",
@@ -4966,7 +4966,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T05:16:54.243234+00:00"
+      "retry_after": "2026-12-28T05:46:37.995864+00:00"
     },
     "62fd5cd4a576332c227e701d7f2bda008b2fc8f5458d22e9002c371dcd7367a4": {
       "created_at": "2026-12-15T14:02:20.057115+00:00",
@@ -6229,10 +6229,13 @@
       }
     },
     "7af40403b4efba172eb699d40fb5e74f577750422eb526d66d32150d6f6f7520": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-28T05:31:39.086378+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-28T05:16:54.770278+00:00"
+      "result": {
+        "clean_title": "UFC Fight Night - Special Feed",
+        "description": "Coverage of UFC Fight Night - Special Feed.",
+        "raw": "UFC Fight Nigh - Special Feed"
+      }
     },
     "7b0dd3dd102dabf1056f24ccd8363b2c0c73b0b583230047902265de9f17e292": {
       "created_at": "2026-12-23T14:31:43.590726+00:00",
@@ -6886,7 +6889,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T05:16:54.243234+00:00"
+      "retry_after": "2026-12-28T05:46:37.995864+00:00"
     },
     "894a0b1a06e4763795fa86df0bc31333a776706e6077adb873ea0b015a584ab4": {
       "created_at": "2026-12-19T05:02:06.841460+00:00",
@@ -7360,7 +7363,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T05:16:54.243234+00:00"
+      "retry_after": "2026-12-28T05:46:37.995864+00:00"
     },
     "936d158580137c7b41d62a071948185cae02199d538a1d09bf8dc3990d89543e": {
       "created_at": "2026-11-29T20:54:13.703634+00:00",
@@ -7510,7 +7513,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T05:16:54.243234+00:00"
+      "retry_after": "2026-12-28T05:46:37.995864+00:00"
     },
     "96038a17d6a896957469f8e550959df44d72974dcfe9793a6ff64cedda92eb47": {
       "created_at": "2026-12-19T14:02:37.334043+00:00",
@@ -8497,7 +8500,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T05:16:54.243234+00:00"
+      "retry_after": "2026-12-28T05:46:37.995864+00:00"
     },
     "a890e9e75b529d52143fad01c5facd4f5847bf8939acf509ca1a8615b27c9730": {
       "created_at": "2026-12-21T19:02:21.433837+00:00",
@@ -8845,7 +8848,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T05:16:54.243234+00:00"
+      "retry_after": "2026-12-28T05:46:37.995864+00:00"
     },
     "af012a57922c5c418dc9251cf44a56bd20ef4c9cff384c8e93049e9cac0abb8f": {
       "created_at": "2026-12-20T05:32:04.763517+00:00",
@@ -10408,7 +10411,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T05:16:54.243234+00:00"
+      "retry_after": "2026-12-28T05:46:37.995864+00:00"
     },
     "ce5c6b2950e5d35cef3dd22dd40edb2806381f9c129ec3d15b7e48491fe7bbb4": {
       "created_at": "2026-12-23T14:31:43.590734+00:00",
@@ -11962,7 +11965,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T05:16:54.243234+00:00"
+      "retry_after": "2026-12-28T05:46:37.995864+00:00"
     },
     "eddd855010af788b588a25bc83e37c4b054d77911050d7887c4978cc8591c19f": {
       "created_at": "2026-12-16T10:02:12.398577+00:00",
@@ -12325,10 +12328,13 @@
       }
     },
     "f569df8d453e4d024670fdec13a6626f457ec90cd96875bea279bc09937038cc": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-28T05:31:39.086396+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-28T05:16:54.770278+00:00"
+      "result": {
+        "clean_title": "WWE Monday Night RAW",
+        "description": "Coverage of WWE Monday Night RAW.",
+        "raw": "WWE Monday Night RAW"
+      }
     },
     "f5c37e0c4f5a8eeb19d24f75c444f6159cc8e56f938c078604e0d52140985949": {
       "created_at": "2026-11-29T20:53:40.197757+00:00",
