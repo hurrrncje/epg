@@ -1147,7 +1147,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T14:17:28.016023+00:00"
+      "retry_after": "2026-12-28T14:46:47.313919+00:00"
     },
     "1817030f8a032e3bf36037f535eea4f0c02cc340783d2f7a09f3a3c5ae559da7": {
       "created_at": "2026-12-20T13:47:38.422629+00:00",
@@ -1696,15 +1696,6 @@
         "clean_title": "Bears vs. Dolphins",
         "description": "Coverage of Bears against Dolphins.",
         "raw": "Bears @ Dolphins"
-      }
-    },
-    "21cda49669f00e57cc3e6247acb8d78f9c3b1e76c07bba5df5927d7bdce5546a": {
-      "created_at": "2026-11-28T14:31:03.718921+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Al Ittifaq vs Al Hamriyah",
-        "description": "Coverage of Al Ittifaq against Al Hamriyah.",
-        "raw": "Al Ittifaq vs. Al Hamriyah"
       }
     },
     "21d61f16100d08d11e5ab89e762ee94286b0c2f05e57201d8a116954700e3caa": {
@@ -3102,15 +3093,6 @@
         "raw": "Mines United vs. Indeni"
       }
     },
-    "3d601fd3e261484627e8ffea824b33c3467814d317913f01a0f2197978432a8e": {
-      "created_at": "2026-11-28T14:31:03.718916+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "AS Sonabel vs Réal du Faso",
-        "description": "Coverage of AS Sonabel against Réal du Faso.",
-        "raw": "AS Sonabel vs. Réal du Faso"
-      }
-    },
     "3def98ef6652eb0f0df5f976c20181278058e8e3810e70ad223dea63369ac248": {
       "created_at": "2026-12-19T05:02:04.421968+00:00",
       "kind": "live-title",
@@ -3687,20 +3669,11 @@
         "raw": "Nejmeh SC vs. Shabab Sahel"
       }
     },
-    "47a262dda37bd9934c5fd40699c55c09849e0504a1167092b7675a43b1079e1f": {
-      "created_at": "2026-11-28T14:31:03.718912+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "AEW Saturday Tailgate Brawl",
-        "description": "Coverage of AEW Saturday Tailgate Brawl.",
-        "raw": "AEW Saturday Tailgate Brawl"
-      }
-    },
     "47a6f1b367d3a54f8a4add7813a42bf3d7f285565e2e963e4f4ba941b832919d": {
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T14:17:28.016023+00:00"
+      "retry_after": "2026-12-28T14:46:47.313919+00:00"
     },
     "47b2319a3da51a7c42b3689473f9d1ba2b6e4d088042a006bb472ce0ce71725d": {
       "created_at": "2026-12-24T05:02:07.645328+00:00",
@@ -3787,7 +3760,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T14:17:28.016023+00:00"
+      "retry_after": "2026-12-28T14:46:47.313919+00:00"
     },
     "4a1f68cf1a5938f8c4c7d2d364fa0921df633257b17a34566b780709ebddea1f": {
       "created_at": "2026-12-05T02:39:52.326295+00:00",
@@ -4270,7 +4243,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T14:17:28.016023+00:00"
+      "retry_after": "2026-12-28T14:46:47.313919+00:00"
     },
     "51a3b666bef996f144d3023aef71a66db85247672e91939ef37d5e601892c381": {
       "created_at": "2026-12-04T19:54:49.678424+00:00",
@@ -4315,15 +4288,6 @@
         "clean_title": "DeMoor vs Arlovski Weigh-In",
         "description": "Coverage of DeMoor against Arlovski Weigh-In.",
         "raw": "DeMoor vs. Arlovski: Weigh-In"
-      }
-    },
-    "52d9592ac7b17873fb0ad7e7af896d4f9b540b70e236c7d33b71e73a771f6cda": {
-      "created_at": "2026-11-28T14:31:03.718924+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Arizona State vs Arizona",
-        "description": "Coverage of Arizona State against Arizona.",
-        "raw": "Arizona State @ Arizona"
       }
     },
     "52dcac6aa3c96243280304000ebc09dbd01e950704a76f29c6f217bb534eac0e": {
@@ -4495,15 +4459,6 @@
         "clean_title": "Cactus Bowl: Minnesota vs UCF",
         "description": "Coverage of Cactus Bowl: Minnesota against UCF.",
         "raw": "Cactus Bowl: Minnesota vs. UCF"
-      }
-    },
-    "54bdd3a5f0c4ec3db7bf67e515b118b7cedb45ce64eba6f5761fef6452c526cd": {
-      "created_at": "2026-11-28T14:31:03.718920+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Aigle Noir vs Panthère Noir",
-        "description": "Coverage of Aigle Noir against Panthère Noir.",
-        "raw": "Aigle Noir vs. Panthère Noir"
       }
     },
     "551077aa1997d5fc6f85e0552d59054f7ebb1f964ccccb38bb5e1a247a2af1f7": {
@@ -4731,20 +4686,11 @@
         "raw": "Illinois @ Northwestern"
       }
     },
-    "59959ecbc907ed1c25718922a6373f46623a3e65bbd2187621c1ae78f1d2463e": {
-      "created_at": "2026-11-28T14:31:03.718891+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "4-Cylinder Nationals",
-        "description": "Coverage of 4-Cylinder Nationals.",
-        "raw": "4 Cylinder Nationals Cherokee"
-      }
-    },
     "59c1d7f59ab344216cf6d583a2799da733e3f68d918006c02b23aeb82ea522a4": {
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T14:17:28.016023+00:00"
+      "retry_after": "2026-12-28T14:46:47.313919+00:00"
     },
     "59d67f8db8fde91171407fff01fe5e415971183eddb18695f2f81add33ae793a": {
       "created_at": "2026-12-17T05:32:01.856782+00:00",
@@ -5632,7 +5578,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T14:17:28.016023+00:00"
+      "retry_after": "2026-12-28T14:46:47.313919+00:00"
     },
     "6cc2d93e86ddec299cb2a7d509fbb46822daef902bea16f741c702328a7d9c71": {
       "created_at": "2026-11-29T20:53:40.197752+00:00",
@@ -9283,7 +9229,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T14:17:28.016023+00:00"
+      "retry_after": "2026-12-28T14:46:47.313919+00:00"
     },
     "b1a53d1b6bd5e92ee7af3c64ac077825068cd77ada6e191a1bce0675c348fe79": {
       "created_at": "2026-12-26T09:31:42.338000+00:00",
@@ -9478,7 +9424,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T14:17:28.016023+00:00"
+      "retry_after": "2026-12-28T14:46:47.313919+00:00"
     },
     "b55f2d621ae0748ffb51698fceb7bce5bcda4a5fb157b5918834f6638dab71cf": {
       "created_at": "2026-12-13T11:02:02.248544+00:00",
@@ -11478,15 +11424,6 @@
         "raw": "UCLA @ Washington"
       }
     },
-    "df8553967447e4a26491680b46a063c98bff0c5cc8f727e305a1f328beb088db": {
-      "created_at": "2026-11-28T14:31:03.718923+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Anse Réunion FC vs St. Louis FC",
-        "description": "Coverage of Anse Réunion FC against St. Louis FC.",
-        "raw": "Anse Réunion FC vs. St. Louis FC"
-      }
-    },
     "dfbe3a43d4d09bd861ee66dfe717087bad75ff61f934eaabae72ba60233d1dd3": {
       "created_at": "2026-12-14T15:02:46.049101+00:00",
       "kind": "live-title",
@@ -11500,7 +11437,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T14:17:28.016023+00:00"
+      "retry_after": "2026-12-28T14:46:47.313919+00:00"
     },
     "dfce60e32aa68251568e0b800a3cc7d4494b53a2d1e89b3bec9a873ce238ce5d": {
       "created_at": "2026-12-28T09:02:35.452227+00:00",
@@ -11880,15 +11817,6 @@
         "raw": "Frisco Football Classic: North Texas vs. Buffalo"
       }
     },
-    "e737b3f232ad895c4e6dcb4bd8a554d72a210c81ba3788d42eaa63f8d6f5da93": {
-      "created_at": "2026-11-28T14:31:03.718918+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "ASPAC FC vs Sobemap FC",
-        "description": "Coverage of ASPAC FC against Sobemap FC.",
-        "raw": "ASPAC FC vs. Sobemap FC"
-      }
-    },
     "e74c18402e8a1510e007f027202337867ef8c430771c011cb7bcbe7e07d91bfb": {
       "created_at": "2026-12-12T12:02:18.561330+00:00",
       "kind": "live-title",
@@ -12244,7 +12172,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-28T14:17:28.016023+00:00"
+      "retry_after": "2026-12-28T14:46:47.313919+00:00"
     },
     "ed85d17e4ab99a7a162a8a030451171bd08028e67c58dce87a2473c780311fc7": {
       "created_at": "2026-12-13T11:01:57.086073+00:00",
@@ -12280,15 +12208,6 @@
         "clean_title": "Bay Area Blasters vs Florida Crocs",
         "description": "Coverage of Bay Area Blasters against Florida Crocs.",
         "raw": "MLTT - Semana 8: Bay Area Blasters - Florida Crocs"
-      }
-    },
-    "ee0243161de5411837166025b931c82118ec6819245b633f1759ea83f6aceb00": {
-      "created_at": "2026-11-28T14:31:03.718914+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "APR WFC vs Police WFC",
-        "description": "Coverage of APR WFC against Police WFC.",
-        "raw": "APR WFC vs. Police WFC"
       }
     },
     "ee3a70fe6a523f674d8006bc927002004457f1e9f2ad675ff5adbe1f1a1bb98a": {
@@ -12559,15 +12478,6 @@
         "clean_title": "SK Slavia Praha ERA NBK vs. Surne Bilbao",
         "description": "Coverage of SK Slavia Praha ERA NBK against Surne Bilbao.",
         "raw": "SK Slavia Praha ERA NBK vs. Surne Bilbao"
-      }
-    },
-    "f3abc85f42f74f5628b5a89b6e485be5c6ca8f774f5726694199c7944ee21c33": {
-      "created_at": "2026-11-28T14:31:03.718908+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "ACW November Reign",
-        "description": "Coverage of ACW November Reign.",
-        "raw": "ACW November Reign"
       }
     },
     "f3b63fc9a970972ec704274f9595efb51371bfd4753d6ec52c42477e2865f3c8": {
