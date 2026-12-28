@@ -1891,10 +1891,13 @@
       }
     },
     "26862ff5a6a3589704ec6d57600afea9bee2782002cce95e29e360d97d623ee5": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-28T06:32:00.675948+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-28T06:17:00.520511+00:00"
+      "result": {
+        "clean_title": "Carnbee Mt. Pleasant vs 1976 Phoenix FC",
+        "description": "Coverage of Carnbee Mt. Pleasant against 1976 Phoenix FC.",
+        "raw": "Carnbee Mt. Pleasant vs. 1976 Phoenix"
+      }
     },
     "268ad66bece8a3e887e16aee896c27932fb8645496157f5c25ff8e27c724aa55": {
       "created_at": "2026-11-29T20:54:13.703635+00:00",
@@ -4561,10 +4564,13 @@
       }
     },
     "584341060d742ab9e04adf834b21bee5a12f2fd6ebdba474c954222abb04f2c5": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-28T06:32:00.675952+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-28T06:17:00.520511+00:00"
+      "result": {
+        "clean_title": "Jaguars vs Cowboys",
+        "description": "Coverage of Jaguars against Cowboys.",
+        "raw": "Jaguars @ Cowboys"
+      }
     },
     "586000eb55b57f57ca7f03dee55b8b0db4a5986e6f811e9332cbecffc17e614d": {
       "created_at": "2026-12-26T14:01:51.516015+00:00",
@@ -4963,10 +4969,13 @@
       }
     },
     "62db697135ee9a65b4fee56c657228ad259f966fb37c9b36dd3ac3b6f9b22fb2": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-28T06:32:00.675946+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-28T06:17:00.520511+00:00"
+      "result": {
+        "clean_title": "Bruins vs Devils",
+        "description": "Coverage of Bruins against Devils.",
+        "raw": "Bruins @ Devils"
+      }
     },
     "62fd5cd4a576332c227e701d7f2bda008b2fc8f5458d22e9002c371dcd7367a4": {
       "created_at": "2026-12-15T14:02:20.057115+00:00",
@@ -6886,10 +6895,13 @@
       }
     },
     "894767fbfb6fed851383966ec5f773fef87561b2556a517a6b7f27b24379e3ff": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-28T06:32:00.675953+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-28T06:17:00.520511+00:00"
+      "result": {
+        "clean_title": "Jaguars vs Cowboys",
+        "description": "Coverage of Jaguars against Cowboys.",
+        "raw": "Jaguars @ Cowboys (Spanish Broadcast)"
+      }
     },
     "894a0b1a06e4763795fa86df0bc31333a776706e6077adb873ea0b015a584ab4": {
       "created_at": "2026-12-19T05:02:06.841460+00:00",
@@ -7360,10 +7372,13 @@
       }
     },
     "9343a20e944a337bf2db113f9ffa1b3e3179a3a44f3b499415f59040e896592b": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-28T06:32:00.675955+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-28T06:17:00.520511+00:00"
+      "result": {
+        "clean_title": "Jaguars vs Cowboys",
+        "description": "Coverage of Jaguars against Cowboys.",
+        "raw": "Jaguars @ Cowboys (US., French, German, Japanese or Portuguese Game Commentary)"
+      }
     },
     "936d158580137c7b41d62a071948185cae02199d538a1d09bf8dc3990d89543e": {
       "created_at": "2026-11-29T20:54:13.703634+00:00",
@@ -7510,10 +7525,13 @@
       }
     },
     "95d77b7d4e88c44d19fad763b3523a1d7317042dda64220e3f12fc8c58f20f88": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-28T06:32:00.675950+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-28T06:17:00.520511+00:00"
+      "result": {
+        "clean_title": "Defence Force FC vs Police FC",
+        "description": "Coverage of Defence Force FC against Police FC.",
+        "raw": "Defence Force FC vs. Police FC"
+      }
     },
     "96038a17d6a896957469f8e550959df44d72974dcfe9793a6ff64cedda92eb47": {
       "created_at": "2026-12-19T14:02:37.334043+00:00",
@@ -8497,10 +8515,13 @@
       }
     },
     "a88c163c91ae4feab706d74bd4318d24d714a8a7cfa9165c6cc9fe06808eaf86": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-28T06:32:00.675958+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-28T06:17:00.520511+00:00"
+      "result": {
+        "clean_title": "Stars vs Canadiens",
+        "description": "Coverage of Stars against Canadiens.",
+        "raw": "Stars @ Canadiens"
+      }
     },
     "a890e9e75b529d52143fad01c5facd4f5847bf8939acf509ca1a8615b27c9730": {
       "created_at": "2026-12-21T19:02:21.433837+00:00",
@@ -8845,10 +8866,13 @@
       }
     },
     "aee991171a9d00aebe7474dbe7a636ba49e6cd6d39c022d3e64487e46b0a8b80": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-28T06:32:00.675956+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-28T06:17:00.520511+00:00"
+      "result": {
+        "clean_title": "Senators vs Islanders",
+        "description": "Coverage of Senators against Islanders.",
+        "raw": "Senators @ Islanders"
+      }
     },
     "af012a57922c5c418dc9251cf44a56bd20ef4c9cff384c8e93049e9cac0abb8f": {
       "created_at": "2026-12-20T05:32:04.763517+00:00",
@@ -10408,10 +10432,13 @@
       }
     },
     "cd9f460ea9ae2882dc318db790e6ef5d60438d6a6fa1e8af8161eb5039c79771": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-28T06:32:00.675943+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-28T06:17:00.520511+00:00"
+      "result": {
+        "clean_title": "Avalanche vs Ducks",
+        "description": "Coverage of Avalanche against Ducks.",
+        "raw": "Avalanche @ Ducks"
+      }
     },
     "ce5c6b2950e5d35cef3dd22dd40edb2806381f9c129ec3d15b7e48491fe7bbb4": {
       "created_at": "2026-12-23T14:31:43.590734+00:00",
@@ -11962,10 +11989,13 @@
       }
     },
     "edd00356b39356b53f96b2c2cc6e56a1bf6e88be63a1c70053d6f962cb4d3696": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-28T06:32:00.675925+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-28T06:17:00.520511+00:00"
+      "result": {
+        "clean_title": "AEW Saturday Tailgate Brawl",
+        "description": "Coverage of AEW Saturday Tailgate Brawl.",
+        "raw": "AEW Saturday Tailgate Brawl"
+      }
     },
     "eddd855010af788b588a25bc83e37c4b054d77911050d7887c4978cc8591c19f": {
       "created_at": "2026-12-16T10:02:12.398577+00:00",
