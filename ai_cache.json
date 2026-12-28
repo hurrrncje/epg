@@ -13141,8 +13141,6 @@
       }
     }
   },
-  "provider_cooldowns": {
-    "gemini": "2026-12-28T00:02:01.378366+00:00"
-  },
+  "provider_cooldowns": {},
   "version": 1
 }
