@@ -1693,10 +1693,13 @@
       }
     },
     "2347b123b42a0e0b7719d96d34b0ed31984e26f586593a9a56787cc25098194f": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-29T04:31:49.483098+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-29T04:17:01.400119+00:00"
+      "result": {
+        "clean_title": "CFFC BJJ 19",
+        "description": "Coverage of CFFC BJJ 19.",
+        "raw": "CFFC BJJ 19"
+      }
     },
     "2395fe0a0a54eea2253928f1f70cd604b90209555cf0cab25b2586415013dcac": {
       "created_at": "2026-12-20T13:32:21.384567+00:00",
