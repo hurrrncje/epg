@@ -328,7 +328,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-29T15:46:58.958886+00:00"
+      "retry_after": "2026-12-29T16:17:03.182684+00:00"
     },
     "0659972e355e63dd31b8df6cbea8df8637b788f7e85a9e77754885850d51bf3c": {
       "created_at": "2026-12-20T05:32:03.258878+00:00",
@@ -754,10 +754,13 @@
       }
     },
     "0e380a268a6683e966c49993e4b6b0e0569c90b223d83bc7aa19cf7e93d4a7fc": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-29T16:02:08.987121+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-29T15:46:59.768262+00:00"
+      "result": {
+        "clean_title": "Western Tigers FC vs Defence Force FC",
+        "description": "Coverage of Western Tigers FC against Defence Force FC.",
+        "raw": "Western Tigers FC vs. Defence Force FC"
+      }
     },
     "0e6ad7cb6fac6517334cc1d45963ec3f007f8949db7c821315670024495b7a10": {
       "created_at": "2026-12-09T21:42:51.694700+00:00",
@@ -1042,13 +1045,13 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-29T15:46:58.958886+00:00"
+      "retry_after": "2026-12-29T16:17:03.182684+00:00"
     },
     "15cf89442a4a6cffb74006a3a6fd1f99164055197422cc3ce8e4df55fd46ee98": {
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-29T15:46:58.958886+00:00"
+      "retry_after": "2026-12-29T16:17:03.182684+00:00"
     },
     "16069bbfdc6bf15b575f0d82cbcbb5269f4c24113b069e9bbe2d84a6b9c0ec94": {
       "created_at": "2026-12-04T11:16:02.198147+00:00",
@@ -4804,10 +4807,13 @@
       }
     },
     "62d0aad1cd1ca99a29dd73bb6feecb8e269701c003258f966150f6967a990548": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-29T16:02:08.987116+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-29T15:46:59.768262+00:00"
+      "result": {
+        "clean_title": "Virginia vs Clemson",
+        "description": "Coverage of Virginia against Clemson.",
+        "raw": "Virginia @ Clemson"
+      }
     },
     "62db697135ee9a65b4fee56c657228ad259f966fb37c9b36dd3ac3b6f9b22fb2": {
       "created_at": "2026-12-28T06:32:00.675946+00:00",
@@ -4930,7 +4936,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-29T15:46:58.958886+00:00"
+      "retry_after": "2026-12-29T16:17:03.182684+00:00"
     },
     "644d977d7f628554aa2dd7fc3d2a5ebece2445e89a06454cd6926d0ecce5cf27": {
       "created_at": "2026-12-18T17:31:44.581571+00:00",
@@ -5359,7 +5365,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-29T15:46:58.958886+00:00"
+      "retry_after": "2026-12-29T16:17:03.182684+00:00"
     },
     "6dc8fb6604a46b8722dd5b4ede701bab9606cd10d80d0301954d3ab454bec2d9": {
       "created_at": "2026-12-27T09:32:04.746751+00:00",
@@ -5617,7 +5623,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-29T15:46:58.958886+00:00"
+      "retry_after": "2026-12-29T16:17:03.182684+00:00"
     },
     "7275e1502a008217f8ec04afe3edb2613a9504cfec9e0103f6be293011182ba3": {
       "created_at": "2026-12-02T00:21:08.305719+00:00",
@@ -7009,7 +7015,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-29T15:46:58.958886+00:00"
+      "retry_after": "2026-12-29T16:17:03.182684+00:00"
     },
     "8f6e1e5f476fe5cd342c26e41fd4d127803dbe7b19f6f7cd466f146bdad97e57": {
       "created_at": "2026-12-19T14:01:59.582579+00:00",
@@ -7069,7 +7075,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-29T15:46:58.958886+00:00"
+      "retry_after": "2026-12-29T16:17:03.182684+00:00"
     },
     "914cfde65fdc7315f648a7f6b7e3fab90e95e9c23617bf86016a30da4fb8ee06": {
       "created_at": "2026-12-04T11:16:02.198141+00:00",
@@ -7450,10 +7456,13 @@
       }
     },
     "979e544047918077b7c0bf7089a804526ecf2711ee219d15236d8b9b407441ff": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-29T16:02:08.987106+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-29T15:46:59.768262+00:00"
+      "result": {
+        "clean_title": "Syracuse vs Florida State",
+        "description": "Coverage of Syracuse against Florida State.",
+        "raw": "Syracuse @ Florida State"
+      }
     },
     "97c1f3f7c2c9c94b4ac87244b12784937ab2bf907a6d5805ab12fa3c75b0cba5": {
       "created_at": "2026-12-16T05:02:25.063248+00:00",
@@ -8125,7 +8134,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-29T15:46:58.958886+00:00"
+      "retry_after": "2026-12-29T16:17:03.182684+00:00"
     },
     "a4f400dc0a36c2b6d2acd0e886ec10cfd280af3abaf39ffede33dc0af2a030b4": {
       "created_at": "2026-12-21T14:02:26.354364+00:00",
@@ -9901,10 +9910,13 @@
       }
     },
     "c7b685fca095f9a69024f5485b52653512d1f9651155bb594de9c04b468053a7": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-29T16:02:08.987112+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-29T15:46:59.768262+00:00"
+      "result": {
+        "clean_title": "UFC Fight Night - Special Feed",
+        "description": "Coverage of UFC Fight Night - Special Feed.",
+        "raw": "UFC Fight Nigh - Special Feed"
+      }
     },
     "c7c8c6c32527579c08303571a251d5d23dd876e67f277079a5045998996b21b8": {
       "created_at": "2026-11-30T14:26:50.467223+00:00",
@@ -10177,10 +10189,13 @@
       }
     },
     "ccdca81d837b7dca74bfd4edb1cc5ff0e6e3173801c9aee177ba44a1708133fa": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-29T16:02:08.987114+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-29T15:46:59.768262+00:00"
+      "result": {
+        "clean_title": "USC vs Wisconsin",
+        "description": "Coverage of USC against Wisconsin.",
+        "raw": "USC @ Wisconsin"
+      }
     },
     "cd0dcf9b99474508b598e2fdada8a2897d2594b7ef57d87058532d4e4960e399": {
       "created_at": "2026-12-16T05:02:25.063219+00:00",
@@ -10597,10 +10612,13 @@
       }
     },
     "d5b1b3a3be3e47bf08e60224b9092b1eef9bcb9852505faf662b6bdb01f8c3a8": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-29T16:02:08.987109+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-29T15:46:59.768262+00:00"
+      "result": {
+        "clean_title": "Team Rhino vs Medina United",
+        "description": "Coverage of Team Rhino against Medina United.",
+        "raw": "Team Rhino vs. Medina United"
+      }
     },
     "d5c1d0348aba234a9e9a51b8d5e09925d463da522b6d86ce34bb48f158f53651": {
       "created_at": "2026-12-18T05:02:15.727498+00:00",
@@ -10903,7 +10921,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-29T15:46:58.958886+00:00"
+      "retry_after": "2026-12-29T16:17:03.182684+00:00"
     },
     "dd1226ac069aa8d02f5eb30ad51a93e01a60a9889df0defb632bab651fb85b7e": {
       "created_at": "2026-12-09T06:08:15.582570+00:00",
@@ -11113,10 +11131,13 @@
       }
     },
     "e0949d7fa7241d5fde40b22a3220cabe39edac08c5608c30d6054e086b2d3b1b": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-29T16:02:08.987090+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-29T15:46:59.768262+00:00"
+      "result": {
+        "clean_title": "Stars vs Senators",
+        "description": "Coverage of Stars against Senators.",
+        "raw": "Stars @ Senators"
+      }
     },
     "e1128a9c2fb5cdd7f703fdc1058b6a4bea0439fcf763276a007aba259e82740d": {
       "created_at": "2026-12-21T14:02:17.851707+00:00",
@@ -12379,10 +12400,13 @@
       }
     },
     "f8586ebc9ef498a0ca57a3eed26effba0db63bdd22fa3f786bf5c498bece3468": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-29T16:02:08.987119+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-29T15:46:59.768262+00:00"
+      "result": {
+        "clean_title": "Wealdstone vs Eastleigh",
+        "description": "Coverage of Wealdstone against Eastleigh.",
+        "raw": "Wealdstone vs. Eastleigh"
+      }
     },
     "f8653c8ba1eb85cd8ed6b4c46b67d77c601bda6701de9a447568ba47093b5118": {
       "created_at": "2026-12-19T13:31:59.702831+00:00",
