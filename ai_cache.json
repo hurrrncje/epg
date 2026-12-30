@@ -415,10 +415,13 @@
       }
     },
     "08a74c421ba449bbb2e31573d455eb876f55786ba910740417ef8a49da68317d": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-30T09:52:34.507675+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-30T09:46:37.202576+00:00"
+      "result": {
+        "clean_title": "CARA vs AS Otohô",
+        "description": "Coverage of CARA against AS Otohô.",
+        "raw": "CARA vs. AS Otohô"
+      }
     },
     "08b150698fda0653c25a22eca804c311aa0ee20e0f81b907ce7f0ee32e0fe0f6": {
       "created_at": "2026-12-20T23:31:40.748984+00:00",
@@ -3238,10 +3241,13 @@
       }
     },
     "40c6d3e89334c71786cac408291ceb3924e0b29fa012373f5e449d384f11b7c8": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-30T09:52:34.507677+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-30T09:46:37.202576+00:00"
+      "result": {
+        "clean_title": "CFP Quarterfinal - Fiesta Bowl: Miami vs Utah",
+        "description": "Coverage of CFP Quarterfinal - Fiesta Bowl: Miami against Utah.",
+        "raw": "CFP Quarterfinal - Fiesta Bowl: Miami vs. Utah"
+      }
     },
     "40dc69439f2f8ad5bf2f9a2f0be10098f1e5571c6a12c8b55eb67a9ec57d4d72": {
       "created_at": "2026-12-06T09:28:16.278117+00:00",
@@ -3532,10 +3538,13 @@
       }
     },
     "45d0ec07700aca083dbbf616e418867c32ae8a626f2c248b8705722a23429789": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-30T09:52:34.507683+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-30T09:46:37.202576+00:00"
+      "result": {
+        "clean_title": "Duke vs Georgia Tech",
+        "description": "Coverage of Duke against Georgia Tech.",
+        "raw": "Duke @ Georgia Tech"
+      }
     },
     "4603fba485f3533ab8bb737c987a0d42270f79db9cea5ef0e7bf1fd275a3f026": {
       "created_at": "2026-12-19T14:31:43.053309+00:00",
@@ -7543,10 +7552,13 @@
       }
     },
     "98068a68a8714b811c390083b217f40ef41de3190f3e755a17e657bfec18c849": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-30T09:52:34.507679+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-30T09:46:37.202576+00:00"
+      "result": {
+        "clean_title": "California vs North Carolina",
+        "description": "Coverage of California against North Carolina.",
+        "raw": "California @ North Carolina"
+      }
     },
     "983b29d9860ed236b478fe1d62d3dc9d57dd10965056df47e3a7e52f071d6384": {
       "created_at": "2026-12-12T11:30:19.708794+00:00",
@@ -8017,10 +8029,13 @@
       }
     },
     "a064bdecdbd99568edbca83bf41c6648d0e8d0c1b901f2d94c428aacb88269ab": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-30T09:52:34.507681+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-30T09:46:37.202576+00:00"
+      "result": {
+        "clean_title": "Colorado State vs Wisconsin",
+        "description": "Coverage of Colorado State against Wisconsin.",
+        "raw": "Colorado State @ Wisconsin"
+      }
     },
     "a0746755361a67c1dcb40d4c364b1db0aeb7e1dacebc54727e8babd05217ef03": {
       "created_at": "2026-12-22T11:31:34.093343+00:00",
@@ -8734,10 +8749,13 @@
       }
     },
     "ae473339be5128eadde8be812fe9f731a16c0c41a88386d131ec0d069ea663fd": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-30T09:52:34.507672+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-30T09:46:37.202576+00:00"
+      "result": {
+        "clean_title": "Breogán vs Coruña",
+        "description": "Coverage of Breogán against Coruña.",
+        "raw": "Breogán vs. Coruña"
+      }
     },
     "ae5c2e95bae17828169a872753945fa1e85bc654fd0387d3b5088dd384d71f48": {
       "created_at": "2026-12-14T14:31:55.337075+00:00",
@@ -8992,10 +9010,13 @@
       }
     },
     "b2228db5ed5375c4c377ccfdaea25f05231e7d518805e1b6775258a3f0057ddd": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-30T09:52:34.507687+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-30T09:46:37.202576+00:00"
+      "result": {
+        "clean_title": "Gator Bowl: Louisville vs Auburn",
+        "description": "Coverage of Gator Bowl: Louisville against Auburn.",
+        "raw": "Gator Bowl: Louisville vs. Auburn"
+      }
     },
     "b2416b7eb2b5de766adab7f8892fbd02288625abca527d30b802b84c9db9f362": {
       "created_at": "2026-12-26T14:01:51.516007+00:00",
@@ -10096,10 +10117,13 @@
       }
     },
     "c921f394374c39a72a4b5ca6ba7553f427c6c44d723b3d85382007b1a6e986b5": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-30T09:52:34.507651+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-30T09:46:37.202576+00:00"
+      "result": {
+        "clean_title": "AS BNG vs Diables Noirs",
+        "description": "Coverage of AS BNG against Diables Noirs.",
+        "raw": "AS BNG vs. Diables Noirs"
+      }
     },
     "c95258af90fffec4e273079ecf000385ec03de4e81dedf979396abfa28ad6765": {
       "created_at": "2026-12-25T08:32:00.446499+00:00",
@@ -10147,10 +10171,13 @@
       }
     },
     "c9f4cb160a6ac024fc4e0659d94f407f2fd46ffeb6f8f942af343210431aba03": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-30T09:52:34.507685+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-30T09:46:37.202576+00:00"
+      "result": {
+        "clean_title": "Falcons FC vs Real de Banjul",
+        "description": "Coverage of Falcons FC against Real de Banjul.",
+        "raw": "Falcons FC vs. Real de Banjul"
+      }
     },
     "ca3eb25d06aec9430864ea9cd6ef7328c8a5269d8985951428332510067342b5": {
       "created_at": "2026-12-19T05:02:04.422007+00:00",
@@ -10396,10 +10423,13 @@
       }
     },
     "ce426885a1287f105827854229108b27df037315581d6cfb92f84ce04cad0fd0": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-30T09:52:34.507670+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-30T09:46:37.202576+00:00"
+      "result": {
+        "clean_title": "Bilbao vs Força Lleida",
+        "description": "Coverage of Bilbao against Força Lleida.",
+        "raw": "Bilbao vs. Força Lleida"
+      }
     },
     "ce5c6b2950e5d35cef3dd22dd40edb2806381f9c129ec3d15b7e48491fe7bbb4": {
       "created_at": "2026-12-23T14:31:43.590734+00:00",
