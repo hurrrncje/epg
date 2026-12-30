@@ -1165,7 +1165,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-30T05:16:48.131010+00:00"
+      "retry_after": "2026-12-30T05:46:36.964340+00:00"
     },
     "186d07100ee6d1a218a3a03a0e71d6e0dcbcbb36c33775578cfe06cd5fdaa52e": {
       "created_at": "2026-12-05T19:30:46.181371+00:00",
@@ -2206,7 +2206,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-30T05:17:07.079125+00:00"
+      "retry_after": "2026-12-30T05:46:37.407851+00:00"
     },
     "2c36c8cc3e6c003ff71b75690b77102c39d23412046ea3942deaee565eb49edf": {
       "created_at": "2026-12-27T05:01:53.640244+00:00",
@@ -4363,7 +4363,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-30T05:16:48.131010+00:00"
+      "retry_after": "2026-12-30T05:46:36.964340+00:00"
     },
     "56851143516fbfaf113cd05e5182d5d45c9a2fd73e779c0a9bf508c5ae787ddc": {
       "created_at": "2026-12-02T00:21:08.305715+00:00",
@@ -5170,7 +5170,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-30T05:16:48.131010+00:00"
+      "retry_after": "2026-12-30T05:46:36.964340+00:00"
     },
     "693081911c68e692434ae9dacbfd81157bd9223d07298e03e939151caa090f15": {
       "created_at": "2026-12-23T05:02:04.318657+00:00",
@@ -5320,7 +5320,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-30T05:17:07.079125+00:00"
+      "retry_after": "2026-12-30T05:46:37.407851+00:00"
     },
     "6d2a84917c1cb40d5fa18e1c78ad25995e678a2a516fe22cac6b0a83d4a39620": {
       "created_at": "2026-12-12T11:10:58.791957+00:00",
@@ -8269,7 +8269,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-30T05:16:48.131010+00:00"
+      "retry_after": "2026-12-30T05:46:36.964340+00:00"
     },
     "a8c74a3b9a2da88ea56c2eed5ecf49d05a792df2136b2deb6e19e0990218f654": {
       "created_at": "2026-12-06T09:28:16.278122+00:00",
@@ -8532,6 +8532,12 @@
         "raw": "NO @ TB, MIA @ GB, ATL @ WAS, RedZone"
       }
     },
+    "acba035d38e160f6667628912e7b04c175a497aba0604813b7fb51ebab70e8e2": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-30T05:46:36.964340+00:00"
+    },
     "acc965c15657bb45a1dc85eb48695ef9a3236c910c1daad3efc6a12bffd165b5": {
       "created_at": "2026-12-12T12:32:04.233806+00:00",
       "kind": "live-title",
@@ -8599,7 +8605,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-30T05:16:48.131010+00:00"
+      "retry_after": "2026-12-30T05:46:36.964340+00:00"
     },
     "aee991171a9d00aebe7474dbe7a636ba49e6cd6d39c022d3e64487e46b0a8b80": {
       "created_at": "2026-12-28T06:32:00.675956+00:00",
@@ -9154,13 +9160,13 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-30T05:16:48.131010+00:00"
+      "retry_after": "2026-12-30T05:46:36.964340+00:00"
     },
     "b9c0dbe4f10274cd4ab65a694d80728d15284af114480d41a96511c8187435c1": {
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-30T05:16:48.131010+00:00"
+      "retry_after": "2026-12-30T05:46:36.964340+00:00"
     },
     "ba7df8a0041c59b76d4aa8e2172a55699a8b6661edbd6080f172620bdb2288f5": {
       "created_at": "2026-12-18T23:02:43.131967+00:00",
@@ -9562,7 +9568,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-30T05:17:07.079125+00:00"
+      "retry_after": "2026-12-30T05:46:37.407851+00:00"
     },
     "c3e999c515fb7a8c710965c1f748e4cd393ed78cdfe10722849d37b55829727d": {
       "created_at": "2026-12-18T17:31:44.581597+00:00",
@@ -9964,7 +9970,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-30T05:16:48.131010+00:00"
+      "retry_after": "2026-12-30T05:46:36.964340+00:00"
     },
     "cafe7a89054466fee161b5cddc5c84d324e37b51359c2f8e36903d8649835f0c": {
       "created_at": "2026-12-24T14:31:52.235271+00:00",
@@ -10213,7 +10219,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-30T05:16:48.131010+00:00"
+      "retry_after": "2026-12-30T05:46:36.964340+00:00"
     },
     "cf682d02fcc635496d0c3fbe6350a43ca477f12a6f4ed141dbb6f529985acced": {
       "created_at": "2026-12-18T06:02:05.872417+00:00",
@@ -10925,12 +10931,6 @@
         "description": "Coverage of Mammoth against Kings.",
         "raw": "Mammoth @ Kings"
       }
-    },
-    "dec35ff0ebbe9735a01213d90e0757ad64f75a5633110ab5657704279e5a695a": {
-      "failed": true,
-      "failure_policy": 2,
-      "kind": "live-title",
-      "retry_after": "2026-12-30T05:16:48.131010+00:00"
     },
     "df221236055369170724fa577a45eaa57905651d687946dd2917e038302d6a31": {
       "created_at": "2026-12-14T15:02:46.049106+00:00",
@@ -12484,7 +12484,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-30T05:17:07.079125+00:00"
+      "retry_after": "2026-12-30T05:46:37.407851+00:00"
     },
     "fb99a81e5c2bcbd8ed68f6708d264bda0cbdf595ca8851241bd082b5daf92ed2": {
       "created_at": "2026-12-22T05:31:42.331342+00:00",
