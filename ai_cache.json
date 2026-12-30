@@ -6345,6 +6345,15 @@
         "raw": "BKFC Fight Night Hershey: Weigh-In"
       }
     },
+    "82860bd843370e9d76f5a0f5f6813166fabaaa18012ece2498fed167d645c5a5": {
+      "created_at": "2026-12-30T18:01:28.213332+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Six Kings Slam",
+        "description": "Coverage of Six Kings Slam.",
+        "raw": "Six Kings Slam"
+      }
+    },
     "82ae14aa527dd3b116feb6bf5f2be8eab6a77ff355db572a5f6f42eed7425c20": {
       "created_at": "2026-12-23T05:02:04.318660+00:00",
       "kind": "live-title",
@@ -12889,6 +12898,8 @@
       }
     }
   },
-  "provider_cooldowns": {},
+  "provider_cooldowns": {
+    "gemini": "2026-12-31T00:01:26.819447+00:00"
+  },
   "version": 1
 }
