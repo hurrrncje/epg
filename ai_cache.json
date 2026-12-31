@@ -4294,10 +4294,13 @@
       }
     },
     "5489fa9609a9e08b0babac15a1f8d3e2f4135764f108d328684aa5924b446012": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-31T13:02:19.772723+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-31T12:46:40.730911+00:00"
+      "result": {
+        "clean_title": "Rangers @ Stars",
+        "description": "Coverage of Rangers against Stars.",
+        "raw": "Rangers @ Stars"
+      }
     },
     "5498b3de9e2161af2e0b5595d0fcf3fbae0d85e23166ae65e09ac0fd599bc007": {
       "created_at": "2026-12-04T11:16:02.198145+00:00",
@@ -4741,10 +4744,13 @@
       }
     },
     "5d90036546c700a4726baab6996149a4254ee12b3bf436db8e0512d64ac50bcb": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-31T13:02:19.772739+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-31T12:46:40.730911+00:00"
+      "result": {
+        "clean_title": "Sheffield Sharks vs. Manchester Basketball",
+        "description": "Basketball coverage of Sheffield Sharks against Manchester Basketball.",
+        "raw": "Sheffield Sharks vs. Manchester Basketball"
+      }
     },
     "5e007789e99f8114197e271d1bdd555ac794cb98576e0a0fa45cddb998592b85": {
       "created_at": "2026-12-13T11:31:59.864272+00:00",
@@ -4792,10 +4798,13 @@
       }
     },
     "5faf51af90f1c97fe169f443aee1b2795c61026c41bb976254bf40296c7fde90": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-31T13:02:19.772720+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-31T12:46:40.730911+00:00"
+      "result": {
+        "clean_title": "Penguins @ Senators",
+        "description": "Coverage of Penguins against Senators.",
+        "raw": "Penguins @ Senators"
+      }
     },
     "6029421182b09f592d9125d826b176bcb729d951f05eca6a8224d594ed5ee309": {
       "created_at": "2026-12-13T12:31:45.691773+00:00",
@@ -6832,10 +6841,13 @@
       }
     },
     "89bf7189f1991f0fac9e92cfd4074bff3742da4dbeed0c2936a26d7b5b0a439d": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-31T13:02:19.772726+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-31T12:46:40.730911+00:00"
+      "result": {
+        "clean_title": "Ravens @ Bengals",
+        "description": "Coverage of Ravens against Bengals.",
+        "raw": "Ravens @ Bengals"
+      }
     },
     "89e5cd61245e85f8d35bf38860b5fea20f6a832d4787b88aaea1b445535b735d": {
       "created_at": "2026-12-20T13:32:21.384543+00:00",
@@ -7855,10 +7867,13 @@
       }
     },
     "9dea8e5003ab3a56dcd435cf2cf9d59457e5b477c0efc9b577d9f2e3dda255ab": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-31T13:02:19.772728+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-31T12:46:40.730911+00:00"
+      "result": {
+        "clean_title": "Ravens @ Bengals",
+        "description": "Coverage of Ravens against Bengals.",
+        "raw": "Ravens @ Bengals (Prime Vision with Next Gen Stats)"
+      }
     },
     "9dfd72e3269aa31397115a869bf9b345ed470b3de89d294c10ad0d51a319e9cf": {
       "created_at": "2026-12-13T10:32:18.642242+00:00",
@@ -9220,10 +9235,13 @@
       }
     },
     "b63f8ef3b0ba47e93a2ce676f24458f1e8468b76d99fc3354668b21ab92da557": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-31T13:02:19.772737+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-31T12:46:40.730911+00:00"
+      "result": {
+        "clean_title": "Shashemene Ketema vs. Dire Dawa Ketema",
+        "description": "Coverage of Shashemene Ketema against Dire Dawa Ketema.",
+        "raw": "Shashemene Ketema vs. Dire Dawa Ketema"
+      }
     },
     "b690ef3f8fcf1f064819cf9dd11f1e8dc829a9ec87e16c5a006043f5bce27e52": {
       "created_at": "2026-12-26T09:02:46.506276+00:00",
@@ -9577,10 +9595,13 @@
       }
     },
     "bede25bb1d47ff2e7d6cfff216e8be983a01beb940df3939ef9a1a4f91cb2814": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-31T13:02:19.772733+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-31T12:46:40.730911+00:00"
+      "result": {
+        "clean_title": "Ravens @ Bengals",
+        "description": "Coverage of Ravens against Bengals.",
+        "raw": "Ravens @ Bengals (U.S., French, German or Portuguese Game Commentary)"
+      }
     },
     "bee5c10095ee5a5dd7d08385d7f686943ac3a1f392fee3ef5e006daf2a97b514": {
       "created_at": "2026-12-04T11:16:02.198151+00:00",
@@ -9988,10 +10009,13 @@
       }
     },
     "c68b952f36cbdfe835a66129b0029d81fe3d8e619cba4be5e25712ca98aa24dd": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-31T13:02:19.772735+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-31T12:46:40.730911+00:00"
+      "result": {
+        "clean_title": "ReliaQuest Bowl: Florida vs. Nebraska",
+        "description": "Coverage of ReliaQuest Bowl: Florida against Nebraska.",
+        "raw": "ReliaQuest Bowl: Florida vs. Nebraska"
+      }
     },
     "c6978884922fb1c343e7b76f18305a9c21fdeaa9e7b701b02aa083f4fbc6e034": {
       "created_at": "2026-12-16T10:02:12.398552+00:00",
@@ -10381,10 +10405,13 @@
       }
     },
     "cc51b263b90683cf528b894eaf2eabf06d98c071fc300837ac0228835466c8dd": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-31T13:02:19.772731+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-31T12:46:40.730911+00:00"
+      "result": {
+        "clean_title": "Ravens @ Bengals",
+        "description": "Coverage of Ravens against Bengals.",
+        "raw": "Ravens @ Bengals (Spanish Broadcast)"
+      }
     },
     "cc95065ab1232eacd6fdda14898296273886d006ecd0dd87b600c475a96d3452": {
       "created_at": "2026-12-26T09:02:11.136736+00:00",
@@ -11638,10 +11665,13 @@
       }
     },
     "e60d25166644ee252d96e0e02fce4a3568f5e3c22826939c98965a99d6b46ac5": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-31T13:02:19.772703+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-31T12:46:40.730911+00:00"
+      "result": {
+        "clean_title": "Nouakchott Academie vs. AS Douanes",
+        "description": "Coverage of Nouakchott Academie against AS Douanes.",
+        "raw": "Nouakchott Academie vs. AS Douanes"
+      }
     },
     "e66ae44039fbb9bf5b810f4f604b9600c35f20d66645f4ba204654f8984c9f8f": {
       "created_at": "2026-12-25T05:02:15.124678+00:00",
