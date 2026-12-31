@@ -2503,10 +2503,13 @@
       }
     },
     "32939adfecb8fb84a9b5035ddc41ed41574c6c6cdfb2f85b461b712a0184824c": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-31T12:01:45.270848+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-31T11:46:38.957832+00:00"
+      "result": {
+        "clean_title": "Capitals vs Blue Jackets",
+        "description": "Coverage of Capitals against Blue Jackets.",
+        "raw": "Capitals @ Blue Jackets"
+      }
     },
     "3294ae0f2f31d74ceb9920097cf2c7dfdf0ce0caed76fd9fd71157cf5926d2a4": {
       "created_at": "2026-12-16T08:01:55.897775+00:00",
@@ -2815,10 +2818,13 @@
       }
     },
     "39a64b020c1eabf97402568439ddcbff5fe50c4f73b40e0f72f4e0d342f3bb38": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-31T12:01:45.270842+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-31T11:46:38.957832+00:00"
+      "result": {
+        "clean_title": "Blues vs Golden Knights",
+        "description": "Coverage of Blues against Golden Knights.",
+        "raw": "Blues @ Golden Knights"
+      }
     },
     "39be274aa55174f12ea2b48851a620083274f5fadd040de523153a8a1056aac9": {
       "created_at": "2026-12-08T16:27:29.476430+00:00",
@@ -2983,10 +2989,13 @@
       }
     },
     "3d2755fbc640ddaf97ce31fd457f9b5c23a7a04a75e919447c34989fc43a168a": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-31T12:01:45.270839+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-31T11:46:38.957832+00:00"
+      "result": {
+        "clean_title": "Bishoftu Ketema vs Yirga Chefe Buna",
+        "description": "Coverage of Bishoftu Ketema against Yirga Chefe Buna.",
+        "raw": "Bishoftu Ketema vs. Yirga Chefe Buna"
+      }
     },
     "3d38cd0bd1e74915ff737f9d3cf825fe635db59095fca3f0ac4b15e20e556ce2": {
       "created_at": "2026-12-27T09:32:04.746767+00:00",
@@ -4177,10 +4186,13 @@
       }
     },
     "53115197fb619b691f91bdc3257f70fa9dce0d1057bf58101f8d1799913c956e": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-31T12:01:45.270855+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-31T11:46:38.957832+00:00"
+      "result": {
+        "clean_title": "Lideta Kefle Ketema vs Addis Ketema Kefle Ketema",
+        "description": "Coverage of Lideta Kefle Ketema against Addis Ketema Kefle Ketema.",
+        "raw": "Lideta Kefle Ketema vs. Addis Ketema Kefle Ketema"
+      }
     },
     "53291eb515d3d48fad1ddb1e639a8aef878d1544ecbdb89ec00cd172efd50a89": {
       "created_at": "2026-12-26T14:01:51.516009+00:00",
@@ -4285,7 +4297,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-31T11:46:39.588928+00:00"
+      "retry_after": "2026-12-31T12:16:46.121428+00:00"
     },
     "5498b3de9e2161af2e0b5595d0fcf3fbae0d85e23166ae65e09ac0fd599bc007": {
       "created_at": "2026-12-04T11:16:02.198145+00:00",
@@ -4732,7 +4744,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-31T11:46:39.588928+00:00"
+      "retry_after": "2026-12-31T12:16:46.121428+00:00"
     },
     "5e007789e99f8114197e271d1bdd555ac794cb98576e0a0fa45cddb998592b85": {
       "created_at": "2026-12-13T11:31:59.864272+00:00",
@@ -4783,7 +4795,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-31T11:46:39.588928+00:00"
+      "retry_after": "2026-12-31T12:16:46.121428+00:00"
     },
     "6029421182b09f592d9125d826b176bcb729d951f05eca6a8224d594ed5ee309": {
       "created_at": "2026-12-13T12:31:45.691773+00:00",
@@ -5749,10 +5761,13 @@
       }
     },
     "7319599e8f725fd0333a573a4a9f3311c8c77c6027a74575039808ea41928281": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-31T12:01:45.270852+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-31T11:46:38.957832+00:00"
+      "result": {
+        "clean_title": "Jets vs Flames",
+        "description": "Coverage of Jets against Flames.",
+        "raw": "Jets @ Flames"
+      }
     },
     "73857b5941dfa4f1af9258429b2c00fe97746bd3f8c1662d513990a7cd16cb38": {
       "created_at": "2026-12-08T16:27:29.476453+00:00",
@@ -6466,10 +6481,13 @@
       }
     },
     "82d7c7ef6f8ba710223f07f899d81cc29c3aa458791c2fc9d31614b8f65cd3f6": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-31T12:01:45.270823+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-31T11:46:38.957832+00:00"
+      "result": {
+        "clean_title": "ASC Gendrim vs ASC SNIM Nouadhibou",
+        "description": "Coverage of ASC Gendrim against ASC SNIM Nouadhibou.",
+        "raw": "ASC Gendrim vs. ASC SNIM Nouadhibou"
+      }
     },
     "82df2d9347e3bb95c09b924a5bb9a1563a2d114a55b9612229f42b46dfc40e11": {
       "created_at": "2026-12-14T15:02:46.049097+00:00",
@@ -6817,7 +6835,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-31T11:46:39.588928+00:00"
+      "retry_after": "2026-12-31T12:16:46.121428+00:00"
     },
     "89e5cd61245e85f8d35bf38860b5fea20f6a832d4787b88aaea1b445535b735d": {
       "created_at": "2026-12-20T13:32:21.384543+00:00",
@@ -7840,7 +7858,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-31T11:46:39.588928+00:00"
+      "retry_after": "2026-12-31T12:16:46.121428+00:00"
     },
     "9dfd72e3269aa31397115a869bf9b345ed470b3de89d294c10ad0d51a319e9cf": {
       "created_at": "2026-12-13T10:32:18.642242+00:00",
@@ -9031,10 +9049,13 @@
       }
     },
     "b25662e54505b68c11c87fbd799d48fb501274f105b8b60dff58768f9c7ce2a5": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-31T12:01:45.270846+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-31T11:46:38.957832+00:00"
+      "result": {
+        "clean_title": "Canadiens vs Lightning",
+        "description": "Coverage of Canadiens against Lightning.",
+        "raw": "Canadiens @ Lightning"
+      }
     },
     "b2b43329358744a3aca3bde802cdf1c6d19f03eb7b39f5f796e2918c0a02d858": {
       "created_at": "2026-12-23T15:01:51.311447+00:00",
@@ -9202,7 +9223,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-31T11:46:39.588928+00:00"
+      "retry_after": "2026-12-31T12:16:46.121428+00:00"
     },
     "b690ef3f8fcf1f064819cf9dd11f1e8dc829a9ec87e16c5a006043f5bce27e52": {
       "created_at": "2026-12-26T09:02:46.506276+00:00",
@@ -9559,7 +9580,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-31T11:46:39.588928+00:00"
+      "retry_after": "2026-12-31T12:16:46.121428+00:00"
     },
     "bee5c10095ee5a5dd7d08385d7f686943ac3a1f392fee3ef5e006daf2a97b514": {
       "created_at": "2026-12-04T11:16:02.198151+00:00",
@@ -9589,10 +9610,13 @@
       }
     },
     "bf95f6490651b1b03a20ab55464c2f46316569288b3735a18e86e359bb912a72": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-31T12:01:45.270850+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-31T11:46:38.957832+00:00"
+      "result": {
+        "clean_title": "Hurricanes vs Red Wings",
+        "description": "Coverage of Hurricanes against Red Wings.",
+        "raw": "Hurricanes @ Red Wings"
+      }
     },
     "bfbb7fa31a572f37f8eb744b45dedfe956826277d458b20eba36d5eb44fa2f71": {
       "created_at": "2026-12-29T09:01:55.176109+00:00",
@@ -9946,10 +9970,13 @@
       }
     },
     "c623399eb074a10cf66d166c7d4c6bd614c8acde7368bb05c8fe87eb345244e3": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-31T12:01:45.270844+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-31T11:46:38.957832+00:00"
+      "result": {
+        "clean_title": "Burayu Kefle Ketema vs Melka Nono SC",
+        "description": "Coverage of Burayu Kefle Ketema against Melka Nono SC.",
+        "raw": "Burayu Kefle Ketema vs. Melka Nono SC"
+      }
     },
     "c689c9cd1d851556845a94b529216d15ee2e5c05357fd1c09ba4c04b6a12183c": {
       "created_at": "2026-12-12T11:10:58.791984+00:00",
@@ -9964,7 +9991,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-31T11:46:39.588928+00:00"
+      "retry_after": "2026-12-31T12:16:46.121428+00:00"
     },
     "c6978884922fb1c343e7b76f18305a9c21fdeaa9e7b701b02aa083f4fbc6e034": {
       "created_at": "2026-12-16T10:02:12.398552+00:00",
@@ -10111,10 +10138,13 @@
       }
     },
     "c8d78e44a9ca96fae482e964a58fc049bffa878aaa0298f5d442955f367b28a3": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-31T12:01:45.270853+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-31T11:46:38.957832+00:00"
+      "result": {
+        "clean_title": "USC vs Ole Miss",
+        "description": "Coverage of USC against Ole Miss.",
+        "raw": "Las Vegas Bowl: USC vs. Ole Miss"
+      }
     },
     "c8d9dd2cc970b66d2c4ea3a56c8069ac53f7ccc97d655e25196c4d1e9c40bd7d": {
       "created_at": "2026-12-13T11:01:57.086065+00:00",
@@ -10354,7 +10384,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-31T11:46:39.588928+00:00"
+      "retry_after": "2026-12-31T12:16:46.121428+00:00"
     },
     "cc95065ab1232eacd6fdda14898296273886d006ecd0dd87b600c475a96d3452": {
       "created_at": "2026-12-26T09:02:11.136736+00:00",
@@ -11611,7 +11641,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2026-12-31T11:46:39.588928+00:00"
+      "retry_after": "2026-12-31T12:16:46.121428+00:00"
     },
     "e66ae44039fbb9bf5b810f4f604b9600c35f20d66645f4ba204654f8984c9f8f": {
       "created_at": "2026-12-25T05:02:15.124678+00:00",
