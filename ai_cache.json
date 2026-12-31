@@ -180,6 +180,15 @@
         "raw": "Bench Maji vs. Lideta"
       }
     },
+    "03c54cd3e04bb104bca8f3adcff6e7892a18cd6bd344b4d6184f2780226cc3b2": {
+      "created_at": "2026-12-31T05:02:04.973076+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Oilers @ Bruins",
+        "description": "Coverage of Oilers against Bruins.",
+        "raw": "Oilers @ Bruins"
+      }
+    },
     "0407f282baddf1704074467ed0820f72a47bec8a069dfaf257c90e4baa5ca21c": {
       "created_at": "2026-12-19T17:02:20.736209+00:00",
       "kind": "live-title",
@@ -547,6 +556,15 @@
         "clean_title": "AEW Worlds End",
         "description": "Coverage of AEW Worlds End.",
         "raw": "AEW Worlds End"
+      }
+    },
+    "0b2fbd1d6fea10e123f8e3338f9da8c379ff7438b914263b61ba6643152742ec": {
+      "created_at": "2026-12-31T05:02:04.973064+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Colorado State @ Wisconsin",
+        "description": "Coverage of Colorado State against Wisconsin.",
+        "raw": "Colorado State @ Wisconsin"
       }
     },
     "0b3d5b75964534224651d3e5f3370933e495445ea833dace1727baf35b3c8572": {
@@ -1179,6 +1197,12 @@
         "raw": "Blues @ Avalanche"
       }
     },
+    "1837f3d89bfb6995b977b5b6d1f9bd0ad2a5aebf19f55d5fdd947fbaadef7a3b": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-31T05:17:11.328862+00:00"
+    },
     "186d07100ee6d1a218a3a03a0e71d6e0dcbcbb36c33775578cfe06cd5fdaa52e": {
       "created_at": "2026-12-05T19:30:46.181371+00:00",
       "kind": "live-title",
@@ -1366,6 +1390,15 @@
         "clean_title": "Predators vs Lightning",
         "description": "Coverage of Predators against Lightning.",
         "raw": "Predators @ Lightning"
+      }
+    },
+    "1b8a3c621f19f405b3f2461c28c3c06a4708a112d1ede9843fa0886aa0e668d1": {
+      "created_at": "2026-12-31T05:02:04.973072+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Kraken @ Canucks",
+        "description": "Coverage of Kraken against Canucks.",
+        "raw": "Kraken @ Canucks"
       }
     },
     "1ba9e2bc59ab1b9e9d9ee39bf51616456b8b16f9786446c1bec448279552aad1": {
@@ -2167,6 +2200,15 @@
         "clean_title": "Venezia vs Monza",
         "description": "Coverage of Venezia against Monza.",
         "raw": "Venezia vs. Monza"
+      }
+    },
+    "2bacf34e24a8842aa544baadff0af546aa945b9e1bc952b9c9196da3f7ec7c45": {
+      "created_at": "2026-12-31T05:02:04.973081+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Sabres @ Panthers",
+        "description": "Coverage of Sabres against Panthers.",
+        "raw": "Sabres @ Panthers"
       }
     },
     "2c0ef353f4aecec8154a9ee731a6a2b62f847807abcbd64f1e75236368624ac2": {
@@ -2996,6 +3038,12 @@
         "description": "Coverage of Al Arabi against Forte Virtus.",
         "raw": "Al Arabi vs. Forte Virtus"
       }
+    },
+    "3e758d9ab2aa7749f6cbc25d4f941fa4af39e11958a71e352c068e7c2fe6ca9a": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2026-12-31T05:17:11.328862+00:00"
     },
     "3eaba286259156e1c62e8ed68665c4e2f5140c24c03b2d1d1b70f2cc6956143d": {
       "created_at": "2026-12-17T05:02:39.554259+00:00",
@@ -4779,6 +4827,15 @@
         "raw": "Bruins @ Islanders"
       }
     },
+    "61f839b309e1c3a2762393722f9f666b5608166013551d5e0c11f0203b5d4b08": {
+      "created_at": "2026-12-31T05:02:04.973067+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Duke @ Georgia Tech",
+        "description": "Coverage of Duke against Georgia Tech.",
+        "raw": "Duke @ Georgia Tech"
+      }
+    },
     "62317829a69b11d247bf96d04311cf76f19d7993ab2b02c9a2274cfb59820708": {
       "created_at": "2026-12-12T12:02:25.980812+00:00",
       "kind": "live-title",
@@ -6300,6 +6357,15 @@
         "raw": "Chorale Roanne vs. Élan Chalon"
       }
     },
+    "80ce5f217f9fa6cf1e4afdc233fc740adb18c8f20c72a02d3c1d6a7673fad356": {
+      "created_at": "2026-12-31T05:02:04.973079+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival",
+        "description": "Coverage of SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival.",
+        "raw": "SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival"
+      }
+    },
     "8150bf9f61e58fee0ccb3c191eccccd469bd2ededad4e9bc621575023279e43d": {
       "created_at": "2026-12-21T14:02:26.354478+00:00",
       "kind": "live-title",
@@ -7245,6 +7311,15 @@
         "raw": "Lions @ Vikings"
       }
     },
+    "951f7712afc0c7384c6e308f36deaad3eae0a2a3b10915dc1c5e2dfaa9927ca5": {
+      "created_at": "2026-12-31T05:02:04.973043+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "AEW Saturday Tailgate Brawl",
+        "description": "Coverage of AEW Saturday Tailgate Brawl.",
+        "raw": "AEW Saturday Tailgate Brawl"
+      }
+    },
     "952e32525f50274bc9da32466be2a67041e8b32021b598a4170fb9db814d63fa": {
       "created_at": "2026-12-18T17:31:44.581606+00:00",
       "kind": "live-title",
@@ -7774,6 +7849,15 @@
         "clean_title": "Road to Sharjah GP of Sharjah: Sprint Races",
         "description": "Coverage of Road to Sharjah GP of Sharjah: Sprint Races.",
         "raw": "Road to Sharjah GP of Sharjah: Sprint Races"
+      }
+    },
+    "9e5d0af704e17aa9fdcfb724873231672587e05f37d615f4a6c3c0ce31cf526b": {
+      "created_at": "2026-12-31T05:02:04.973061+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "CFP Quarterfinal – Fiesta Bowl: Miami vs. Utah",
+        "description": "Coverage of CFP Quarterfinal – Fiesta Bowl: Miami against Utah.",
+        "raw": "CFP Quarterfinal - Fiesta Bowl: Miami vs. Utah"
       }
     },
     "9e884bff2aa99cf8af568267d025ef2c00406c50545b728352b5401b6caad5c4": {
@@ -9234,6 +9318,15 @@
         "raw": "Flyers @ Kraken"
       }
     },
+    "b9e7bfa69e4b7b5f38702c2af06aa3b612492d0ed708eb9851a5e1ff653ae511": {
+      "created_at": "2026-12-31T05:02:04.973069+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "GCW Til Infinity 2026",
+        "description": "Coverage of GCW Til Infinity 2026.",
+        "raw": "GCW Til Infinity 2026"
+      }
+    },
     "ba7df8a0041c59b76d4aa8e2172a55699a8b6661edbd6080f172620bdb2288f5": {
       "created_at": "2026-12-18T23:02:43.131967+00:00",
       "kind": "live-title",
@@ -10393,6 +10486,15 @@
         "clean_title": "AEW Saturday Tailgate Brawl",
         "description": "Coverage of AEW Saturday Tailgate Brawl.",
         "raw": "AEW Saturday Tailgate Brawl"
+      }
+    },
+    "d0d54af2614fca7ec2b1a867ebecb2c668a3cff6da549ece0f85d5e6614d5b72": {
+      "created_at": "2026-12-31T05:02:04.973074+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Maple Leafs @ Kings",
+        "description": "Coverage of Maple Leafs against Kings.",
+        "raw": "Maple Leafs @ Kings"
       }
     },
     "d0f446c413c47515f233ac2c3e97d4db8a834a5f8e95f216fc4db37f27cee8c2": {
