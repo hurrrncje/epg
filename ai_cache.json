@@ -1198,10 +1198,13 @@
       }
     },
     "1837f3d89bfb6995b977b5b6d1f9bd0ad2a5aebf19f55d5fdd947fbaadef7a3b": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-31T05:31:43.137541+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-31T05:17:11.328862+00:00"
+      "result": {
+        "clean_title": "UFC Fight Night - Special Feed",
+        "description": "Coverage of UFC Fight Night - Special Feed.",
+        "raw": "UFC Fight Nigh - Special Feed"
+      }
     },
     "186d07100ee6d1a218a3a03a0e71d6e0dcbcbb36c33775578cfe06cd5fdaa52e": {
       "created_at": "2026-12-05T19:30:46.181371+00:00",
@@ -1698,15 +1701,6 @@
         "raw": "Seychelles U14 vs. Madagascar U14"
       }
     },
-    "21a6bd7e52781467b23c7929b7bfbb046546df855baa42bd66cf848b33eaee2a": {
-      "created_at": "2026-12-01T05:03:42.459405+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Colombia vs. United States",
-        "description": "Coverage of Colombia against United States.",
-        "raw": "Colombia vs. United States"
-      }
-    },
     "21c4c0234dd98fab37caaa6ac31ed74c151cacec9410cc6f1860d1e006559a22": {
       "created_at": "2026-12-13T10:32:06.768699+00:00",
       "kind": "live-title",
@@ -1741,15 +1735,6 @@
         "clean_title": "Greenbay Hoppers FC vs Potters Tigers FC",
         "description": "Coverage of Greenbay Hoppers FC against Potters Tigers FC.",
         "raw": "Greenbay Hoppers FC vs. Potters Tigers FC"
-      }
-    },
-    "2202125cac737d08e77939fee4de99ebe45d3e6aaaa3b5f7a3692c4783c43352": {
-      "created_at": "2026-12-01T05:03:42.459385+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "AEW Saturday Tailgate Brawl",
-        "description": "Coverage of AEW Saturday Tailgate Brawl.",
-        "raw": "AEW Saturday Tailgate Brawl"
       }
     },
     "22630a1c8d77210228810e0d0489f5986b3bccbb00cf9e36509d2d36b5dca5c6": {
@@ -2859,15 +2844,6 @@
         "raw": "Inka MMA 64"
       }
     },
-    "3a5c303f1d5574a67218789497f72b9a55c8d6654af063678baee100b32fb493": {
-      "created_at": "2026-12-01T05:03:42.459414+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Panthers vs Buccaneers (Spanish Broadcast)",
-        "description": "Coverage of Panthers against Buccaneers (Spanish Broadcast).",
-        "raw": "Panthers @ Buccaneers (Spanish Broadcast)"
-      }
-    },
     "3ac3208a5458574105b2a095487305958ab5149385919956cc0e6b5466d4bab5": {
       "created_at": "2026-12-15T14:02:42.178787+00:00",
       "kind": "live-title",
@@ -3040,10 +3016,13 @@
       }
     },
     "3e758d9ab2aa7749f6cbc25d4f941fa4af39e11958a71e352c068e7c2fe6ca9a": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2026-12-31T05:31:43.137560+00:00",
       "kind": "live-title",
-      "retry_after": "2026-12-31T05:17:11.328862+00:00"
+      "result": {
+        "clean_title": "Xavier vs Georgetown",
+        "description": "Coverage of Xavier against Georgetown.",
+        "raw": "Xavier @ Georgetown"
+      }
     },
     "3eaba286259156e1c62e8ed68665c4e2f5140c24c03b2d1d1b70f2cc6956143d": {
       "created_at": "2026-12-17T05:02:39.554259+00:00",
@@ -3448,15 +3427,6 @@
         "clean_title": "AS Vegas vs Étoile du Congo",
         "description": "Coverage of AS Vegas against Étoile du Congo.",
         "raw": "AS Vegas vs. Étoile du Congo"
-      }
-    },
-    "456eb7f6e3f7873bb9422e56750723b198ab55972da494fb36be6f1f1cd627ec": {
-      "created_at": "2026-12-01T05:03:42.459415+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "River Plate vs La Fama",
-        "description": "Coverage of River Plate against La Fama.",
-        "raw": "River Plate Aruba vs. La Fama"
       }
     },
     "4573dad621716733a06bd93ff5eda5a9e97d09e96cbec889425e7ba57d39f47b": {
@@ -4429,15 +4399,6 @@
         "clean_title": "Princeton Revolution vs. Bay Area Blasters",
         "description": "Coverage of Princeton Revolution against Bay Area Blasters.",
         "raw": "MLTT - Week 7: Princeton Revolution vs. Bay Area Blasters"
-      }
-    },
-    "57686ab10e6a9a6c86d8bda18012f239f684da9d274d96b138bca314e02f48d2": {
-      "created_at": "2026-12-01T05:03:42.459407+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Panthers vs Buccaneers",
-        "description": "Coverage of Panthers against Buccaneers.",
-        "raw": "Field Pass with The Pat McAfee Show: Panthers @ Buccaneers"
       }
     },
     "57760727ee042230fcbd5717bef9f4c65ce8ade14da0f70a3397bec860cf3fa9": {
@@ -8778,15 +8739,6 @@
         "raw": "Weston-super-Mare vs. Truro"
       }
     },
-    "af4c26e54172d42ddd580cc0e5ad4112762360fabfef34c24b0230ca7fd56e68": {
-      "created_at": "2026-12-01T05:03:42.459400+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Blackhawks vs Jets",
-        "description": "Coverage of Blackhawks against Jets.",
-        "raw": "Blackhawks @ Jets"
-      }
-    },
     "af5f115a37d96a82ee97dbfc916a2c360f6f1565b2aee48fcab3c690b9ef8089": {
       "created_at": "2026-12-23T15:01:46.588907+00:00",
       "kind": "live-title",
@@ -10020,15 +9972,6 @@
         "raw": "Debre Birhan vs. Batu"
       }
     },
-    "c8335087f0903b2c52a83e6e1397b7cdbca48c11bb1850d92148c82d154823f8": {
-      "created_at": "2026-12-01T05:03:42.459410+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Hurricanes vs Rangers",
-        "description": "Coverage of Hurricanes against Rangers.",
-        "raw": "Hurricanes @ Rangers"
-      }
-    },
     "c85ed78c9b3e975495af417b77c2f99494ac76dd5546403f6ae17d4dff267e09": {
       "created_at": "2026-12-16T12:02:17.221411+00:00",
       "kind": "live-title",
@@ -11046,15 +10989,6 @@
         "raw": "Eibach Gateway Dirt Nationals"
       }
     },
-    "dc7dd7ef9cb2963e984cfa6ab7d375398c599067cbc3c6a054630c4118e67f8f": {
-      "created_at": "2026-12-01T05:03:42.459412+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Panthers vs Buccaneers",
-        "description": "Coverage of Panthers against Buccaneers.",
-        "raw": "Panthers @ Buccaneers"
-      }
-    },
     "dd0f1d480f6d641d3230aba9099828f2dd9d3402ff6e9650a13f238e1c57c452": {
       "created_at": "2026-12-29T19:31:48.536761+00:00",
       "kind": "live-title",
@@ -11820,15 +11754,6 @@
         "raw": "Mauritius U16 vs. Madagascar U16"
       }
     },
-    "eb61d820cbae3601805eff210be48c47e4a7eb4d86e883406122a3a7ed8197ba": {
-      "created_at": "2026-12-01T05:03:42.459403+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Canadiens vs Mammoth",
-        "description": "Coverage of Canadiens against Mammoth.",
-        "raw": "Canadiens @ Mammoth"
-      }
-    },
     "ebc1e55c07910865ac506855feac8786b41c9d990f95b7776ed8a099e2185693": {
       "created_at": "2026-12-22T11:31:43.174310+00:00",
       "kind": "live-title",
@@ -11881,15 +11806,6 @@
         "clean_title": "Al Shabab vs Majees",
         "description": "Coverage of Al Shabab against Majees.",
         "raw": "Al Shabab vs. Majees"
-      }
-    },
-    "ec700b94934bc44a2e79d13bf3c36f5d4e28a946e9d6221b3c0a9aede9e910e0": {
-      "created_at": "2026-12-01T05:03:42.459409+00:00",
-      "kind": "live-title",
-      "result": {
-        "clean_title": "Flyers vs Maple Leafs",
-        "description": "Coverage of Flyers against Maple Leafs.",
-        "raw": "Flyers @ Maple Leafs"
       }
     },
     "ec72892d9e788486b71147c9af9b8a3b40a2946607604f5c66960656bc91bff3": {
