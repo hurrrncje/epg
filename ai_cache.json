@@ -5410,10 +5410,13 @@
       }
     },
     "6af0eeb8a405339aead2cdc41c860645de52df261b14d8acde25e0942fc6783f": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2027-01-01T18:32:53.677738+00:00",
       "kind": "live-title",
-      "retry_after": "2027-01-01T18:32:01.472391+00:00"
+      "result": {
+        "clean_title": "Yeka Sub City FC vs Arba Minch",
+        "description": "Coverage of Yeka Sub City FC against Arba Minch.",
+        "raw": "Yeka vs. Arba Minch"
+      }
     },
     "6b866f768f6129a698f496a49c496890bf95b125839a9f7b309240bed9d5fb9b": {
       "created_at": "2026-12-13T12:31:45.691766+00:00",
