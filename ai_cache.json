@@ -11593,10 +11593,13 @@
       }
     },
     "e668bfc306f3f36af13954229777e98d2c20c6c7431b5961389a42dc1d32d47e": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2027-01-01T02:01:45.333481+00:00",
       "kind": "live-title",
-      "retry_after": "2027-01-01T01:46:31.064511+00:00"
+      "result": {
+        "clean_title": "Kill Tony - New Years Eve 2026",
+        "description": "Coverage of Kill Tony - New Years Eve 2026.",
+        "raw": "Kill Tony New Years Eve 2026"
+      }
     },
     "e66ae44039fbb9bf5b810f4f604b9600c35f20d66645f4ba204654f8984c9f8f": {
       "created_at": "2026-12-25T05:02:15.124678+00:00",
