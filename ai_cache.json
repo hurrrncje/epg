@@ -373,7 +373,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:53.516674+00:00"
+      "retry_after": "2027-01-02T11:01:45.037253+00:00"
     },
     "0726cd326a909a414809990b358b42a4b15e4bc7382644951505a4e45f32abcf": {
       "created_at": "2026-12-31T10:02:39.130133+00:00",
@@ -937,7 +937,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:52.457001+00:00"
+      "retry_after": "2027-01-02T11:01:45.037253+00:00"
     },
     "10699121a80409c6fc3c75a2157aac0e5ca6ce5a4e19c3d996de6cd964fa560a": {
       "created_at": "2026-12-15T14:02:10.589970+00:00",
@@ -1201,10 +1201,13 @@
       }
     },
     "16635d72a3139c94c13e6acf89235b686c3051af88e829653dbdf5f123395fb6": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2027-01-02T11:02:03.455776+00:00",
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:52.923706+00:00"
+      "result": {
+        "clean_title": "Indiana vs Minnesota",
+        "description": "Coverage of Indiana against Minnesota.",
+        "raw": "Indiana @ Minnesota"
+      }
     },
     "166e9897417fc4ab0ec8cdea31b3c49774ef941012be142af32dd5f3caffc376": {
       "created_at": "2026-12-17T16:01:51.487245+00:00",
@@ -1255,7 +1258,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:55.675855+00:00"
+      "retry_after": "2027-01-02T11:01:45.037253+00:00"
     },
     "1817030f8a032e3bf36037f535eea4f0c02cc340783d2f7a09f3a3c5ae559da7": {
       "created_at": "2026-12-20T13:47:38.422629+00:00",
@@ -1549,7 +1552,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:51.549363+00:00"
+      "retry_after": "2027-01-02T11:01:45.037253+00:00"
     },
     "1c771605524531fb64547de7af8ff55335737d3ab5cf092c1e5c3834d974294e": {
       "created_at": "2026-12-30T09:01:52.043891+00:00",
@@ -1753,7 +1756,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:51.549363+00:00"
+      "retry_after": "2027-01-02T11:01:45.037253+00:00"
     },
     "2065493c00108bd4952e097bfa1c21b592f02673f0dfe9dfb5587b6d71499517": {
       "created_at": "2026-12-06T18:15:37.751229+00:00",
@@ -1831,7 +1834,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:55.675855+00:00"
+      "retry_after": "2027-01-02T11:01:45.037253+00:00"
     },
     "21c4c0234dd98fab37caaa6ac31ed74c151cacec9410cc6f1860d1e006559a22": {
       "created_at": "2026-12-13T10:32:06.768699+00:00",
@@ -2296,7 +2299,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:55.675855+00:00"
+      "retry_after": "2027-01-02T11:01:45.037253+00:00"
     },
     "2ad6d6e7e09c4c9c2b138651a8ec64572c1b31eeafc3fa760930dccdb0ddcdc9": {
       "created_at": "2026-12-22T12:02:00.429723+00:00",
@@ -2317,10 +2320,13 @@
       }
     },
     "2b246cb3dbbb3bdc86f7b2ecaa32cf52c7f98c34e458b8da0c3abb3084c37895": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2027-01-02T11:02:03.455754+00:00",
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:52.923706+00:00"
+      "result": {
+        "clean_title": "Emirates Club vs. Forte Virtus",
+        "description": "Coverage of Emirates Club against Forte Virtus.",
+        "raw": "Emirates Club vs. Forte Virtus"
+      }
     },
     "2b49ef69edf60ad0522605e6264635c36b1b83af281206080d09ee19adc245e3": {
       "created_at": "2026-12-16T10:31:49.317792+00:00",
@@ -2512,10 +2518,13 @@
       }
     },
     "2de8554f4c560138be93896ff73a30f5ca78a6588614c5023b63b2f51ad1be68": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2027-01-02T11:02:03.455778+00:00",
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:52.923706+00:00"
+      "result": {
+        "clean_title": "Islanders vs Kraken",
+        "description": "Coverage of Islanders against Kraken.",
+        "raw": "Islanders @ Kraken"
+      }
     },
     "2e31ba67460e0865514581e11ac3a75374d45b4446ab92baa201c45f896c8ea8": {
       "created_at": "2026-12-16T08:01:55.897766+00:00",
@@ -2989,7 +2998,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:51.549363+00:00"
+      "retry_after": "2027-01-02T11:01:45.037253+00:00"
     },
     "39a64b020c1eabf97402568439ddcbff5fe50c4f73b40e0f72f4e0d342f3bb38": {
       "created_at": "2026-12-31T12:01:45.270842+00:00",
@@ -3310,7 +3319,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:52.457001+00:00"
+      "retry_after": "2027-01-02T11:01:45.037253+00:00"
     },
     "400bc41f576289fd067d9ba6af4b2db04a33fa322540632a1cdb051387efbb4b": {
       "created_at": "2026-12-13T11:02:19.254834+00:00",
@@ -3505,7 +3514,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:52.457001+00:00"
+      "retry_after": "2027-01-02T11:01:45.037253+00:00"
     },
     "42fcbcd649de8c4fa1aeb6ee3c2f020b7ad73c286bd0ff07d2126326240302ec": {
       "created_at": "2026-12-12T11:47:08.001065+00:00",
@@ -4519,7 +4528,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:55.675855+00:00"
+      "retry_after": "2027-01-02T11:01:45.037253+00:00"
     },
     "5489fa9609a9e08b0babac15a1f8d3e2f4135764f108d328684aa5924b446012": {
       "created_at": "2026-12-31T13:02:19.772723+00:00",
@@ -4678,7 +4687,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:51.549363+00:00"
+      "retry_after": "2027-01-02T11:01:45.037253+00:00"
     },
     "57236e380d04c8c30565c141047f43990377b592fc5d33664f7f9b6073ca4363": {
       "created_at": "2026-12-27T05:01:53.640215+00:00",
@@ -4909,7 +4918,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:51.549363+00:00"
+      "retry_after": "2027-01-02T11:01:45.037253+00:00"
     },
     "5c227bd62571762b450a73ea1ef0e7fd977d14c7b7e180ae6b0dbd865db0f56f": {
       "created_at": "2026-12-03T21:49:14.593440+00:00",
@@ -4996,7 +5005,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:55.675855+00:00"
+      "retry_after": "2027-01-02T11:01:45.037253+00:00"
     },
     "5d60672c888155b376c7c7905eea7b01fa6720b66e64668966feac9b7c3abf73": {
       "created_at": "2026-12-27T05:01:55.336630+00:00",
@@ -5020,7 +5029,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:52.457001+00:00"
+      "retry_after": "2027-01-02T11:01:45.037253+00:00"
     },
     "5e007789e99f8114197e271d1bdd555ac794cb98576e0a0fa45cddb998592b85": {
       "created_at": "2026-12-13T11:31:59.864272+00:00",
@@ -5494,7 +5503,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:52.457001+00:00"
+      "retry_after": "2027-01-02T11:01:45.037253+00:00"
     },
     "6771ad9545e6cdb2a206ef6b763c78e002de019c000a255ffe9f262cc07aff85": {
       "created_at": "2026-12-20T00:32:33.484025+00:00",
@@ -5527,7 +5536,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:53.516674+00:00"
+      "retry_after": "2027-01-02T11:01:45.037253+00:00"
     },
     "6809ad49ee6b967fb9450cedf1ec2ea2943f3cd6cfb0e0d3a77a9c92d92ec92f": {
       "created_at": "2026-12-25T00:31:44.111374+00:00",
@@ -5569,7 +5578,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:52.457001+00:00"
+      "retry_after": "2027-01-02T11:01:45.037253+00:00"
     },
     "68f61bc8bee7f1b22e02be984ab5c747b8415af2ea60179fd7a208b4ec89c32f": {
       "created_at": "2026-12-13T11:01:57.086062+00:00",
@@ -5719,7 +5728,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:53.516674+00:00"
+      "retry_after": "2027-01-02T11:01:45.037253+00:00"
     },
     "6c4a95866c3d65b4f7dff9794e093ff03c386fe303483767cba82a7a9d566f19": {
       "created_at": "2026-12-29T09:31:42.743789+00:00",
@@ -5914,7 +5923,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:53.516674+00:00"
+      "retry_after": "2027-01-02T11:01:45.037253+00:00"
     },
     "6ff70ab617919b0efccd0e873fb97d9e4eace21780aa82eddeaf349d65dbf591": {
       "created_at": "2026-12-22T12:02:00.429730+00:00",
@@ -6286,10 +6295,13 @@
       }
     },
     "7674a01dec9516b2c90a7133579452e7c6fb9738a07ab303a366b3f61c495ce3": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2027-01-02T11:02:03.455775+00:00",
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:52.923706+00:00"
+      "result": {
+        "clean_title": "Illinois vs Wisconsin",
+        "description": "Coverage of Illinois against Wisconsin.",
+        "raw": "Illinois @ Wisconsin"
+      }
     },
     "76a09246c6385cf50fab256c0bf9239ae682afb0034bbf85252f9c65705ed37e": {
       "created_at": "2026-12-27T09:32:04.746754+00:00",
@@ -7276,7 +7288,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:52.457001+00:00"
+      "retry_after": "2027-01-02T11:01:45.037253+00:00"
     },
     "8b433cc37d62fb86bdd714957654b125fb6ea746de09264fd927c4b857e15190": {
       "created_at": "2026-12-13T11:01:57.086071+00:00",
@@ -8164,7 +8176,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:55.675855+00:00"
+      "retry_after": "2027-01-02T11:01:45.037253+00:00"
     },
     "9c60546aa0fbfd68ea958c1b7721f16e8c1073d74dcf076adf9973188d8432d2": {
       "created_at": "2026-12-21T14:02:26.354391+00:00",
@@ -8224,7 +8236,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:53.516674+00:00"
+      "retry_after": "2027-01-02T11:01:45.037253+00:00"
     },
     "9d42c11ee839c622cea4819aff6560b97ff17d5aaa0c1c9f01035324b405fa38": {
       "created_at": "2027-01-01T14:31:46.023316+00:00",
@@ -8617,7 +8629,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:53.516674+00:00"
+      "retry_after": "2027-01-02T11:01:45.037253+00:00"
     },
     "a2d8731821770dbf248e7fc292de90e1b359087e290169a8388009a63cf53db3": {
       "created_at": "2026-12-06T09:28:16.278119+00:00",
@@ -8830,7 +8842,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:51.549363+00:00"
+      "retry_after": "2027-01-02T11:01:45.037253+00:00"
     },
     "a70daab4a19a10c9d25f881e7ea9f43b048bc7343b02b35f631e4cc159322f94": {
       "created_at": "2026-12-19T14:02:37.334050+00:00",
@@ -8953,7 +8965,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:53.516674+00:00"
+      "retry_after": "2027-01-02T11:01:45.037253+00:00"
     },
     "a8c74a3b9a2da88ea56c2eed5ecf49d05a792df2136b2deb6e19e0990218f654": {
       "created_at": "2026-12-06T09:28:16.278122+00:00",
@@ -9022,7 +9034,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:51.549363+00:00"
+      "retry_after": "2027-01-02T11:01:45.037253+00:00"
     },
     "a968474ce09fcbaf32dbceea51c5c4c6363f456640cb023ee3bdf9c6e507d6de": {
       "created_at": "2026-12-23T05:02:03.255998+00:00",
@@ -9586,7 +9598,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:51.549363+00:00"
+      "retry_after": "2027-01-02T11:01:45.037253+00:00"
     },
     "b2b43329358744a3aca3bde802cdf1c6d19f03eb7b39f5f796e2918c0a02d858": {
       "created_at": "2026-12-23T15:01:51.311447+00:00",
@@ -10096,7 +10108,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:53.516674+00:00"
+      "retry_after": "2027-01-02T11:01:45.037253+00:00"
     },
     "bda5899de54cbe04b4e58c0a0cd4c98f5f3352594ce6e2da817c4cc780d6206d": {
       "created_at": "2026-12-29T06:32:21.078127+00:00",
@@ -10777,7 +10789,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:53.516674+00:00"
+      "retry_after": "2027-01-02T11:01:45.037253+00:00"
     },
     "c9aeb6f713f7327622c01a5671d0db59b2ddcbd69e46725cd8eaae9560a7fb90": {
       "created_at": "2026-12-20T13:47:26.190709+00:00",
@@ -11359,7 +11371,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:51.549363+00:00"
+      "retry_after": "2027-01-02T11:01:45.037253+00:00"
     },
     "d192c7aeee6a6b740ad4540a84e261363df11263147087ae1cca9da2b5a7eafb": {
       "created_at": "2026-12-19T17:31:53.924881+00:00",
@@ -11491,7 +11503,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:52.457001+00:00"
+      "retry_after": "2027-01-02T11:01:45.037253+00:00"
     },
     "d476fb4de192f45c82dad7191e5ae2f21f756d21f67460f00b137441911ae249": {
       "created_at": "2026-12-19T05:02:04.421997+00:00",
@@ -11533,7 +11545,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:55.675855+00:00"
+      "retry_after": "2027-01-02T11:01:45.037253+00:00"
     },
     "d52201cc7be34417d829408513808b04d00f6c2f6fbebfce6ad88c9b85bd0d64": {
       "created_at": "2026-12-16T10:31:49.317797+00:00",
@@ -11737,7 +11749,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:51.549363+00:00"
+      "retry_after": "2027-01-02T11:01:45.037253+00:00"
     },
     "d9430c0ff8c502169581922e11b6fd9867ba7c08efea828fd8d87c68a5898852": {
       "created_at": "2026-12-04T19:54:41.136722+00:00",
@@ -11887,7 +11899,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:53.516674+00:00"
+      "retry_after": "2027-01-02T11:01:45.037253+00:00"
     },
     "dd0f1d480f6d641d3230aba9099828f2dd9d3402ff6e9650a13f238e1c57c452": {
       "created_at": "2026-12-29T19:31:48.536761+00:00",
@@ -11980,10 +11992,13 @@
       }
     },
     "de70d157824406332d47fb06b21a4b9e9361e584629d1137e0bca241c4b8a1c4": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2027-01-02T11:02:03.455756+00:00",
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:52.923706+00:00"
+      "result": {
+        "clean_title": "Fenerbahçe vs. Galatasaray",
+        "description": "Coverage of Fenerbahçe against Galatasaray.",
+        "raw": "Fenerbahçe vs. Galatasaray"
+      }
     },
     "dea5ff99cbde24a00f230317c4b515ed33611aeff2ec18282acd9f54bd6b33fe": {
       "created_at": "2027-01-01T05:02:13.252147+00:00",
@@ -12157,10 +12172,13 @@
       }
     },
     "e259a1b5f9cbb472efc1ce9516a0cb74a530ca773b6af6fecb0519b208427eb5": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2027-01-02T11:02:03.455760+00:00",
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:52.923706+00:00"
+      "result": {
+        "clean_title": "Flames vs Jets",
+        "description": "Coverage of Flames against Jets.",
+        "raw": "Flames @ Jets"
+      }
     },
     "e28ef800c4157547ff4452a610f164aa759b2716219ec78a54e13c97faf52d10": {
       "created_at": "2026-12-23T15:01:48.069686+00:00",
@@ -12289,10 +12307,13 @@
       }
     },
     "e459e95962e4bc6f378ece3815a51068cf8185a06cd8f4d75b09a741ae969f66": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2027-01-02T11:02:03.455748+00:00",
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:52.923706+00:00"
+      "result": {
+        "clean_title": "Dibba Al Fujairah vs. Dubai City",
+        "description": "Coverage of Dibba Al Fujairah against Dubai City.",
+        "raw": "Dibba Al Fujairah vs. Dubai City"
+      }
     },
     "e4a982e17644adf0ac76041382b4a9a6764b77de07349b1723d71cf138493ea2": {
       "created_at": "2026-12-15T14:01:59.164489+00:00",
@@ -12505,7 +12526,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:52.457001+00:00"
+      "retry_after": "2027-01-02T11:01:45.037253+00:00"
     },
     "e7b2023dfebc0b49a8f6ebd63750895c3b26e41a90f4fc2dfcef2e6313d20113": {
       "created_at": "2026-12-13T11:02:19.254832+00:00",
@@ -12736,7 +12757,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:55.675855+00:00"
+      "retry_after": "2027-01-02T11:01:45.037253+00:00"
     },
     "ec62d7883d5f6ce89834d52b7736cef85634d2f298772fbe1a1f28cbc0055f20": {
       "created_at": "2026-12-03T21:49:05.378060+00:00",
@@ -12883,10 +12904,13 @@
       }
     },
     "ee82f05f78a891d87de82a6d86ed8e5a967c9e733a5e0390eb8879358a36ab9b": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2027-01-02T11:02:03.455727+00:00",
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:52.923706+00:00"
+      "result": {
+        "clean_title": "Devils vs Kings",
+        "description": "Coverage of Devils against Kings.",
+        "raw": "Devils @ Kings"
+      }
     },
     "ee96e3d900bf9718737a3a8b24722d5ba75f659fc651b9e1d4399585b2ec7fbc": {
       "created_at": "2026-12-29T09:31:42.743791+00:00",
@@ -12952,10 +12976,13 @@
       }
     },
     "f06efdeb0b8b24fcab442fab42f1d860cfd6d4deb511491f72c7ebcb02b19e3b": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2027-01-02T11:02:03.455751+00:00",
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:52.923706+00:00"
+      "result": {
+        "clean_title": "Eagles FC vs. Police FC",
+        "description": "Coverage of Eagles FC against Police FC.",
+        "raw": "Eagles FC vs. Police FC"
+      }
     },
     "f09ad72f4a1373401813d88398ad8444910bc4db6ad0db1dc48b0a4d1dfb7423": {
       "created_at": "2026-12-20T05:02:42.556117+00:00",
@@ -13510,7 +13537,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:55.675855+00:00"
+      "retry_after": "2027-01-02T11:01:45.037253+00:00"
     },
     "f9d3717aac7b699bbcc9121c515489c026872a61cb2fc24c7b523878e3e9c01f": {
       "created_at": "2026-12-15T05:02:06.737971+00:00",
@@ -13684,10 +13711,13 @@
       }
     },
     "fc220a288b40794fc1b32217dd45318b797ce1b8e4bcb995f0493ba55440c8f5": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2027-01-02T11:02:03.455758+00:00",
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:52.923706+00:00"
+      "result": {
+        "clean_title": "First Responder Bowl: Memphis vs Louisiana Tech",
+        "description": "Coverage of First Responder Bowl: Memphis against Louisiana Tech.",
+        "raw": "First Responder Bowl: Memphis vs. Louisiana Tech"
+      }
     },
     "fc38b6162a6ab65f6e9a660a9791dabfba55a51794f0941cfff663e6b855cc2a": {
       "created_at": "2026-12-05T11:10:47.095356+00:00",
@@ -13864,7 +13894,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:46:52.457001+00:00"
+      "retry_after": "2027-01-02T11:01:45.037253+00:00"
     },
     "fe758020707fefc4fef492f4707390e85da34330ae48291e4b621d1976e7244e": {
       "created_at": "2026-12-05T11:11:10.402641+00:00",
