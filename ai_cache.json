@@ -2232,6 +2232,15 @@
         "raw": "Sabres @ Panthers"
       }
     },
+    "2c0d829be78eb826cf6635c421e49a5fd583c10cfb085cca179ded22002b5c6d": {
+      "created_at": "2027-01-02T05:01:49.475428+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "UFC Fight Night – Special Feed",
+        "description": "Coverage of UFC Fight Night – Special Feed.",
+        "raw": "UFC Fight Nigh - Special Feed"
+      }
+    },
     "2c0ef353f4aecec8154a9ee731a6a2b62f847807abcbd64f1e75236368624ac2": {
       "created_at": "2026-12-30T09:01:52.043894+00:00",
       "kind": "live-title",
@@ -7308,6 +7317,15 @@
         "raw": "Ducks @ Wild"
       }
     },
+    "920687f9514d0ac6e53070c3890831c07d1e515b476e4596e8b485801cd2ff1e": {
+      "created_at": "2027-01-02T05:01:49.475423+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "Final | Police Force FC vs. Western Tigers FC",
+        "description": "Coverage of Final | Police Force FC against Western Tigers FC.",
+        "raw": "Final | Police Force FC vs. Western Tigers FC"
+      }
+    },
     "922c3f24559b902cab0e42b8477f230c978a357ba1e7ba1fe2e0a73a24b9e71e": {
       "created_at": "2026-12-20T14:02:16.596535+00:00",
       "kind": "live-title",
@@ -8998,6 +9016,15 @@
         "clean_title": "East End Lions FC vs FC Kallon",
         "description": "Coverage of East End Lions FC against FC Kallon.",
         "raw": "East End Lions FC vs. FC Kallon"
+      }
+    },
+    "aff0f5346ee8f9d3181e55daede5874a58009939285845bb178820d4ebfc2f7d": {
+      "created_at": "2027-01-02T05:01:49.475406+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "AEW Saturday Tailgate Brawl",
+        "description": "Coverage of AEW Saturday Tailgate Brawl.",
+        "raw": "AEW Saturday Tailgate Brawl"
       }
     },
     "aff8a1a965b1bb8523b1d45645a2cf76a7e5624300202954e7f7974950f02a83": {
@@ -10719,6 +10746,15 @@
         "raw": "Women's Volleyball Championship - Semifinal: Wisconsin vs. Pittsburgh"
       }
     },
+    "ced437695a43d557e1f28e2fa83d09e608eb9aede0c27ff53a9d9502afc409b1": {
+      "created_at": "2027-01-02T05:01:49.475420+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "CFP Quarterfinal – Rose Bowl: Texas vs. Wake Forest",
+        "description": "Coverage of CFP Quarterfinal – Rose Bowl: Texas against Wake Forest.",
+        "raw": "CFP Quarterfinal - Rose Bowl: Texas vs. Wake Forest"
+      }
+    },
     "cf015af7ffae6d344fb1b1b0723e158ebba1ab5a5af424b918cd409d2dc05dbb": {
       "created_at": "2026-12-29T09:01:55.176122+00:00",
       "kind": "live-title",
@@ -10798,6 +10834,15 @@
         "clean_title": "AEW Saturday Tailgate Brawl",
         "description": "Coverage of AEW Saturday Tailgate Brawl.",
         "raw": "AEW Saturday Tailgate Brawl"
+      }
+    },
+    "d0cdb39d474632e6cb9c5bda437f7a84847964a3a98fe070bf36ea8a91eaf2f5": {
+      "created_at": "2027-01-02T05:01:49.475425+00:00",
+      "kind": "live-title",
+      "result": {
+        "clean_title": "SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival",
+        "description": "Coverage of SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival.",
+        "raw": "SUPER RIZIN.6: Nagoya’s Year-End Underdog Festival"
       }
     },
     "d0d54af2614fca7ec2b1a867ebecb2c668a3cff6da549ece0f85d5e6614d5b72": {
@@ -13357,6 +13402,8 @@
       }
     }
   },
-  "provider_cooldowns": {},
+  "provider_cooldowns": {
+    "gemini": "2027-01-02T11:01:45.037253+00:00"
+  },
   "version": 1
 }
