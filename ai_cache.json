@@ -373,7 +373,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:16:53.484437+00:00"
+      "retry_after": "2027-01-02T10:46:53.516674+00:00"
     },
     "0726cd326a909a414809990b358b42a4b15e4bc7382644951505a4e45f32abcf": {
       "created_at": "2026-12-31T10:02:39.130133+00:00",
@@ -937,7 +937,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:16:52.460749+00:00"
+      "retry_after": "2027-01-02T10:46:52.457001+00:00"
     },
     "10699121a80409c6fc3c75a2157aac0e5ca6ce5a4e19c3d996de6cd964fa560a": {
       "created_at": "2026-12-15T14:02:10.589970+00:00",
@@ -958,10 +958,13 @@
       }
     },
     "1119daebcc7a1e515e41865c7b26e94a248e819f4cd479137f0b1cc538b33af3": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2027-01-02T10:31:54.612085+00:00",
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:02:11.568793+00:00"
+      "result": {
+        "clean_title": "Real Madrid vs Tenerife",
+        "description": "Coverage of Real Madrid against Tenerife.",
+        "raw": "Real Madrid vs. Tenerife"
+      }
     },
     "116763bc92bfdd79a2191429884655e3811c674672a0b9b68d070af4463919f8": {
       "created_at": "2026-12-19T05:02:06.841490+00:00",
@@ -1201,7 +1204,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:16:53.115720+00:00"
+      "retry_after": "2027-01-02T10:46:52.923706+00:00"
     },
     "166e9897417fc4ab0ec8cdea31b3c49774ef941012be142af32dd5f3caffc376": {
       "created_at": "2026-12-17T16:01:51.487245+00:00",
@@ -1247,6 +1250,12 @@
         "description": "Coverage of Military Bowl: Army against Virginia Tech.",
         "raw": "Military Bowl: Army vs. Virginia Tech"
       }
+    },
+    "1811f49053ec149b4b271b7aca072a54334c6627fcd8e6ea07c4ba5f57279070": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2027-01-02T10:46:55.675855+00:00"
     },
     "1817030f8a032e3bf36037f535eea4f0c02cc340783d2f7a09f3a3c5ae559da7": {
       "created_at": "2026-12-20T13:47:38.422629+00:00",
@@ -1540,7 +1549,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:16:51.774691+00:00"
+      "retry_after": "2027-01-02T10:46:51.549363+00:00"
     },
     "1c771605524531fb64547de7af8ff55335737d3ab5cf092c1e5c3834d974294e": {
       "created_at": "2026-12-30T09:01:52.043891+00:00",
@@ -1744,7 +1753,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:16:51.774691+00:00"
+      "retry_after": "2027-01-02T10:46:51.549363+00:00"
     },
     "2065493c00108bd4952e097bfa1c21b592f02673f0dfe9dfb5587b6d71499517": {
       "created_at": "2026-12-06T18:15:37.751229+00:00",
@@ -1817,6 +1826,12 @@
         "description": "Coverage of Seychelles U14 against Madagascar U14.",
         "raw": "Seychelles U14 vs. Madagascar U14"
       }
+    },
+    "21988387509507d768353fc2edd6989b9d938f3852b1bafc5373915e5ef08e14": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2027-01-02T10:46:55.675855+00:00"
     },
     "21c4c0234dd98fab37caaa6ac31ed74c151cacec9410cc6f1860d1e006559a22": {
       "created_at": "2026-12-13T10:32:06.768699+00:00",
@@ -2089,10 +2104,13 @@
       }
     },
     "26eab0a6f3ddffa3f7b3b6a98a3439ba9d8dbf1e0972152519d0ddfe28de1302": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2027-01-02T10:31:54.612101+00:00",
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:02:11.568793+00:00"
+      "result": {
+        "clean_title": "Senators vs Capitals",
+        "description": "Coverage of Senators against Capitals.",
+        "raw": "Senators @ Capitals"
+      }
     },
     "27108940b8145d3a5803ac8779adbb67f186e73d57f8fa8dc71d18605fd114b8": {
       "created_at": "2026-12-05T02:39:52.326292+00:00",
@@ -2274,6 +2292,12 @@
         "raw": "NC State vs. North Carolina"
       }
     },
+    "2a8bd33e1ca820c07c7492eccba02a5bd6738a1684d7aa7b1aba649b7abeb872": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2027-01-02T10:46:55.675855+00:00"
+    },
     "2ad6d6e7e09c4c9c2b138651a8ec64572c1b31eeafc3fa760930dccdb0ddcdc9": {
       "created_at": "2026-12-22T12:02:00.429723+00:00",
       "kind": "live-title",
@@ -2296,7 +2320,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:16:53.115720+00:00"
+      "retry_after": "2027-01-02T10:46:52.923706+00:00"
     },
     "2b49ef69edf60ad0522605e6264635c36b1b83af281206080d09ee19adc245e3": {
       "created_at": "2026-12-16T10:31:49.317792+00:00",
@@ -2491,7 +2515,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:16:53.115720+00:00"
+      "retry_after": "2027-01-02T10:46:52.923706+00:00"
     },
     "2e31ba67460e0865514581e11ac3a75374d45b4446ab92baa201c45f896c8ea8": {
       "created_at": "2026-12-16T08:01:55.897766+00:00",
@@ -2965,7 +2989,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:16:51.774691+00:00"
+      "retry_after": "2027-01-02T10:46:51.549363+00:00"
     },
     "39a64b020c1eabf97402568439ddcbff5fe50c4f73b40e0f72f4e0d342f3bb38": {
       "created_at": "2026-12-31T12:01:45.270842+00:00",
@@ -3286,7 +3310,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:16:52.460749+00:00"
+      "retry_after": "2027-01-02T10:46:52.457001+00:00"
     },
     "400bc41f576289fd067d9ba6af4b2db04a33fa322540632a1cdb051387efbb4b": {
       "created_at": "2026-12-13T11:02:19.254834+00:00",
@@ -3481,7 +3505,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:16:52.460749+00:00"
+      "retry_after": "2027-01-02T10:46:52.457001+00:00"
     },
     "42fcbcd649de8c4fa1aeb6ee3c2f020b7ad73c286bd0ff07d2126326240302ec": {
       "created_at": "2026-12-12T11:47:08.001065+00:00",
@@ -4495,7 +4519,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:02:11.568793+00:00"
+      "retry_after": "2027-01-02T10:46:55.675855+00:00"
     },
     "5489fa9609a9e08b0babac15a1f8d3e2f4135764f108d328684aa5924b446012": {
       "created_at": "2026-12-31T13:02:19.772723+00:00",
@@ -4654,7 +4678,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:16:51.774691+00:00"
+      "retry_after": "2027-01-02T10:46:51.549363+00:00"
     },
     "57236e380d04c8c30565c141047f43990377b592fc5d33664f7f9b6073ca4363": {
       "created_at": "2026-12-27T05:01:53.640215+00:00",
@@ -4885,7 +4909,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:16:51.774691+00:00"
+      "retry_after": "2027-01-02T10:46:51.549363+00:00"
     },
     "5c227bd62571762b450a73ea1ef0e7fd977d14c7b7e180ae6b0dbd865db0f56f": {
       "created_at": "2026-12-03T21:49:14.593440+00:00",
@@ -4968,6 +4992,12 @@
         "raw": "SIG Strasbourg vs. Galatasaray MCT Technic"
       }
     },
+    "5d09e2917b0340b56f7319ebdaccfe77eb06c3514da10b16ef69b4f153866468": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2027-01-02T10:46:55.675855+00:00"
+    },
     "5d60672c888155b376c7c7905eea7b01fa6720b66e64668966feac9b7c3abf73": {
       "created_at": "2026-12-27T05:01:55.336630+00:00",
       "kind": "live-title",
@@ -4990,7 +5020,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:16:52.460749+00:00"
+      "retry_after": "2027-01-02T10:46:52.457001+00:00"
     },
     "5e007789e99f8114197e271d1bdd555ac794cb98576e0a0fa45cddb998592b85": {
       "created_at": "2026-12-13T11:31:59.864272+00:00",
@@ -5371,10 +5401,13 @@
       }
     },
     "64fa0718fb4e6ba201d5501f4d612c5048d3ea87160cf8250b62db59c5b01f7f": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2027-01-02T10:31:54.612102+00:00",
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:02:11.568793+00:00"
+      "result": {
+        "clean_title": "Seton Hall vs Xavier",
+        "description": "Coverage of Seton Hall against Xavier.",
+        "raw": "Seton Hall @ Xavier"
+      }
     },
     "6539e418a28bd7a7fb937e9165d91d636e18976481f2397572ea4bdcd68f6243": {
       "created_at": "2026-12-05T02:39:52.326284+00:00",
@@ -5461,7 +5494,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:16:52.460749+00:00"
+      "retry_after": "2027-01-02T10:46:52.457001+00:00"
     },
     "6771ad9545e6cdb2a206ef6b763c78e002de019c000a255ffe9f262cc07aff85": {
       "created_at": "2026-12-20T00:32:33.484025+00:00",
@@ -5494,7 +5527,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:16:53.484437+00:00"
+      "retry_after": "2027-01-02T10:46:53.516674+00:00"
     },
     "6809ad49ee6b967fb9450cedf1ec2ea2943f3cd6cfb0e0d3a77a9c92d92ec92f": {
       "created_at": "2026-12-25T00:31:44.111374+00:00",
@@ -5536,7 +5569,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:16:52.460749+00:00"
+      "retry_after": "2027-01-02T10:46:52.457001+00:00"
     },
     "68f61bc8bee7f1b22e02be984ab5c747b8415af2ea60179fd7a208b4ec89c32f": {
       "created_at": "2026-12-13T11:01:57.086062+00:00",
@@ -5686,7 +5719,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:16:53.484437+00:00"
+      "retry_after": "2027-01-02T10:46:53.516674+00:00"
     },
     "6c4a95866c3d65b4f7dff9794e093ff03c386fe303483767cba82a7a9d566f19": {
       "created_at": "2026-12-29T09:31:42.743789+00:00",
@@ -5881,7 +5914,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:16:53.484437+00:00"
+      "retry_after": "2027-01-02T10:46:53.516674+00:00"
     },
     "6ff70ab617919b0efccd0e873fb97d9e4eace21780aa82eddeaf349d65dbf591": {
       "created_at": "2026-12-22T12:02:00.429730+00:00",
@@ -5983,10 +6016,13 @@
       }
     },
     "717d55f2892077e6175a38e1c427f9f2bc33fe268dfb31cc846db8092cc40684": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2027-01-02T10:31:54.612082+00:00",
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:02:11.568793+00:00"
+      "result": {
+        "clean_title": "Raja Ait Iazza vs RS Berkane",
+        "description": "Coverage of Raja Ait Iazza against RS Berkane.",
+        "raw": "Raja Ait Iazza vs. RS Berkane"
+      }
     },
     "7189b9b7d59324cc00dd31e9813985dc3ebaa503c7167031961107b6b3495cc4": {
       "created_at": "2026-12-17T05:02:39.554251+00:00",
@@ -6253,7 +6289,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:16:53.115720+00:00"
+      "retry_after": "2027-01-02T10:46:52.923706+00:00"
     },
     "76a09246c6385cf50fab256c0bf9239ae682afb0034bbf85252f9c65705ed37e": {
       "created_at": "2026-12-27T09:32:04.746754+00:00",
@@ -7240,7 +7276,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:16:52.460749+00:00"
+      "retry_after": "2027-01-02T10:46:52.457001+00:00"
     },
     "8b433cc37d62fb86bdd714957654b125fb6ea746de09264fd927c4b857e15190": {
       "created_at": "2026-12-13T11:01:57.086071+00:00",
@@ -7531,10 +7567,13 @@
       }
     },
     "90e047d4b9b5da4a81f67e8a43680d4c1b4a8ec8352355cfda5484a3cfe636db": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2027-01-02T10:31:54.612066+00:00",
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:16:59.474739+00:00"
+      "result": {
+        "clean_title": "PVV vs Inter Moengotapoe",
+        "description": "Coverage of PVV against Inter Moengotapoe.",
+        "raw": "PVV vs. Inter Moengotapoe"
+      }
     },
     "914cfde65fdc7315f648a7f6b7e3fab90e95e9c23617bf86016a30da4fb8ee06": {
       "created_at": "2026-12-04T11:16:02.198141+00:00",
@@ -8121,6 +8160,12 @@
         "raw": "AS Kondzo vs. JU Kintélé"
       }
     },
+    "9c457fe4f0baf71a497ee9d5ee2d54e72f03c865052b9d9b872c0553bf5865a0": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2027-01-02T10:46:55.675855+00:00"
+    },
     "9c60546aa0fbfd68ea958c1b7721f16e8c1073d74dcf076adf9973188d8432d2": {
       "created_at": "2026-12-21T14:02:26.354391+00:00",
       "kind": "live-title",
@@ -8179,7 +8224,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:16:53.484437+00:00"
+      "retry_after": "2027-01-02T10:46:53.516674+00:00"
     },
     "9d42c11ee839c622cea4819aff6560b97ff17d5aaa0c1c9f01035324b405fa38": {
       "created_at": "2027-01-01T14:31:46.023316+00:00",
@@ -8344,10 +8389,13 @@
       }
     },
     "9ef5dd0424ec03da0531b5d6298f9dc730567b04a56032daaac0346c088d853a": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2027-01-02T10:31:54.612091+00:00",
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:02:11.568793+00:00"
+      "result": {
+        "clean_title": "Roma vs Frosinone",
+        "description": "Coverage of Roma against Frosinone.",
+        "raw": "Roma vs. Frosinone"
+      }
     },
     "9f0538ef3aabc06946b3cf5d1b86fef622dfd74c42081fd316efd26cebe4edae": {
       "created_at": "2026-12-25T05:02:15.124681+00:00",
@@ -8569,7 +8617,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:16:53.484437+00:00"
+      "retry_after": "2027-01-02T10:46:53.516674+00:00"
     },
     "a2d8731821770dbf248e7fc292de90e1b359087e290169a8388009a63cf53db3": {
       "created_at": "2026-12-06T09:28:16.278119+00:00",
@@ -8782,7 +8830,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:16:51.774691+00:00"
+      "retry_after": "2027-01-02T10:46:51.549363+00:00"
     },
     "a70daab4a19a10c9d25f881e7ea9f43b048bc7343b02b35f631e4cc159322f94": {
       "created_at": "2026-12-19T14:02:37.334050+00:00",
@@ -8905,7 +8953,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:16:53.484437+00:00"
+      "retry_after": "2027-01-02T10:46:53.516674+00:00"
     },
     "a8c74a3b9a2da88ea56c2eed5ecf49d05a792df2136b2deb6e19e0990218f654": {
       "created_at": "2026-12-06T09:28:16.278122+00:00",
@@ -8974,7 +9022,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:16:51.774691+00:00"
+      "retry_after": "2027-01-02T10:46:51.549363+00:00"
     },
     "a968474ce09fcbaf32dbceea51c5c4c6363f456640cb023ee3bdf9c6e507d6de": {
       "created_at": "2026-12-23T05:02:03.255998+00:00",
@@ -9391,10 +9439,13 @@
       }
     },
     "b078d3e9bb5f9fdbbbd1ead411224f09da9adc8cfa82890d904aef8e21acf4c4": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2027-01-02T10:31:54.612093+00:00",
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:02:11.568793+00:00"
+      "result": {
+        "clean_title": "Rutgers vs Purdue",
+        "description": "Coverage of Rutgers against Purdue.",
+        "raw": "Rutgers @ Purdue"
+      }
     },
     "b08610d570bccdcb06d37cfd561c4897016ebd7015007e522f67c39042c6053f": {
       "created_at": "2026-12-04T19:54:49.678441+00:00",
@@ -9535,7 +9586,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:16:51.774691+00:00"
+      "retry_after": "2027-01-02T10:46:51.549363+00:00"
     },
     "b2b43329358744a3aca3bde802cdf1c6d19f03eb7b39f5f796e2918c0a02d858": {
       "created_at": "2026-12-23T15:01:51.311447+00:00",
@@ -10045,7 +10096,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:16:53.484437+00:00"
+      "retry_after": "2027-01-02T10:46:53.516674+00:00"
     },
     "bda5899de54cbe04b4e58c0a0cd4c98f5f3352594ce6e2da817c4cc780d6206d": {
       "created_at": "2026-12-29T06:32:21.078127+00:00",
@@ -10726,7 +10777,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:16:53.484437+00:00"
+      "retry_after": "2027-01-02T10:46:53.516674+00:00"
     },
     "c9aeb6f713f7327622c01a5671d0db59b2ddcbd69e46725cd8eaae9560a7fb90": {
       "created_at": "2026-12-20T13:47:26.190709+00:00",
@@ -11008,10 +11059,13 @@
       }
     },
     "cd3e0d29f7bf17641c8c81226d1cbb7a9df945486f096743ee6fc0c42d652c9c": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2027-01-02T10:31:54.612096+00:00",
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:02:11.568793+00:00"
+      "result": {
+        "clean_title": "Sabres vs Lightning",
+        "description": "Coverage of Sabres against Lightning.",
+        "raw": "Sabres @ Lightning"
+      }
     },
     "cd3ea3bdd94465ea52605e42bb686619250fbfbd3a6845e3b680e9234da8459b": {
       "created_at": "2026-12-13T10:32:18.642247+00:00",
@@ -11305,7 +11359,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:16:51.774691+00:00"
+      "retry_after": "2027-01-02T10:46:51.549363+00:00"
     },
     "d192c7aeee6a6b740ad4540a84e261363df11263147087ae1cca9da2b5a7eafb": {
       "created_at": "2026-12-19T17:31:53.924881+00:00",
@@ -11437,7 +11491,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:16:52.460749+00:00"
+      "retry_after": "2027-01-02T10:46:52.457001+00:00"
     },
     "d476fb4de192f45c82dad7191e5ae2f21f756d21f67460f00b137441911ae249": {
       "created_at": "2026-12-19T05:02:04.421997+00:00",
@@ -11474,6 +11528,12 @@
         "description": "Coverage of Yeovil against Sutton.",
         "raw": "Yeovil vs. Sutton"
       }
+    },
+    "d4f2172b461ec87bb03469c3bdad77fcd195c32c9f25d0ccc54528a88371860a": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2027-01-02T10:46:55.675855+00:00"
     },
     "d52201cc7be34417d829408513808b04d00f6c2f6fbebfce6ad88c9b85bd0d64": {
       "created_at": "2026-12-16T10:31:49.317797+00:00",
@@ -11677,7 +11737,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:16:51.774691+00:00"
+      "retry_after": "2027-01-02T10:46:51.549363+00:00"
     },
     "d9430c0ff8c502169581922e11b6fd9867ba7c08efea828fd8d87c68a5898852": {
       "created_at": "2026-12-04T19:54:41.136722+00:00",
@@ -11827,7 +11887,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:16:53.484437+00:00"
+      "retry_after": "2027-01-02T10:46:53.516674+00:00"
     },
     "dd0f1d480f6d641d3230aba9099828f2dd9d3402ff6e9650a13f238e1c57c452": {
       "created_at": "2026-12-29T19:31:48.536761+00:00",
@@ -11923,7 +11983,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:16:53.115720+00:00"
+      "retry_after": "2027-01-02T10:46:52.923706+00:00"
     },
     "dea5ff99cbde24a00f230317c4b515ed33611aeff2ec18282acd9f54bd6b33fe": {
       "created_at": "2027-01-01T05:02:13.252147+00:00",
@@ -12100,7 +12160,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:16:53.115720+00:00"
+      "retry_after": "2027-01-02T10:46:52.923706+00:00"
     },
     "e28ef800c4157547ff4452a610f164aa759b2716219ec78a54e13c97faf52d10": {
       "created_at": "2026-12-23T15:01:48.069686+00:00",
@@ -12232,7 +12292,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:16:53.115720+00:00"
+      "retry_after": "2027-01-02T10:46:52.923706+00:00"
     },
     "e4a982e17644adf0ac76041382b4a9a6764b77de07349b1723d71cf138493ea2": {
       "created_at": "2026-12-15T14:01:59.164489+00:00",
@@ -12445,7 +12505,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:16:52.460749+00:00"
+      "retry_after": "2027-01-02T10:46:52.457001+00:00"
     },
     "e7b2023dfebc0b49a8f6ebd63750895c3b26e41a90f4fc2dfcef2e6313d20113": {
       "created_at": "2026-12-13T11:02:19.254832+00:00",
@@ -12672,6 +12732,12 @@
         "raw": "Sporting vs. Benfica"
       }
     },
+    "ec39cbc70274c38fd64812c7451aab2e62a0ed265374df7f170a079849abafcb": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2027-01-02T10:46:55.675855+00:00"
+    },
     "ec62d7883d5f6ce89834d52b7736cef85634d2f298772fbe1a1f28cbc0055f20": {
       "created_at": "2026-12-03T21:49:05.378060+00:00",
       "kind": "live-title",
@@ -12709,10 +12775,13 @@
       }
     },
     "eca04e87de14728d6bc66b9d35f6fd19b8d3204903055fb672cf700de764bfd2": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2027-01-02T10:31:54.612088+00:00",
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:02:11.568793+00:00"
+      "result": {
+        "clean_title": "Real Mobay AFC vs Frazsiers Whip FC",
+        "description": "Coverage of Real Mobay AFC against Frazsiers Whip FC.",
+        "raw": "Real Mobay AFC vs. Frazsiers Whip FC"
+      }
     },
     "ecb1b16d06e3d753ef646700f4e5b9051f29b0fca2415ca21ebf566914e41fbd": {
       "created_at": "2026-12-19T17:02:20.736210+00:00",
@@ -12817,7 +12886,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:16:53.115720+00:00"
+      "retry_after": "2027-01-02T10:46:52.923706+00:00"
     },
     "ee96e3d900bf9718737a3a8b24722d5ba75f659fc651b9e1d4399585b2ec7fbc": {
       "created_at": "2026-12-29T09:31:42.743791+00:00",
@@ -12886,7 +12955,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:16:53.115720+00:00"
+      "retry_after": "2027-01-02T10:46:52.923706+00:00"
     },
     "f09ad72f4a1373401813d88398ad8444910bc4db6ad0db1dc48b0a4d1dfb7423": {
       "created_at": "2026-12-20T05:02:42.556117+00:00",
@@ -13267,10 +13336,13 @@
       }
     },
     "f761ead4a3d1ba47da182fcecb09dee731041b629e387cc1cacc7dfe3e775c02": {
-      "failed": true,
-      "failure_policy": 2,
+      "created_at": "2027-01-02T10:31:54.612098+00:00",
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:02:11.568793+00:00"
+      "result": {
+        "clean_title": "San Juan Jabloteh vs La Horquetta Rangers",
+        "description": "Coverage of San Juan Jabloteh against La Horquetta Rangers.",
+        "raw": "San Juan Jabloteh vs. La Horquetta Rangers"
+      }
     },
     "f79a8af2cce281d7c0dd888c8e681219427f0616451a5853820401ddb96a13e1": {
       "created_at": "2026-12-18T23:02:43.131965+00:00",
@@ -13433,6 +13505,12 @@
         "description": "Coverage of Barcelona against Força Lleida.",
         "raw": "Barcelona vs. Força Lleida"
       }
+    },
+    "f9a7e73d1a3c37e039a87f0cc92b811ea82f6ac78cc80e7dbe6631ded233b073": {
+      "failed": true,
+      "failure_policy": 2,
+      "kind": "live-title",
+      "retry_after": "2027-01-02T10:46:55.675855+00:00"
     },
     "f9d3717aac7b699bbcc9121c515489c026872a61cb2fc24c7b523878e3e9c01f": {
       "created_at": "2026-12-15T05:02:06.737971+00:00",
@@ -13609,7 +13687,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:16:53.115720+00:00"
+      "retry_after": "2027-01-02T10:46:52.923706+00:00"
     },
     "fc38b6162a6ab65f6e9a660a9791dabfba55a51794f0941cfff663e6b855cc2a": {
       "created_at": "2026-12-05T11:10:47.095356+00:00",
@@ -13786,7 +13864,7 @@
       "failed": true,
       "failure_policy": 2,
       "kind": "live-title",
-      "retry_after": "2027-01-02T10:16:52.460749+00:00"
+      "retry_after": "2027-01-02T10:46:52.457001+00:00"
     },
     "fe758020707fefc4fef492f4707390e85da34330ae48291e4b621d1976e7244e": {
       "created_at": "2026-12-05T11:11:10.402641+00:00",
@@ -13880,8 +13958,7 @@
     }
   },
   "provider_cooldowns": {
-    "gemini": "2027-01-02T11:01:45.037253+00:00",
-    "groq": "2027-01-02T10:02:11.568793+00:00"
+    "gemini": "2027-01-02T11:01:45.037253+00:00"
   },
   "version": 1
 }
